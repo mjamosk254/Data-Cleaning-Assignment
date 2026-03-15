@@ -1,0 +1,2051 @@
+OrderID,Date,CustomerID,Product,Quantity,UnitPrice,Region,SalesRep,Discount,Status,TotalSale
+ORD-2808,2025-06-23,CUST-278,Keyboard,10,1031.82,Central,Alice Johnson,0.01,Completed,10215.02
+ORD-1694,2023-12-14,CUST-693,Webcam,47,1337.32,West,Alice Johnson,0.2,Pending,50283.23
+ORD-1906,2024-03-29,CUST-183,Mouse,46,1723.58,North,alice johnson,0.06,Completed,74527.6
+ORD-1544,2023-09-30,CUST-140,Laptop,20,1456.89,  North  , Bob Smith,0.2,Refunded,23310.24
+ORD-2847,2025-07-12,CUST-774,Mouse,1,1915.92,South,Bob Smith,0.13,Pending,1666.85
+ORD-2566,2025-02-22,CUST-453,Laptop,31,1744.87,east,Bob Smith,0.2,Cancelled,43272.78
+ORD-2572,2025-02-25,CUST-356,Laptop,44,1295.64,east,  Alice Johnson,0.29,Pending,40475.79
+ORD-1944,2024-04-17,CUST-217,Monitor,41,1328.6, South,BOB SMITH,0.09,Pending,49570.07
+ORD-1818,2024-02-14,CUST-810,Tablet,15,233.34,East,Bob Smith,,Completed,3080.09
+ORD-1829,2024-02-19,CUST-163,Mouse,38,1052.02,  North  ,Carol White,,Pending,39576.99
+ORD-2530,2025-02-04,CUST-249,Phone,27,697.0,SOUTH,BOB SMITH,0.05,Refunded,17878.05
+ORD-1978,2024-05-04,CUST-455,Headphones,35,616.05,Central,,0.27,Refunded,15740.08
+ORD-2575,2025-02-26,CUST-409,Mouse,0,1396.76,south,Eva Martinez,0.21,Pending,0.0
+ORD-1785,2024-01-28,CUST-556,Laptop,47,833.77,South, Bob Smith,0.02,Pending,38403.45
+ORD-1070,2023-02-05,CUST-733,Laptop,-2,552.1,east,Eva Martinez,0.3,Refunded,772.94
+ORD-2006,2024-05-18,CUST-730,Headphones,9,384.57,WEST,Eva Martinez,0.06,Refunded,3253.46
+ORD-1188,2023-04-05,CUST-373,Keyboard,40,248.1,WEST,eva martinez,0.07,Pending,9229.32
+ORD-2669,2025-04-14,CUST-331,Tablet,33,1458.43,North,  Alice Johnson,0.0,Completed,48128.19
+ORD-2269,2024-09-26,CUST-356,Keyboard,16,394.25,North,BOB SMITH,0.07,Cancelled,5866.44
+ORD-2304,2024-10-14,CUST-428,Laptop,20,1589.46,south,Carol White,0.14,Cancelled,27338.71
+ORD-2320,2024-10-22,CUST-565,Monitor,44,1156.17,  North  ,BOB SMITH,0.21,Cancelled,40188.47
+ORD-2111,2024-07-09,CUST-711,Keyboard,35,996.94,south,Eva Martinez,0.02,Cancelled,34195.04
+ORD-2940,2025-08-28,CUST-994,Phone,1,1830.73,South,alice johnson,0.01,Pending,1812.42
+ORD-2235,2024-09-09,CUST-763,Headphones,-1,1689.66,north,,0.21,Pending,1334.83
+ORD-1599,2023-10-27,CUST-124,Monitor,44,1055.21,,Bob Smith,0.16,Pending,39000.56
+ORD-1056,2023-01-29,CUST-718,Phone,40,1772.09,south,Bob Smith,0.11,Refunded,63086.4
+ORD-2073,2024-06-20,CUST-413,Phone,50,585.52,,eva martinez,0.22,Cancelled,22835.28
+ORD-2263,2024-09-23,CUST-712,Keyboard,12,1264.93,CENTRAL,,,Completed,
+ORD-1765,2024-01-18,CUST-968,Webcam,32,654.61,north,alice johnson,0.1,Refunded,18852.77
+ORD-2097,2024-07-02,CUST-860,Phone,-1,1187.62,CENTRAL, Bob Smith,0.2,Pending,950.1
+ORD-2875,2025-07-26,CUST-829,Tablet,43,956.6,NORTH,Bob Smith,0.24,Pending,31261.69
+ORD-1582,2023-10-19,CUST-210,Mouse,41,1517.98,West, Bob Smith,0.15,Refunded,52901.6
+ORD-1712,2023-12-23,CUST-627,Webcam,1,743.45,east,carol white,0.06,Cancelled,698.84
+ORD-2317,2024-10-20,CUST-878,Mouse,18,1360.01,CENTRAL,eva martinez,,Completed,23256.17
+ORD-1383,2023-07-11,CUST-902,Laptop,26,771.15,West,David Lee,0.07,Cancelled,18646.41
+ORD-2923,2025-08-19,CUST-542,Phone,8,313.95, South,Alice Johnson,0.26,Completed,1858.58
+ORD-1212,2023-04-17,CUST-619,Webcam,11,1613.0,North, Bob Smith,,Completed,16678.42
+ORD-1382,2023-07-11,CUST-848,Headphones,16,1557.06,central,BOB SMITH,0.01,Cancelled,24663.83
+ORD-1486,2023-09-01,CUST-209,Monitor,2,1006.3,,,0.3,Pending,1408.82
+ORD-2718,2025-05-09,CUST-146,Headphones,5,561.66,west,Alice Johnson,0.18,Refunded,2302.81
+ORD-1534,2023-09-25,CUST-696,Webcam,34,1951.8,North,  Alice Johnson,0.3,Refunded,46452.84
+ORD-2553,2025-02-15,CUST-360,Laptop,9,997.69,central,Bob Smith,0.13,Cancelled,7811.91
+ORD-1124,2023-03-04,CUST-941,Keyboard,21,586.29,West,BOB SMITH,0.09,Cancelled,11204.0
+ORD-1874,2024-03-13,CUST-230,Keyboard,13,684.09,,alice johnson,0.21,Cancelled,7025.6
+ORD-1552,2023-10-04,CUST-898,Laptop,46,1867.17,  North  ,carol white,0.29,Refunded,60981.77
+ORD-1029,2023-01-15,CUST-658,Mouse,44,1292.84,,Eva Martinez,0.12,Pending,50058.76
+ORD-2734,2025-05-17,CUST-529,Laptop,0,646.17,South,eva martinez,0.19,Cancelled,0.0
+ORD-2315,2024-10-19,CUST-510,Phone,44,1624.93,WEST,carol white,0.12,Completed,62917.29
+ORD-2418,2024-12-10,CUST-601,Phone,9,1442.44,CENTRAL,  Alice Johnson,0.06,Refunded,12203.04
+ORD-2404,2024-12-03,CUST-524,Keyboard,20,659.0, South,David Lee,0.29,Completed,9357.8
+ORD-1342,2023-06-21,CUST-287,Webcam,7,1382.54,SOUTH,carol white,0.13,Refunded,8419.67
+ORD-1307,2023-06-03,CUST-348,Mouse,0,341.95,West,  Alice Johnson,0.07,Refunded,0.0
+ORD-2287,2024-10-05,CUST-279,Mouse,3,922.16,WEST,,0.07,Completed,2572.83
+ORD-1772,2024-01-22,CUST-643,Tablet,-2,359.5,west,Carol White,0.21,Cancelled,568.01
+ORD-2776,2025-06-07,CUST-121,Mouse,44,1515.05,West,BOB SMITH,0.2,Completed,53329.76
+ORD-1111,2023-02-25,CUST-488,Webcam,5,533.33,WEST, Bob Smith,0.18,Pending,2186.65
+ORD-2917,2025-08-16,CUST-585,Phone,34,115.18,WEST,Carol White,0.09,Pending,3563.67
+ORD-1715,2023-12-24,CUST-734,Laptop,9,860.37,west,BOB SMITH,0.19,Pending,6272.1
+ORD-1985,2024-05-07,CUST-763,Tablet,31,1972.98,central,BOB SMITH,0.19,Refunded,49541.53
+ORD-2774,2025-06-06,CUST-754,Mouse,31,1068.87,North,,0.05,Refunded,31478.22
+ORD-2043,2024-06-05,CUST-386,Phone,-4,1412.72,east,alice johnson,0.26,Refunded,4181.65
+ORD-1100,2023-02-20,CUST-799,Tablet,5,592.92,,Carol White,0.03,Completed,2875.66
+ORD-1590,2023-10-23,CUST-936,Laptop,-1,501.1,South, Bob Smith,0.21,Pending,395.87
+ORD-2057,2024-06-12,CUST-876,Headphones,15,1485.96,north,alice johnson,0.18,Cancelled,18277.31
+ORD-1289,2023-05-25,CUST-334,Mouse,14,1889.76,WEST,Eva Martinez,0.25,Refunded,19842.48
+ORD-1610,2023-11-02,CUST-756,Webcam,39,1119.82,,  Alice Johnson,0.03,Completed,42362.79
+ORD-2128,2024-07-18,CUST-666,Headphones,-3,1069.72,WEST,  Alice Johnson,0.25,Cancelled,2406.87
+ORD-1065,2023-02-02,CUST-180,Headphones,6,1722.13,west,Eva Martinez,0.23,Pending,7956.24
+ORD-2571,2025-02-24,CUST-806,Tablet,25,692.16,CENTRAL,David Lee,0.23,Refunded,13324.08
+ORD-1974,2024-05-02,CUST-915,Webcam,15,1366.22,,Eva Martinez,0.1,Completed,18443.97
+ORD-1305,2023-06-02,CUST-690,Tablet,6,1333.83,west, Bob Smith,0.23,Cancelled,6162.29
+ORD-2110,2024-07-09,CUST-637,Headphones,23,316.76,south,alice johnson,0.2,Pending,5828.38
+ORD-2657,2025-04-08,CUST-593,Webcam,38,1887.37,  North  ,BOB SMITH,0.2,Cancelled,57376.05
+ORD-1128,2023-03-06,CUST-510,Webcam,44,1249.28,,Eva Martinez,0.08,Cancelled,50570.85
+ORD-1707,2023-12-20,CUST-853,Keyboard,37,916.12,west,  Alice Johnson,0.27,Completed,24744.4
+ORD-2799,2025-06-18,CUST-710,Tablet,15,166.42,,Eva Martinez,0.19,Completed,2022.0
+ORD-2649,2025-04-04,CUST-474,Phone,27,1081.44,NORTH,Eva Martinez,0.16,Cancelled,24527.06
+ORD-1420,2023-07-30,CUST-683,Keyboard,-4,188.29,  North  ,eva martinez,0.23,Cancelled,579.93
+ORD-2289,2024-10-06,CUST-631,Laptop,7,1749.77,WEST,Alice Johnson,0.15,Pending,10411.13
+ORD-1923,2024-04-06,CUST-959,Keyboard,7,214.84,NORTH,Carol White,0.04,Refunded,1443.72
+ORD-1414,2023-07-27,CUST-169,Webcam,33,1473.98,SOUTH,  Alice Johnson,0.01,Cancelled,48154.93
+ORD-1453,2023-08-15,CUST-202,Laptop,41,1051.3,SOUTH,  Alice Johnson,0.25,Completed,32327.48
+ORD-2532,2025-02-05,CUST-643,Tablet,2,1058.1,central,  Alice Johnson,0.21,Completed,1671.8
+ORD-2356,2024-11-09,CUST-224,Tablet,-3,84.87,South,eva martinez,0.11,Refunded,226.6
+ORD-1393,2023-07-16,CUST-693,Mouse,41,896.78,west,,0.02,Pending,36032.62
+ORD-1237,2023-04-29,CUST-680,Laptop,5,1279.67,,carol white,0.25,Cancelled,4798.76
+ORD-1210,2023-04-16,CUST-961,Monitor,26,1579.24,east,David Lee,0.19,Cancelled,33258.79
+ORD-1211,2023-04-16,CUST-754,Mouse,13,1515.83,North,Bob Smith,0.17,Completed,16355.81
+ORD-1701,2023-12-17,CUST-791,Mouse,30,1347.46,West,Eva Martinez,0.1,Pending,36381.42
+ORD-2851,2025-07-14,CUST-758,Laptop,37,436.41,WEST,  Alice Johnson,0.17,Refunded,13402.15
+ORD-2681,2025-04-20,CUST-504,Keyboard,20,423.49,north,carol white,0.29,Cancelled,6013.56
+ORD-1807,2024-02-08,CUST-392,Mouse,3,1505.57,central,BOB SMITH,0.02,Pending,4426.38
+ORD-2607,2025-03-14,CUST-918,Laptop,49,694.26,NORTH,Carol White,0.23,Cancelled,26194.43
+ORD-2053,2024-06-10,CUST-837,Webcam,-3,165.69,South,carol white,0.3,Refunded,347.95
+ORD-1532,2023-09-24,CUST-954,Phone,17,279.15,east,carol white,0.29,Pending,3369.34
+ORD-2541,2025-02-09,CUST-724,Keyboard,44,1619.5,Central,Eva Martinez,0.14,Refunded,61281.88
+ORD-1306,2023-06-03,CUST-584,Laptop,44,1766.82,West,BOB SMITH,0.26,Pending,57527.66
+ORD-2896,2025-08-06,CUST-986,Monitor,24,1677.84,  North  , Bob Smith,0.26,Refunded,29798.44
+ORD-2514,2025-01-27,CUST-820,Tablet,28,417.38,SOUTH,Bob Smith,0.2,Cancelled,9349.31
+ORD-1808,2024-02-09,CUST-340,Headphones,21,1413.48,WEST,BOB SMITH,0.01,Refunded,29386.25
+ORD-1069,2023-02-04,CUST-743,Headphones,48,1085.76,central,BOB SMITH,0.08,Refunded,47947.16
+ORD-1220,2023-04-21,CUST-897,Keyboard,31,880.63,central,  Alice Johnson,0.03,Refunded,26480.54
+ORD-2922,2025-08-19,CUST-195,Keyboard,22,1361.62,SOUTH,carol white,0.05,Pending,28457.86
+ORD-2455,2024-12-28,CUST-607,Webcam,5,1960.57,West,eva martinez,0.2,Cancelled,7842.28
+ORD-1471,2023-08-24,CUST-726,Tablet,21,549.91,North, Bob Smith,0.08,Cancelled,10624.26
+ORD-1368,2023-07-04,CUST-985,Laptop,-1,1464.27,North,David Lee,0.03,Pending,1420.34
+ORD-1239,2023-04-30,CUST-187,Laptop,37,379.21,central,eva martinez,0.11,Refunded,12487.39
+ORD-1231,2023-04-26,CUST-926,Tablet,25,147.06, South,Alice Johnson,0.2,Pending,2941.2
+ORD-2284,2024-10-04,CUST-141,Keyboard,12,245.19,Central,  Alice Johnson,0.01,Refunded,2912.86
+ORD-1196,2023-04-09,CUST-564,Tablet,-2,188.07,  North  ,,0.29,Pending,267.06
+ORD-1099,2023-02-19,CUST-818,Tablet,17,866.57,Central,,0.07,Pending,13700.47
+ORD-2781,2025-06-09,CUST-228,Tablet,24,1847.59,North,David Lee,0.13,Cancelled,38577.68
+ORD-2673,2025-04-16,CUST-790,Mouse,11,584.38,CENTRAL, Bob Smith,0.27,Completed,4692.57
+ORD-1746,2024-01-09,CUST-251,Keyboard,24,1420.09,SOUTH,Carol White,0.25,Refunded,25561.62
+ORD-1366,2023-07-03,CUST-592,Headphones,14,1194.51,  North  ,Carol White,0.1,Refunded,15050.83
+ORD-1741,2024-01-06,CUST-813,Mouse,7,1044.21, South,BOB SMITH,0.07,Cancelled,6797.81
+ORD-2492,2025-01-16,CUST-489,Tablet,47,75.1,west,  Alice Johnson,0.07,Pending,3282.62
+ORD-2629,2025-03-25,CUST-140,Mouse,14,1134.81,west,  Alice Johnson,0.24,Pending,12074.38
+ORD-2978,2025-09-16,CUST-791,Laptop,5,696.83, South, Bob Smith,0.12,Pending,3066.05
+ORD-2975,2025-09-14,CUST-938,Mouse,20,1783.77,South,alice johnson,0.22,Refunded,27826.81
+ORD-1251,2023-05-06,CUST-662,Tablet,43,1229.95,west,Bob Smith,0.02,Completed,51830.09
+ORD-1889,2024-03-20,CUST-286,Keyboard,23,1636.71,North,David Lee,0.18,Refunded,30868.35
+ORD-2835,2025-07-06,CUST-470,Monitor,50,391.18,NORTH,BOB SMITH,0.13,Completed,17016.33
+ORD-1514,2023-09-15,CUST-889,Tablet,18,1921.61,,  Alice Johnson,0.11,Cancelled,30784.19
+ORD-2983,2025-09-18,CUST-773,Tablet,25,1299.68,  North  ,,0.15,Refunded,27618.2
+ORD-1637,2023-11-15,CUST-690,Keyboard,26,411.84,Central,David Lee,0.15,Pending,9101.66
+ORD-2103,2024-07-05,CUST-321,Keyboard,-1,974.99,north,Bob Smith,0.05,Completed,926.24
+ORD-2716,2025-05-08,CUST-219,Webcam,36,497.05,CENTRAL,Alice Johnson,0.14,Cancelled,15388.67
+ORD-1925,2024-04-07,CUST-736,Webcam,50,1595.55,,Bob Smith,0.26,Cancelled,59035.35
+ORD-2723,2025-05-11,CUST-199,Tablet,17,1135.49,South,Bob Smith,0.27,Cancelled,14091.43
+ORD-2157,2024-08-01,CUST-744,Keyboard,46,681.44,North,BOB SMITH,0.08,Refunded,28838.54
+ORD-2526,2025-02-02,CUST-400,Webcam,33,542.04,East,Carol White,0.17,Cancelled,14846.48
+ORD-2461,2024-12-31,CUST-990,Headphones,4,963.75,  North  ,carol white,0.22,Refunded,3006.9
+ORD-1538,2023-09-27,CUST-230,Laptop,18,641.82,West,Carol White,0.22,Cancelled,9011.15
+ORD-2036,2024-06-02,CUST-286,Headphones,45,481.13,South,eva martinez,0.21,Refunded,17104.17
+ORD-1792,2024-02-01,CUST-869,Monitor,15,424.44,  North  ,alice johnson,0.26,Refunded,4711.28
+ORD-2909,2025-08-12,CUST-420,Monitor,50,564.99,South,carol white,0.05,Pending,26837.02
+ORD-1836,2024-02-23,CUST-812,Laptop,27,274.11,WEST,  Alice Johnson,0.12,Refunded,6512.85
+ORD-2068,2024-06-18,CUST-401,Tablet,8,943.77,NORTH,carol white,0.21,Completed,5964.63
+ORD-1485,2023-08-31,CUST-218,Webcam,0,380.97,NORTH,eva martinez,0.29,Completed,0.0
+ORD-2991,2025-09-22,CUST-880,Headphones,18,927.21,NORTH,Alice Johnson,0.09,Pending,15187.7
+ORD-1495,2023-09-05,CUST-451,Webcam,-1,700.09, South,Bob Smith,0.15,Completed,595.08
+ORD-2362,2024-11-12,CUST-826,Keyboard,11,702.23,East,alice johnson,0.09,Pending,7029.32
+ORD-2604,2025-03-13,CUST-952,Monitor,32,1129.35,SOUTH,,0.21,Completed,28549.97
+ORD-2432,2024-12-17,CUST-990,Tablet,37,1581.2,CENTRAL,Carol White,0.03,Cancelled,56749.27
+ORD-1654,2023-11-24,CUST-541,Mouse,47,767.41,WEST,  Alice Johnson,0.09,Refunded,32822.13
+ORD-1859,2024-03-05,CUST-324,Monitor,46,244.13,SOUTH,Alice Johnson,0.29,Refunded,7973.29
+ORD-2512,2025-01-26,CUST-878,Phone,-4,143.34,South, Bob Smith,0.25,Refunded,430.02
+ORD-2490,2025-01-15,CUST-979,Headphones,45,1787.93,South,carol white,0.17,Completed,66779.19
+ORD-1038,2023-01-20,CUST-877,Laptop,7,55.97,CENTRAL,Eva Martinez,0.03,Completed,380.04
+ORD-1433,2023-08-05,CUST-367,Webcam,8,99.31,west,Eva Martinez,0.14,Refunded,683.25
+ORD-1374,2023-07-07,CUST-499,Tablet,41,1636.11,East,David Lee,0.27,Refunded,48968.77
+ORD-2054,2024-06-11,CUST-516,Monitor,13,1780.93,  North  ,  Alice Johnson,0.06,Refunded,21762.96
+ORD-1710,2023-12-22,CUST-186,Mouse,23,195.32,WEST,carol white,0.21,Completed,3548.96
+ORD-1921,2024-04-05,CUST-353,Mouse,42,1212.84,NORTH,  Alice Johnson,0.0,Completed,50939.28
+ORD-1774,2024-01-23,CUST-709,Webcam,22,682.49,North,eva martinez,0.08,Pending,13813.6
+ORD-2801,2025-06-19,CUST-383,Phone,17,1570.22,  North  ,David Lee,0.14,Cancelled,22956.62
+ORD-2029,2024-05-29,CUST-784,Monitor,34,1108.58,NORTH,alice johnson,0.06,Cancelled,35430.22
+ORD-2827,2025-07-02,CUST-531,Tablet,38,1006.26,South,Carol White,0.21,Refunded,30207.93
+ORD-2625,2025-03-23,CUST-743,Phone,30,1888.58,east,eva martinez,0.09,Pending,51558.23
+ORD-1416,2023-07-28,CUST-982,Mouse,37,152.57,CENTRAL,Eva Martinez,0.19,Pending,4572.52
+ORD-2594,2025-03-08,CUST-108,Webcam,8,1680.27,east,Alice Johnson,0.17,Pending,11156.99
+ORD-2177,2024-08-11,CUST-635,Monitor,-5,1419.07,east,carol white,0.2,Refunded,5676.28
+ORD-2552,2025-02-15,CUST-753,Mouse,22,1397.19,WEST,BOB SMITH,0.21,Completed,24283.16
+ORD-2452,2024-12-27,CUST-940,Monitor,3,306.45,central,alice johnson,0.05,Refunded,873.38
+ORD-1115,2023-02-27,CUST-670,Laptop,8,1820.81,CENTRAL,BOB SMITH,0.04,Refunded,13983.82
+ORD-1324,2023-06-12,CUST-789,Headphones,5,435.72,SOUTH,carol white,0.18,Cancelled,1786.45
+ORD-2516,2025-01-28,CUST-202,Headphones,27,484.88,CENTRAL,Carol White,0.03,Refunded,12699.01
+ORD-1438,2023-08-08,CUST-344,Headphones,14,1707.0,NORTH,Carol White,0.2,Cancelled,19118.4
+ORD-1298,2023-05-30,CUST-785,Laptop,21,366.01,WEST,carol white,0.04,Cancelled,7378.76
+ORD-2709,2025-05-04,CUST-750,Phone,9,1670.14,NORTH,Bob Smith,0.03,Cancelled,14580.32
+ORD-2403,2024-12-02,CUST-974,Tablet,28,1560.16,WEST,Bob Smith,0.27,Completed,31889.67
+ORD-1585,2023-10-20,CUST-139,Keyboard,26,1971.4,SOUTH,alice johnson,0.05,Completed,48693.58
+ORD-1352,2023-06-26,CUST-663,Mouse,38,1168.49,South, Bob Smith,0.02,Completed,43514.57
+ORD-2846,2025-07-12,CUST-987,Phone,44,884.94,NORTH, Bob Smith,0.17,Completed,32318.01
+ORD-1543,2023-09-29,CUST-981,Keyboard,20,1760.48,Central,Eva Martinez,0.18,Cancelled,28871.87
+ORD-1507,2023-09-11,CUST-749,Mouse,1,1114.33,South,,0.11,Pending,991.75
+ORD-1554,2023-10-05,CUST-995,Laptop,36,1560.42,east,David Lee,0.09,Refunded,51119.36
+ORD-2739,2025-05-19,CUST-524,Headphones,30,844.83,CENTRAL,Bob Smith,0.08,Pending,23317.31
+ORD-2290,2024-10-07,CUST-767,Mouse,11,306.42,West,Eva Martinez,0.0,Refunded,3370.62
+ORD-1861,2024-03-06,CUST-546,Keyboard,28,554.54,north,  Alice Johnson,0.11,Refunded,13819.14
+ORD-2617,2025-03-19,CUST-794,Phone,8,647.23,East, Bob Smith,0.16,Refunded,4349.39
+ORD-1120,2023-03-02,CUST-886,Webcam,38,1619.53,East,Eva Martinez,0.15,Cancelled,52310.82
+ORD-2381,2024-11-21,CUST-621,Headphones,35,1343.58,CENTRAL,Carol White,0.27,Completed,34328.47
+ORD-1367,2023-07-03,CUST-318,Keyboard,5,607.78,West,carol white,0.16,Pending,2552.68
+ORD-2004,2024-05-17,CUST-766,Phone,0,1328.35,CENTRAL,Carol White,0.0,Cancelled,0.0
+ORD-1247,2023-05-04,CUST-228,Laptop,11,781.11,SOUTH,Alice Johnson,0.04,Cancelled,8248.52
+ORD-2493,2025-01-16,CUST-424,Webcam,44,857.55,  North  ,BOB SMITH,0.27,Refunded,27544.51
+ORD-1561,2023-10-08,CUST-266,Keyboard,-2,469.51,Central,David Lee,0.17,Cancelled,779.39
+ORD-1135,2023-03-09,CUST-422,Laptop,6,545.7,Central,,0.04,Completed,3143.23
+ORD-2305,2024-10-14,CUST-786,Monitor,44,917.81,central,Bob Smith,0.08,Refunded,37152.95
+ORD-1982,2024-05-06,CUST-479,Keyboard,14,695.09,East,  Alice Johnson,0.23,Refunded,7493.07
+ORD-2106,2024-07-07,CUST-383,Webcam,9,692.27,west,alice johnson,0.11,Cancelled,5545.08
+ORD-1361,2023-06-30,CUST-969,Webcam,3,354.08,south,Bob Smith,0.11,Refunded,945.39
+ORD-2310,2024-10-17,CUST-521,Keyboard,11,999.32,east,  Alice Johnson,0.03,Refunded,10662.74
+ORD-1755,2024-01-13,CUST-535,Tablet,-3,833.94, South,BOB SMITH,0.29,Refunded,1776.29
+ORD-2117,2024-07-12,CUST-332,Keyboard,38,429.6,North,eva martinez,,Completed,16161.55
+ORD-2869,2025-07-23,CUST-229,Laptop,6,1112.29,east,Eva Martinez,0.08,Completed,
+ORD-1109,2023-02-24,CUST-267,Webcam,19,785.55,east,  Alice Johnson,0.25,Refunded,11194.09
+ORD-1381,2023-07-10,CUST-813,Mouse,3,32.75,NORTH,alice johnson,0.24,Cancelled,74.67
+ORD-2511,2025-01-25,CUST-200,Keyboard,1,1121.99,east,Eva Martinez,0.0,Cancelled,1121.99
+ORD-2273,2024-09-28,CUST-790,Tablet,17,135.36,,alice johnson,0.28,Completed,1656.81
+ORD-2380,2024-11-21,CUST-398,Monitor,28,360.88,south,Alice Johnson,0.28,Pending,7275.34
+ORD-2866,2025-07-22,CUST-722,Phone,50,630.89,,alice johnson,0.11,Refunded,28074.6
+ORD-1679,2023-12-06,CUST-793,Webcam,47,1181.84,East,carol white,0.08,Completed,51102.76
+ORD-2237,2024-09-10,CUST-372,Monitor,15,1572.91,east,alice johnson,0.29,Cancelled,16751.49
+ORD-2583,2025-03-02,CUST-685,Laptop,40,973.64,north,eva martinez,0.25,Pending,29209.2
+ORD-2769,2025-06-03,CUST-565,Mouse,31,384.95,North,David Lee,0.06,Cancelled,11217.44
+ORD-2164,2024-08-05,CUST-411,Keyboard,38,204.42,  North  ,eva martinez,0.11,Pending,6913.48
+ORD-1888,2024-03-20,CUST-572,Monitor,47,631.76,east,,0.28,Completed,21378.76
+ORD-2543,2025-02-10,CUST-491,Laptop,36,140.6,NORTH,David Lee,0.07,Completed,4707.29
+ORD-1787,2024-01-29,CUST-861,Keyboard,1,1671.86,NORTH,Alice Johnson,0.07,Pending,1554.83
+ORD-2190,2024-08-18,CUST-857,Webcam,8,1281.17,west,Bob Smith,0.19,Refunded,8301.98
+ORD-2366,2024-11-14,CUST-114,Phone,37,1065.1,East,alice johnson,0.01,Cancelled,39014.61
+ORD-2345,2024-11-03,CUST-552,Keyboard,5,1774.96,central,Bob Smith,0.08,Pending,8164.82
+ORD-2554,2025-02-16,CUST-570,Webcam,46,1751.24,south,  Alice Johnson,0.07,Cancelled,74918.05
+ORD-2078,2024-06-23,CUST-666,Keyboard,8,1131.78,North,Alice Johnson,0.22,Refunded,7062.31
+ORD-1692,2023-12-13,CUST-540,Laptop,16,83.07,North,Alice Johnson,,Completed,1275.96
+ORD-1233,2023-04-27,CUST-345,Phone,17,598.39,east,eva martinez,0.22,Cancelled,7934.65
+ORD-2091,2024-06-29,CUST-336,Mouse,-4,273.75,North,,0.13,Cancelled,952.65
+ORD-2609,2025-03-15,CUST-721,Laptop,22,1084.33,NORTH,Eva Martinez,0.1,Completed,21469.73
+ORD-1914,2024-04-02,CUST-765,Monitor,21,912.03,West,Eva Martinez,0.17,Completed,15896.68
+ORD-2274,2024-09-29,CUST-956,Headphones,44,1085.7,NORTH,David Lee,0.12,Cancelled,42038.3
+ORD-1480,2023-08-29,CUST-779,Headphones,16,1953.46, South, Bob Smith,0.15,Cancelled,26567.06
+ORD-1519,2023-09-17,CUST-859,Headphones,42,313.97,north,,0.06,Completed,12395.54
+ORD-1635,2023-11-14,CUST-218,Monitor,25,1184.73,Central,eva martinez,0.23,Completed,22806.05
+ORD-2303,2024-10-13,CUST-441,Phone,32,621.6, South, Bob Smith,0.2,Cancelled,15912.96
+ORD-2605,2025-03-13,CUST-393,Monitor,11,79.03,  North  ,BOB SMITH,0.14,Refunded,747.62
+ORD-2208,2024-08-27,CUST-805,Monitor,49,1224.5,north,Eva Martinez,0.16,Completed,50400.42
+ORD-1583,2023-10-19,CUST-491,Tablet,3,141.61,Central,David Lee,0.26,Pending,314.37
+ORD-2753,2025-05-26,CUST-341,Mouse,6,1373.08,north, Bob Smith,0.23,Pending,6343.63
+ORD-1254,2023-05-08,CUST-640,Keyboard,16,229.82,  North  ,eva martinez,0.25,Refunded,2757.84
+ORD-1535,2023-09-25,CUST-665,Monitor,12,298.85,CENTRAL,Carol White,0.17,Pending,2976.55
+ORD-1450,2023-08-14,CUST-569,Tablet,48,425.93,South,eva martinez,0.0,Completed,20444.64
+ORD-1049,2023-01-25,CUST-204,Webcam,47,62.47,CENTRAL, Bob Smith,0.01,Cancelled,2906.73
+ORD-2425,2024-12-13,CUST-440,Monitor,6,281.64,east, Bob Smith,0.06,Cancelled,1588.45
+ORD-2491,2025-01-15,CUST-646,Mouse,32,672.48,central,Bob Smith,0.11,Cancelled,19152.23
+ORD-2368,2024-11-15,CUST-517,Headphones,28,730.18,west,  Alice Johnson,0.22,Completed,15947.13
+ORD-1757,2024-01-14,CUST-280,Tablet,48,1125.23,SOUTH,Eva Martinez,0.23,Pending,41588.5
+ORD-1736,2024-01-04,CUST-524,Keyboard,21,1055.53,NORTH,Alice Johnson,0.21,Cancelled,17511.24
+ORD-2138,2024-07-23,CUST-112,Mouse,14,1923.91,South,carol white,0.05,Refunded,25588.0
+ORD-2510,2025-01-25,CUST-544,Phone,3,358.78,NORTH,Eva Martinez,0.12,Refunded,947.18
+ORD-2877,2025-07-27,CUST-490,Tablet,3,366.8,East,  Alice Johnson,0.25,Refunded,825.3
+ORD-1173,2023-03-28,CUST-494,Phone,33,1262.04,West,alice johnson,0.2,Refunded,33317.86
+ORD-1865,2024-03-08,CUST-444,Headphones,4,421.09,WEST,Carol White,0.08,Cancelled,1549.61
+ORD-2169,2024-08-07,CUST-882,Webcam,18,394.23,East,alice johnson,0.05,Pending,6741.33
+ORD-1764,2024-01-18,CUST-355,Phone,37,1018.31,,alice johnson,0.2,Refunded,30141.98
+ORD-2764,2025-06-01,CUST-382,Monitor,27,687.22,central,alice johnson,0.09,Refunded,16885.0
+ORD-2721,2025-05-10,CUST-604,Mouse,44,1493.68,CENTRAL,carol white,0.0,Pending,65721.92
+ORD-2370,2024-11-16,CUST-330,Mouse,18,1084.05,  North  ,Eva Martinez,0.12,Completed,17171.35
+ORD-1745,2024-01-08,CUST-349,Webcam,8,1222.72,CENTRAL,,0.26,Pending,7238.5
+ORD-1299,2023-05-30,CUST-597,Mouse,31,1500.9,north,Alice Johnson,0.22,Refunded,36291.76
+ORD-1023,2023-01-12,CUST-127,Webcam,50,151.97,NORTH,eva martinez,0.13,Pending,6610.7
+ORD-2645,2025-04-02,CUST-235,Mouse,39,452.07, South,carol white,0.29,Cancelled,12517.82
+ORD-1986,2024-05-08,CUST-449,Phone,30,814.35,South, Bob Smith,0.06,Pending,22964.67
+ORD-1063,2023-02-01,CUST-227,Mouse,31,66.86,CENTRAL,carol white,0.2,Refunded,1658.13
+ORD-1807,2024-02-08,CUST-392,Mouse,3,1505.57,central,BOB SMITH,0.02,Pending,4426.38
+ORD-1730,2024-01-01,CUST-586,Monitor,26,1380.42,north,  Alice Johnson,0.15,Cancelled,30507.28
+ORD-1881,2024-03-16,CUST-778,Tablet,45,858.67,WEST,  Alice Johnson,0.03,Completed,37480.95
+ORD-1281,2023-05-21,CUST-335,Keyboard,25,837.75,central, Bob Smith,0.1,Pending,18849.38
+ORD-1256,2023-05-09,CUST-721,Tablet,0,142.69,Central,Alice Johnson,0.25,Refunded,0.0
+ORD-1354,2023-06-27,CUST-151,Phone,35,1624.04,North,alice johnson,0.06,Pending,53430.92
+ORD-1555,2023-10-05,CUST-516,Monitor,46,222.48,WEST,David Lee,0.29,Refunded,7266.2
+ORD-1275,2023-05-18,CUST-330,Phone,50,1780.64,Central,  Alice Johnson,0.13,Refunded,77457.84
+ORD-2990,2025-09-22,CUST-819,Keyboard,11,658.97,South,,0.11,Refunded,6451.32
+ORD-1351,2023-06-25,CUST-976,Keyboard,-4,740.49, South,Bob Smith,0.2,Cancelled,2369.57
+ORD-2701,2025-04-30,CUST-125,Phone,13,1670.82,West,carol white,0.28,Completed,15638.88
+ORD-2867,2025-07-22,CUST-251,Laptop,12,1952.6,CENTRAL,eva martinez,0.06,Cancelled,22025.33
+ORD-2299,2024-10-11,CUST-193,Headphones,35,1405.58,Central,,0.12,Pending,43291.86
+ORD-1297,2023-05-29,CUST-385,Keyboard,16,1254.4,South,Eva Martinez,,Completed,17260.54
+ORD-2732,2025-05-16,CUST-813,Headphones,40,334.07, South, Bob Smith,0.12,Pending,
+ORD-2790,2025-06-14,CUST-700,Laptop,-1,1422.69,WEST,Alice Johnson,0.25,Refunded,1067.02
+ORD-1869,2024-03-10,CUST-514,Headphones,7,1411.66,West,eva martinez,0.11,Completed,8794.64
+ORD-1650,2023-11-22,CUST-854,Keyboard,30,1584.22,south,,0.22,Completed,37070.75
+ORD-1030,2023-01-16,CUST-529,Headphones,47,549.78,East,alice johnson,0.06,Cancelled,24289.28
+ORD-1270,2023-05-16,CUST-548,Phone,24,1215.85,north,Carol White,0.17,Cancelled,24219.73
+ORD-2693,2025-04-26,CUST-490,Laptop,26,1423.39,CENTRAL,David Lee,0.07,Pending,34417.57
+ORD-1932,2024-04-11,CUST-677,Mouse,35,1245.54,West,David Lee,0.26,Pending,32259.49
+ORD-2280,2024-10-02,CUST-788,Webcam,36,83.71,east,Carol White,0.16,Pending,2531.39
+ORD-2223,2024-09-03,CUST-370,Tablet,41,306.22,central,David Lee,,Cancelled,11676.17
+ORD-1025,2023-01-13,CUST-303,Headphones,3,464.15,WEST,Bob Smith,0.24,Completed,1058.26
+ORD-2393,2024-11-27,CUST-295,Phone,19,1573.13,East,alice johnson,0.22,Completed,23313.79
+ORD-1078,2023-02-09,CUST-777,Monitor,12,1132.33, South,Alice Johnson,0.18,Completed,11142.13
+ORD-1857,2024-03-04,CUST-325,Keyboard,49,645.11,north,Bob Smith,,Completed,27184.94
+ORD-1032,2023-01-17,CUST-559,Keyboard,12,1726.98,NORTH,David Lee,0.09,Cancelled,18858.62
+ORD-1394,2023-07-17,CUST-853,Keyboard,3,1194.31,south,carol white,0.26,Pending,2651.37
+ORD-2550,2025-02-14,CUST-337,Webcam,39,227.64,West,Carol White,0.17,Pending,7368.71
+ORD-1494,2023-09-05,CUST-834,Headphones,27,322.44,East,BOB SMITH,0.03,Cancelled,8444.7
+ORD-1611,2023-11-02,CUST-621,Mouse,39,1037.09,South,David Lee,,Pending,31548.28
+ORD-1163,2023-03-23,CUST-981,Tablet,1,1477.86,north,Eva Martinez,0.2,Pending,1182.29
+ORD-1203,2023-04-12,CUST-880,Webcam,37,128.95,East,carol white,0.11,Refunded,4246.32
+ORD-2007,2024-05-18,CUST-927,Headphones,8,775.34,CENTRAL,Alice Johnson,,Cancelled,
+ORD-2858,2025-07-18,CUST-802,Headphones,-3,1526.92,south,,0.22,Refunded,3572.99
+ORD-2285,2024-10-04,CUST-881,Tablet,49,1616.14,north,  Alice Johnson,0.27,Completed,57809.33
+ORD-2802,2025-06-20,CUST-979,Mouse,28,164.69,central,Eva Martinez,0.08,Completed,4242.41
+ORD-2159,2024-08-02,CUST-154,Headphones,29,368.03,,carol white,0.29,Pending,7577.74
+ORD-1824,2024-02-17,CUST-517,Headphones,7,970.5,SOUTH,David Lee,0.16,Completed,5706.54
+ORD-1099,2023-02-19,CUST-818,Tablet,17,866.57,Central,,0.07,Pending,13700.47
+ORD-1602,2023-10-29,CUST-508,Tablet,41,1046.09,north,  Alice Johnson,0.04,Completed,41174.1
+ORD-1482,2023-08-30,CUST-999,Webcam,-5,637.76,Central,  Alice Johnson,0.1,Completed,2869.92
+ORD-1873,2024-03-12,CUST-578,Tablet,5,1230.39,East,Eva Martinez,0.23,Completed,4737.0
+ORD-2407,2024-12-04,CUST-619,Phone,50,1741.07,north, Bob Smith,0.3,Cancelled,60937.45
+ORD-1218,2023-04-20,CUST-265,Monitor,32,1798.34,SOUTH,  Alice Johnson,0.16,Cancelled,48339.38
+ORD-2982,2025-09-18,CUST-723,Tablet,11,502.75,NORTH,carol white,0.14,Pending,4756.02
+ORD-2001,2024-05-15,CUST-280,Keyboard,29,771.75,West,alice johnson,0.18,Refunded,18352.22
+ORD-2640,2025-03-31,CUST-434,Keyboard,2,897.49, South,Eva Martinez,0.15,Completed,1525.73
+ORD-1817,2024-02-13,CUST-492,Headphones,50,611.61,NORTH,eva martinez,,Cancelled,27216.64
+ORD-2175,2024-08-10,CUST-331,Phone,2,1901.47,SOUTH,  Alice Johnson,0.13,Cancelled,3308.56
+ORD-1059,2023-01-30,CUST-144,Headphones,3,575.51,CENTRAL,David Lee,0.26,Pending,1277.63
+ORD-1321,2023-06-10,CUST-984,Laptop,5,1454.48,north,alice johnson,0.16,Pending,6108.82
+ORD-1316,2023-06-08,CUST-541,Laptop,23,1983.01,East,carol white,0.14,Refunded,39223.94
+ORD-1073,2023-02-06,CUST-691,Webcam,24,1398.27,East,Bob Smith,0.25,Pending,25168.86
+ORD-1162,2023-03-23,CUST-148,Phone,32,891.49,CENTRAL,BOB SMITH,0.24,Completed,21681.04
+ORD-1579,2023-10-17,CUST-263,Tablet,50,831.96,north, Bob Smith,0.12,Pending,36606.24
+ORD-1990,2024-05-10,CUST-942,Monitor,40,1102.28,East,BOB SMITH,0.05,Pending,41886.64
+ORD-1576,2023-10-16,CUST-930,Mouse,17,1531.43,west,David Lee,0.24,Completed,19786.08
+ORD-2628,2025-03-25,CUST-761,Headphones,11,302.7,east,carol white,0.05,Completed,3163.21
+ORD-1617,2023-11-05,CUST-128,Webcam,10,1656.97, South,BOB SMITH,0.22,Pending,12924.37
+ORD-2902,2025-08-09,CUST-447,Laptop,8,1581.09,  North  ,Alice Johnson,0.21,Refunded,9992.49
+ORD-1045,2023-01-23,CUST-259,Keyboard,43,214.99, South,Alice Johnson,0.14,Pending,7950.33
+ORD-2000,2024-05-15,CUST-545,Monitor,21,643.07,North,David Lee,0.22,Pending,10533.49
+ORD-2523,2025-01-31,CUST-432,Phone,6,1492.58,CENTRAL,  Alice Johnson,0.18,Refunded,7343.49
+ORD-2342,2024-11-02,CUST-874,Keyboard,27,367.03,central,alice johnson,0.0,Refunded,9909.81
+ORD-1572,2023-10-14,CUST-921,Laptop,6,987.98, South,Eva Martinez,0.27,Pending,4327.35
+ORD-1076,2023-02-08,CUST-171,Headphones,40,1265.78,west,Alice Johnson,0.26,Pending,37467.09
+ORD-2967,2025-09-10,CUST-385,Monitor,45,1955.79,north,carol white,0.04,Pending,84490.13
+ORD-2450,2024-12-26,CUST-779,Webcam,10,1784.73,central, Bob Smith,0.15,Cancelled,15170.2
+ORD-1771,2024-01-21,CUST-783,Tablet,42,67.94,west,eva martinez,0.18,Cancelled,2339.85
+ORD-2424,2024-12-13,CUST-453,Tablet,4,128.71,north, Bob Smith,0.0,Completed,514.84
+ORD-1483,2023-08-30,CUST-237,Keyboard,-5,1734.88,central,eva martinez,0.17,Completed,
+ORD-1948,2024-04-19,CUST-418,Mouse,6,978.39,CENTRAL, Bob Smith,0.11,Completed,5224.6
+ORD-1855,2024-03-03,CUST-919,Mouse,29,393.17,CENTRAL,Carol White,0.22,Refunded,8893.51
+ORD-1030,2023-01-16,CUST-529,Headphones,47,549.78,East,alice johnson,0.06,Cancelled,24289.28
+ORD-2784,2025-06-11,CUST-310,Phone,32,731.51, South,,0.08,Cancelled,21535.65
+ORD-2551,2025-02-14,CUST-572,Webcam,28,559.13,South,alice johnson,0.14,Refunded,13463.85
+ORD-1819,2024-02-14,CUST-256,Monitor,40,1572.04,north,Carol White,0.17,Completed,52191.73
+ORD-2351,2024-11-06,CUST-234,Laptop,4,1283.25,WEST,Carol White,0.01,Completed,5081.67
+ORD-1838,2024-02-24,CUST-977,Monitor,39,924.14,SOUTH,,0.26,Cancelled,26670.68
+ORD-2326,2024-10-25,CUST-891,Webcam,24,677.65,west, Bob Smith,0.13,Pending,14149.33
+ORD-2502,2025-01-21,CUST-170,Headphones,16,119.08,,Bob Smith,0.16,Completed,1600.44
+ORD-2775,2025-06-06,CUST-711,Laptop,25,1106.71,north,  Alice Johnson,0.05,Completed,26284.36
+ORD-2606,2025-03-14,CUST-894,Tablet,11,640.72,North,Eva Martinez,0.21,Refunded,5567.86
+ORD-2933,2025-08-24,CUST-675,Webcam,6,530.71,central,  Alice Johnson,0.17,Pending,2642.94
+ORD-2612,2025-03-17,CUST-324,Laptop,34,1841.66,south,Alice Johnson,0.14,Refunded,53850.14
+ORD-1344,2023-06-22,CUST-573,Mouse,18,1111.79,West,alice johnson,0.09,Pending,18211.12
+ORD-1044,2023-01-23,CUST-384,Keyboard,26,342.15,SOUTH, Bob Smith,0.11,Refunded,7917.35
+ORD-2576,2025-02-27,CUST-303,Monitor,13,1685.4,,Bob Smith,0.18,Completed,17966.36
+ORD-1168,2023-03-26,CUST-911,Phone,48,1964.41,,  Alice Johnson,0.29,Cancelled,66947.09
+ORD-1303,2023-06-01,CUST-840,Phone,50,722.35,Central,carol white,0.11,Cancelled,32144.58
+ORD-1350,2023-06-25,CUST-982,Tablet,7,285.43,east,  Alice Johnson,0.2,Completed,
+ORD-2676,2025-04-18,CUST-923,Monitor,0,853.43,central,Carol White,0.01,Pending,0.0
+ORD-2976,2025-09-15,CUST-736,Keyboard,1,689.1,east,,0.11,Pending,613.3
+ORD-1892,2024-03-22,CUST-488,Phone,50,1071.64,east,Carol White,0.25,Cancelled,40186.5
+ORD-2972,2025-09-13,CUST-965,Phone,49,704.26,central,Eva Martinez,0.05,Pending,32783.3
+ORD-1693,2023-12-13,CUST-904,Headphones,18,1709.12,North,eva martinez,0.08,Pending,28303.03
+ORD-1411,2023-07-25,CUST-290,Phone,29,1307.97,NORTH,,0.08,Completed,34896.64
+ORD-1429,2023-08-03,CUST-697,Webcam,11,1236.28, South,Bob Smith,0.22,Cancelled,10607.28
+ORD-2468,2025-01-04,CUST-567,Phone,33,1466.25,West, Bob Smith,0.18,Cancelled,39676.73
+ORD-2401,2024-12-01,CUST-891,Headphones,19,1356.94,central,Bob Smith,0.22,Refunded,20109.85
+ORD-2395,2024-11-28,CUST-620,Laptop,32,240.97,West,eva martinez,0.19,Refunded,6245.94
+ORD-2593,2025-03-07,CUST-381,Phone,36,1946.68,North,Bob Smith,0.23,Pending,53961.97
+ORD-1353,2023-06-26,CUST-200,Phone,-5,473.66,WEST,Alice Johnson,0.28,Cancelled,1705.18
+ORD-2463,2025-01-01,CUST-995,Headphones,5,1644.37,NORTH,Eva Martinez,0.09,Refunded,7481.88
+ORD-2102,2024-07-05,CUST-296,Tablet,30,1404.54,south,Alice Johnson,0.27,Refunded,30759.43
+ORD-1530,2023-09-23,CUST-658,Webcam,5,1413.22, South,BOB SMITH,0.23,Pending,5440.9
+ORD-1185,2023-04-03,CUST-798,Tablet,12,655.78,central,eva martinez,0.15,Completed,6688.96
+ORD-2271,2024-09-27,CUST-193,Tablet,24,1189.96,  North  ,David Lee,,Refunded,25131.96
+ORD-2328,2024-10-26,CUST-985,Mouse,27,291.06, South,Carol White,0.03,Pending,7622.86
+ORD-2997,2025-09-25,CUST-990,Headphones,17,1180.1,West, Bob Smith,0.2,Refunded,16049.36
+ORD-2233,2024-09-08,CUST-657,Tablet,13,986.45,,Bob Smith,0.09,Completed,11669.7
+ORD-1300,2023-05-31,CUST-319,Phone,24,836.22,south,BOB SMITH,0.03,Cancelled,19467.2
+ORD-2986,2025-09-20,CUST-373,Phone,1,140.35,  North  ,Eva Martinez,0.11,Pending,124.91
+ORD-2085,2024-06-26,CUST-460,Headphones,36,1252.39,North,alice johnson,0.21,Refunded,
+ORD-2210,2024-08-28,CUST-581,Mouse,49,989.19,west,BOB SMITH,0.13,Cancelled,42169.17
+ORD-2639,2025-03-30,CUST-402,Monitor,37,1683.35,SOUTH,,0.11,Refunded,55432.72
+ORD-2832,2025-07-05,CUST-587,Tablet,10,1160.49,north,Bob Smith,0.02,Cancelled,11372.8
+ORD-2984,2025-09-19,CUST-949,Phone,48,1189.14,central,Bob Smith,0.28,Pending,41096.68
+ORD-2726,2025-05-13,CUST-238,Webcam,20,957.32,West,BOB SMITH,0.19,Cancelled,15508.58
+ORD-2423,2024-12-12,CUST-595,Phone,8,1387.5,central,alice johnson,,Cancelled,10101.0
+ORD-1175,2023-03-29,CUST-710,Mouse,14,1875.47,Central,eva martinez,0.21,Refunded,20742.7
+ORD-2712,2025-05-06,CUST-817,Laptop,38,1786.45,NORTH,Bob Smith,0.24,Cancelled,51592.68
+ORD-2934,2025-08-25,CUST-675,Webcam,31,693.8,central, Bob Smith,0.06,Refunded,20217.33
+ORD-2650,2025-04-05,CUST-643,Monitor,20,896.46,,  Alice Johnson,0.11,Completed,15956.99
+ORD-1123,2023-03-03,CUST-334,Mouse,36,372.99,CENTRAL,alice johnson,0.14,Cancelled,11547.77
+ORD-2907,2025-08-11,CUST-847,Keyboard,18,814.84,WEST,eva martinez,0.05,Cancelled,13933.76
+ORD-1427,2023-08-02,CUST-529,Tablet,2,616.59,CENTRAL,Alice Johnson,0.16,Pending,1035.87
+ORD-1744,2024-01-08,CUST-509,Phone,20,368.02, South,Bob Smith,0.29,Cancelled,5225.88
+ORD-1039,2023-01-20,CUST-925,Laptop,23,1458.27,central,Bob Smith,0.16,Refunded,28173.78
+ORD-1422,2023-07-31,CUST-692,Tablet,39,852.85,south,alice johnson,0.17,Completed,27606.75
+ORD-2469,2025-01-04,CUST-115,Monitor,31,1900.37,SOUTH,  Alice Johnson,0.19,Pending,47718.29
+ORD-1331,2023-06-15,CUST-447,Laptop,34,1455.36,Central,Carol White,0.0,Completed,49482.24
+ORD-1710,2023-12-22,CUST-186,Mouse,23,195.32,WEST,carol white,0.21,Completed,3548.96
+ORD-1194,2023-04-08,CUST-545,Tablet,43,1196.46,CENTRAL,Alice Johnson,0.22,Refunded,40129.27
+ORD-2730,2025-05-15,CUST-786,Keyboard,-5,1154.77,North,David Lee,0.3,Cancelled,4041.7
+ORD-2680,2025-04-20,CUST-909,Keyboard,19,181.3,CENTRAL,Eva Martinez,0.08,Pending,3169.12
+ORD-2756,2025-05-28,CUST-201,Keyboard,1,1379.81,West,  Alice Johnson,0.26,Pending,1021.06
+ORD-1322,2023-06-11,CUST-846,Mouse,31,1220.74, South,Carol White,0.03,Cancelled,36707.65
+ORD-2226,2024-09-05,CUST-740,Tablet,16,1332.57,  North  ,alice johnson,0.03,Completed,20681.49
+ORD-1266,2023-05-14,CUST-508,Phone,18,1056.38,CENTRAL,alice johnson,0.09,Completed,17303.5
+ORD-2979,2025-09-16,CUST-758,Headphones,-2,721.16,west,  Alice Johnson,0.06,Cancelled,1355.78
+ORD-2466,2025-01-03,CUST-202,Monitor,28,1121.39,south,alice johnson,0.14,Completed,27003.07
+ORD-2359,2024-11-10,CUST-723,Headphones,26,1901.09, South,Carol White,0.23,Completed,38059.82
+ORD-1067,2023-02-03,CUST-400,Keyboard,48,957.55,West,BOB SMITH,0.25,Cancelled,34471.8
+ORD-1993,2024-05-11,CUST-543,Keyboard,9,1643.3,south,alice johnson,0.16,Pending,12423.35
+ORD-2647,2025-04-03,CUST-652,Keyboard,1,563.08,central,  Alice Johnson,0.18,Refunded,461.73
+ORD-2061,2024-06-14,CUST-761,Keyboard,5,1598.22,NORTH, Bob Smith,0.15,Cancelled,6792.44
+ORD-1705,2023-12-19,CUST-912,Tablet,25,1576.74,South,David Lee,0.02,Cancelled,38630.13
+ORD-2524,2025-02-01,CUST-915,Headphones,25,458.62,South,Eva Martinez,0.15,Completed,9745.67
+ORD-2509,2025-01-24,CUST-192,Keyboard,19,737.49,East,  Alice Johnson,0.26,Completed,10369.11
+ORD-2447,2024-12-24,CUST-930,Phone,48,500.84,  North  ,carol white,0.25,Cancelled,18030.24
+ORD-2857,2025-07-17,CUST-536,Webcam,29,280.47,South,,0.21,Refunded,6425.57
+ORD-1570,2023-10-13,CUST-901,Monitor,38,754.18,East,Eva Martinez,0.28,Completed,20634.36
+ORD-1926,2024-04-08,CUST-256,Webcam,44,658.48,south,Carol White,0.03,Refunded,28103.93
+ORD-1670,2023-12-02,CUST-512,Phone,36,413.67,North,Carol White,0.05,Cancelled,14147.51
+ORD-2674,2025-04-17,CUST-506,Tablet,9,1613.29,central,BOB SMITH,0.22,Refunded,11325.3
+ORD-2229,2024-09-06,CUST-923,Webcam,37,1810.19,Central,eva martinez,0.17,Completed,55590.93
+ORD-1950,2024-04-20,CUST-692,Webcam,-1,931.19,central,  Alice Johnson,0.14,Pending,800.82
+ORD-1464,2023-08-21,CUST-391,Keyboard,44,575.19,SOUTH,Alice Johnson,0.02,Cancelled,24802.19
+ORD-1432,2023-08-05,CUST-423,Mouse,4,300.18,south,Alice Johnson,0.29,Pending,852.51
+ORD-1998,2024-05-14,CUST-824,Webcam,27,1407.42,West,David Lee,0.18,Cancelled,31160.28
+ORD-2569,2025-02-23,CUST-754,Headphones,3,1292.9,west,BOB SMITH,0.14,Cancelled,3335.68
+ORD-2618,2025-03-20,CUST-873,Monitor,21,18.55,east,alice johnson,0.01,Completed,385.65
+ORD-2804,2025-06-21,CUST-233,Mouse,-5,1517.09,North,David Lee,0.06,Pending,7130.32
+ORD-2176,2024-08-11,CUST-894,Phone,-3,1279.78,WEST, Bob Smith,0.19,Pending,3109.87
+ORD-1759,2024-01-15,CUST-812,Mouse,32,32.48,South,  Alice Johnson,0.13,Pending,904.24
+ORD-2023,2024-05-26,CUST-561,Phone,2,917.5,East,David Lee,0.21,Completed,1449.65
+ORD-2105,2024-07-06,CUST-595,Keyboard,47,1725.41,south,Alice Johnson,0.22,Pending,63253.53
+ORD-1680,2023-12-07,CUST-866,Webcam,0,956.67,west,eva martinez,0.28,Pending,0.0
+ORD-1952,2024-04-21,CUST-419,Webcam,6,1645.83,NORTH,BOB SMITH,0.1,Completed,8887.48
+ORD-1261,2023-05-11,CUST-847,Laptop,50,975.89,south,David Lee,0.09,Refunded,44403.0
+ORD-1567,2023-10-11,CUST-283,Mouse,25,1009.63, South,alice johnson,0.07,Completed,23473.9
+ORD-2010,2024-05-20,CUST-595,Laptop,16,316.99,South,alice johnson,0.14,Completed,4361.78
+ORD-1240,2023-05-01,CUST-849,Headphones,30,47.25,south,eva martinez,0.27,Refunded,1034.77
+ORD-2063,2024-06-15,CUST-602,Phone,29,115.02,north,BOB SMITH,0.08,Refunded,3068.73
+ORD-1849,2024-02-29,CUST-955,Monitor,37,1321.38,south,BOB SMITH,0.18,Pending,40090.67
+ORD-1721,2023-12-27,CUST-788,Headphones,46,1058.83,East,,0.07,Completed,45296.75
+ORD-2476,2025-01-08,CUST-176,Keyboard,13,1409.58,central,David Lee,0.3,Refunded,12827.18
+ORD-2113,2024-07-10,CUST-202,Keyboard,22,1543.03,west,  Alice Johnson,0.23,Cancelled,26138.93
+ORD-2689,2025-04-24,CUST-866,Phone,44,824.83, South,carol white,,Pending,27582.32
+ORD-1365,2023-07-02,CUST-597,Mouse,32,1816.23, South,  Alice Johnson,0.27,Pending,42427.13
+ORD-2486,2025-01-13,CUST-972,Mouse,48,933.95,north,  Alice Johnson,0.26,Completed,33173.9
+ORD-2270,2024-09-27,CUST-126,Phone,25,1442.28,SOUTH,alice johnson,0.28,Cancelled,25961.04
+ORD-1614,2023-11-04,CUST-963,Headphones,22,589.45,SOUTH,Carol White,0.28,Cancelled,9336.89
+ORD-2702,2025-05-01,CUST-734,Laptop,7,614.79,  North  ,Bob Smith,0.27,Refunded,3141.58
+ORD-1527,2023-09-21,CUST-177,Webcam,3,1602.21,north,David Lee,0.17,Completed,3989.5
+ORD-2611,2025-03-16,CUST-460,Mouse,18,610.1,north, Bob Smith,0.1,Completed,9883.62
+ORD-1071,2023-02-05,CUST-982,Mouse,10,895.24,South,David Lee,0.03,Pending,8683.83
+ORD-2261,2024-09-22,CUST-548,Webcam,36,1394.81,  North  ,David Lee,0.05,Pending,47702.5
+ORD-1259,2023-05-10,CUST-652,Laptop,9,1748.25,North,alice johnson,0.26,Cancelled,11643.34
+ORD-1051,2023-01-26,CUST-489,Tablet,27,1532.34,East,David Lee,0.03,Completed,40131.98
+ORD-1198,2023-04-10,CUST-839,Webcam,49,191.89,south,eva martinez,0.02,Cancelled,9214.56
+ORD-1478,2023-08-28,CUST-667,Keyboard,39,470.03,  North  ,BOB SMITH,0.2,Refunded,14664.94
+ORD-1678,2023-12-06,CUST-488,Headphones,-5,483.38,central,Bob Smith,0.11,Completed,2151.04
+ORD-1332,2023-06-16,CUST-919,Mouse,22,1966.08,,BOB SMITH,0.12,Completed,38063.31
+ORD-2653,2025-04-06,CUST-950,Tablet,46,1028.46,West,Alice Johnson,0.26,Cancelled,35008.78
+ORD-1619,2023-11-06,CUST-998,Tablet,17,850.7,south,eva martinez,0.23,Refunded,11135.66
+ORD-2654,2025-04-07,CUST-268,Phone,30,396.96,central,Alice Johnson,,Completed,10241.57
+ORD-1618,2023-11-06,CUST-218,Laptop,25,928.08,South,Alice Johnson,0.13,Cancelled,20185.74
+ORD-2947,2025-08-31,CUST-394,Headphones,49,1722.12,south,,0.06,Refunded,79320.85
+ORD-1596,2023-10-26,CUST-992,Laptop,50,1226.89,WEST, Bob Smith,0.05,Completed,58277.28
+ORD-1938,2024-04-14,CUST-477,Keyboard,32,1186.03,East,eva martinez,0.26,Completed,28085.19
+ORD-1988,2024-05-09,CUST-969,Tablet,-1,595.43, South,David Lee,0.03,Completed,577.57
+ORD-2765,2025-06-01,CUST-294,Keyboard,11,1822.47,South, Bob Smith,0.23,Cancelled,15436.32
+ORD-1426,2023-08-02,CUST-183,Monitor,19,58.17,  North  ,Carol White,0.3,Refunded,773.66
+ORD-1591,2023-10-23,CUST-571,Mouse,11,815.68,east,Alice Johnson,0.14,Cancelled,7716.33
+ORD-1479,2023-08-28,CUST-406,Monitor,25,767.6,central,BOB SMITH,0.06,Completed,18038.6
+ORD-2420,2024-12-11,CUST-252,Laptop,27,1951.36,central,Eva Martinez,0.01,Pending,52159.85
+ORD-2307,2024-10-15,CUST-978,Laptop,8,1186.17,east,carol white,0.05,Cancelled,9014.89
+ORD-2679,2025-04-19,CUST-192,Laptop,41,1178.49,NORTH,alice johnson,0.15,Cancelled,41070.38
+ORD-1938,2024-04-14,CUST-477,Keyboard,32,1186.03,East,eva martinez,0.26,Completed,28085.19
+ORD-1548,2023-10-02,CUST-355,Keyboard,19,828.39,west,Eva Martinez,0.17,Pending,13063.71
+ORD-1752,2024-01-12,CUST-888,Mouse,1,1697.66,South,Bob Smith,0.16,Cancelled,1426.03
+ORD-1398,2023-07-19,CUST-421,Tablet,32,794.7,CENTRAL,  Alice Johnson,0.13,Completed,22124.45
+ORD-1997,2024-05-13,CUST-570,Headphones,45,478.13,east,Carol White,0.26,Pending,15921.73
+ORD-1462,2023-08-20,CUST-350,Keyboard,33,96.53,West,alice johnson,0.12,Completed,2803.23
+ORD-1436,2023-08-07,CUST-833,Phone,35,753.9,west,Alice Johnson,0.27,Completed,19262.14
+ORD-1192,2023-04-07,CUST-214,Tablet,4,1569.12,east,Eva Martinez,0.03,Refunded,6088.19
+ORD-2471,2025-01-05,CUST-247,Laptop,-4,598.62,North,Eva Martinez,0.12,Cancelled,2107.14
+ORD-2353,2024-11-07,CUST-548,Tablet,41,829.94,west,Eva Martinez,0.14,Completed,29263.68
+ORD-1292,2023-05-27,CUST-980,Headphones,50,1453.09,NORTH, Bob Smith,0.02,Cancelled,71201.41
+ORD-2971,2025-09-12,CUST-539,Phone,30,1675.5,south, Bob Smith,0.15,Refunded,42725.25
+ORD-2538,2025-02-08,CUST-274,Tablet,29,1245.69,east,Eva Martinez,0.15,Completed,30706.26
+ORD-1939,2024-04-14,CUST-271,Headphones,29,1570.78,  North  ,eva martinez,0.08,Cancelled,41908.41
+ORD-2137,2024-07-22,CUST-993,Webcam,38,1360.2,SOUTH,Eva Martinez,0.01,Refunded,51170.72
+ORD-2872,2025-07-25,CUST-748,Phone,12,385.68,west,Eva Martinez,0.04,Refunded,4443.03
+ORD-1141,2023-03-12,CUST-569,Laptop,33,690.41,north,  Alice Johnson,0.13,Pending,19821.67
+ORD-2251,2024-09-17,CUST-227,Webcam,15,1073.91,NORTH, Bob Smith,0.05,Pending,15303.22
+ORD-1002,2023-01-02,CUST-125,Tablet,16,1926.6,South,eva martinez,0.15,Cancelled,26201.76
+ORD-1781,2024-01-26,CUST-616,Webcam,39,1785.2,East, Bob Smith,0.12,Refunded,61268.06
+ORD-1581,2023-10-18,CUST-818,Mouse,48,1976.6,Central, Bob Smith,0.04,Completed,91081.73
+ORD-2919,2025-08-17,CUST-193,Headphones,18,1359.43,East,eva martinez,0.12,Refunded,21533.37
+ORD-2333,2024-10-28,CUST-990,Monitor,-5,1852.09,CENTRAL,Alice Johnson,0.21,Pending,7315.76
+ORD-1339,2023-06-19,CUST-559,Headphones,-5,1712.88,NORTH,  Alice Johnson,0.07,Pending,7964.89
+ORD-1812,2024-02-11,CUST-653,Phone,27,999.14,NORTH,,0.25,Cancelled,
+ORD-1408,2023-07-24,CUST-620,Monitor,35,278.39, South, Bob Smith,0.23,Refunded,7502.61
+ORD-2220,2024-09-02,CUST-172,Laptop,11,508.69, South,eva martinez,0.12,Pending,4924.12
+ORD-1265,2023-05-13,CUST-419,Headphones,16,1319.26,central,BOB SMITH,0.18,Completed,17308.69
+ORD-1376,2023-07-08,CUST-902,Laptop,33,1736.98,west,alice johnson,0.16,Pending,48149.09
+ORD-2378,2024-11-20,CUST-610,Phone,1,1937.46,SOUTH,  Alice Johnson,0.14,Completed,1666.22
+ORD-2037,2024-06-02,CUST-599,Mouse,2,1008.44,North,Carol White,0.08,Cancelled,1855.53
+ORD-1439,2023-08-08,CUST-371,Webcam,21,233.62,north,David Lee,0.08,Completed,4513.54
+ORD-1271,2023-05-16,CUST-629,Laptop,49,151.04,north,carol white,0.28,Refunded,5328.69
+ORD-1184,2023-04-03,CUST-217,Monitor,50,1269.49,North,Alice Johnson,0.2,Completed,50779.6
+ORD-1979,2024-05-04,CUST-645,Laptop,34,1887.23,north,,0.13,Pending,55824.26
+ORD-1244,2023-05-03,CUST-878,Phone,25,1444.8,,Alice Johnson,0.19,Cancelled,29257.2
+ORD-1965,2024-04-27,CUST-204,Tablet,49,1807.48,East, Bob Smith,0.06,Completed,83252.53
+ORD-1607,2023-10-31,CUST-891,Phone,16,1042.22,South,Eva Martinez,0.25,Pending,12506.64
+ORD-1529,2023-09-22,CUST-252,Keyboard,36,624.91,central,David Lee,0.05,Cancelled,21371.92
+ORD-1445,2023-08-11,CUST-568,Phone,34,37.33,West,Carol White,0.08,Pending,1167.68
+ORD-1845,2024-02-27,CUST-405,Laptop,30,183.28,South,alice johnson,0.22,Pending,4288.75
+ORD-2302,2024-10-13,CUST-518,Tablet,32,109.42,North,eva martinez,0.09,Pending,3186.31
+ORD-2181,2024-08-13,CUST-404,Headphones,29,1316.23,SOUTH,eva martinez,0.17,Cancelled,31681.66
+ORD-2131,2024-07-19,CUST-229,Mouse,-1,954.43,  North  ,Bob Smith,0.03,Pending,925.8
+ORD-1415,2023-07-27,CUST-791,Phone,-2,500.03,CENTRAL,David Lee,0.22,Refunded,780.05
+ORD-1273,2023-05-17,CUST-223,Headphones,25,425.39,east,alice johnson,0.2,Completed,8507.8
+ORD-2146,2024-07-27,CUST-152,Headphones,47,1718.13,  North  ,alice johnson,0.28,Refunded,58141.52
+ORD-1250,2023-05-06,CUST-586,Mouse,30,1107.42,North,BOB SMITH,0.15,Cancelled,28239.21
+ORD-1413,2023-07-26,CUST-709,Tablet,-2,1235.83,Central,carol white,,Completed,2323.36
+ORD-2339,2024-10-31,CUST-630,Monitor,38,41.1,,,0.23,Refunded,1202.59
+ORD-1310,2023-06-05,CUST-926,Webcam,35,681.65,SOUTH,alice johnson,0.23,Cancelled,18370.47
+ORD-1828,2024-02-19,CUST-525,Webcam,13,1467.56,east,Bob Smith,0.08,Cancelled,17552.02
+ORD-1584,2023-10-20,CUST-993,Headphones,25,1854.94,SOUTH,  Alice Johnson,0.06,Cancelled,43591.09
+ORD-1425,2023-08-01,CUST-734,Phone,23,1191.82,west,alice johnson,0.09,Pending,24944.79
+ORD-2924,2025-08-20,CUST-198,Headphones,21,1247.71,central,Bob Smith,0.18,Pending,21485.57
+ORD-2920,2025-08-18,CUST-951,Webcam,6,1944.42,east,alice johnson,0.0,Cancelled,11666.52
+ORD-1782,2024-01-27,CUST-536,Tablet,32,1078.57,SOUTH,carol white,0.24,Refunded,26230.82
+ORD-1794,2024-02-02,CUST-960,Laptop,19,1601.08,,carol white,0.23,Pending,23423.8
+ORD-2133,2024-07-20,CUST-989,Tablet,27,1741.85,WEST,,0.05,Cancelled,44678.45
+ORD-2055,2024-06-11,CUST-600,Mouse,36,186.01,South,carol white,0.11,Completed,5959.76
+ORD-2516,2025-01-28,CUST-202,Headphones,27,484.88,CENTRAL,Carol White,0.03,Refunded,12699.01
+ORD-1526,2023-09-21,CUST-214,Webcam,49,1087.29,west,Carol White,0.11,Refunded,47416.72
+ORD-1588,2023-10-22,CUST-327,Keyboard,23,656.54,WEST,David Lee,0.13,Refunded,13137.37
+ORD-1674,2023-12-04,CUST-230,Phone,21,1712.27,  North  ,  Alice Johnson,0.16,Completed,30204.44
+ORD-1182,2023-04-02,CUST-796,Webcam,35,443.4,  North  ,alice johnson,,Cancelled,12104.82
+ORD-1170,2023-03-27,CUST-532,Headphones,30,1366.07,CENTRAL,alice johnson,0.05,Refunded,38932.99
+ORD-2992,2025-09-23,CUST-416,Webcam,18,1728.1,South,Carol White,0.02,Completed,30483.68
+ORD-1613,2023-11-03,CUST-795,Tablet,1,108.1,Central,alice johnson,0.28,Pending,77.83
+ORD-2926,2025-08-21,CUST-856,Mouse,43,162.27,SOUTH,Carol White,0.16,Completed,5861.19
+ORD-2692,2025-04-26,CUST-698,Laptop,35,1116.07,central,David Lee,0.26,Refunded,28906.21
+ORD-1887,2024-03-19,CUST-987,Headphones,17,1236.47,CENTRAL,carol white,0.06,Refunded,19758.79
+ORD-1777,2024-01-24,CUST-553,Webcam,25,1596.54,CENTRAL,Eva Martinez,0.12,Pending,35123.88
+ORD-1272,2023-05-17,CUST-562,Monitor,2,1861.12,WEST,Carol White,0.3,Refunded,2605.57
+ORD-2588,2025-03-05,CUST-402,Phone,28,917.29,West,eva martinez,0.19,Refunded,20804.14
+ORD-1720,2023-12-27,CUST-340,Headphones,35,556.09,WEST,David Lee,0.26,Completed,14402.73
+ORD-1941,2024-04-15,CUST-721,Tablet,33,1576.78,North,Carol White,0.27,Completed,37984.63
+ORD-1371,2023-07-05,CUST-268,Mouse,14,121.29,,alice johnson,0.29,Pending,1205.62
+ORD-1222,2023-04-22,CUST-100,Webcam,7,1397.11,West,Bob Smith,0.29,Completed,6943.64
+ORD-2350,2024-11-06,CUST-662,Headphones,50,420.26,South,eva martinez,0.14,Completed,18071.18
+ORD-2688,2025-04-24,CUST-788,Webcam,-2,186.01,Central,eva martinez,0.07,Completed,345.98
+ORD-1809,2024-02-09,CUST-378,Webcam,33,635.85,north,carol white,0.06,Pending,19724.07
+ORD-1518,2023-09-17,CUST-265,Headphones,22,488.32,central, Bob Smith,0.03,Pending,10420.75
+ORD-1334,2023-06-17,CUST-211,Phone,22,1040.04,,BOB SMITH,0.24,Cancelled,17389.47
+ORD-2655,2025-04-07,CUST-363,Tablet,34,642.34,  North  ,alice johnson,0.15,Cancelled,18563.63
+ORD-2196,2024-08-21,CUST-370,Laptop,5,653.57,CENTRAL,alice johnson,0.27,Cancelled,2385.53
+ORD-2561,2025-02-19,CUST-793,Monitor,46,699.93,North,  Alice Johnson,0.27,Completed,23503.65
+ORD-1630,2023-11-12,CUST-905,Webcam,-5,1395.27,WEST,  Alice Johnson,0.14,Completed,5999.66
+ORD-1015,2023-01-08,CUST-532,Laptop,14,1267.11,NORTH,David Lee,0.2,Cancelled,14191.63
+ORD-1706,2023-12-20,CUST-915,Webcam,40,363.06,  North  ,BOB SMITH,0.21,Completed,11472.7
+ORD-1976,2024-05-03,CUST-901,Laptop,-2,1144.85,east,Alice Johnson,0.06,Cancelled,2152.32
+ORD-2578,2025-02-28,CUST-973,Mouse,29,615.12,west,Bob Smith,0.21,Cancelled,14092.4
+ORD-2728,2025-05-14,CUST-564,Laptop,7,247.97,central,Eva Martinez,0.19,Cancelled,1405.99
+ORD-2815,2025-06-26,CUST-466,Tablet,16,1566.92,North,,0.13,Refunded,21811.53
+ORD-1942,2024-04-16,CUST-865,Monitor,7,1093.61,south,alice johnson,0.17,Pending,6353.87
+ORD-1465,2023-08-21,CUST-261,Monitor,11,1580.49,East,Alice Johnson,0.27,Pending,12691.33
+ORD-2668,2025-04-14,CUST-872,Phone,25,184.32,North,,,Refunded,3732.48
+ORD-1199,2023-04-10,CUST-996,Laptop,46,1241.1,West,Eva Martinez,0.08,Completed,52523.35
+ORD-2288,2024-10-06,CUST-581,Webcam,29,1359.37,,eva martinez,0.11,Cancelled,35085.34
+ORD-2083,2024-06-25,CUST-663,Headphones,44,1980.83,South,Eva Martinez,0.18,Pending,71468.35
+ORD-2161,2024-08-03,CUST-252,Tablet,35,1348.88,South,,,Cancelled,41073.4
+ORD-1778,2024-01-25,CUST-727,Phone,27,1294.85,north, Bob Smith,0.17,Pending,29017.59
+ORD-2531,2025-02-04,CUST-350,Laptop,43,977.59,North,eva martinez,0.19,Refunded,34049.46
+ORD-1756,2024-01-14,CUST-324,Webcam,35,674.25,north,,0.27,Refunded,17227.09
+ORD-2435,2024-12-18,CUST-344,Monitor,46,348.17,,Alice Johnson,0.07,Pending,14894.71
+ORD-2449,2024-12-25,CUST-495,Tablet,-4,1163.14,WEST,alice johnson,0.26,Cancelled,3442.89
+ORD-2389,2024-11-25,CUST-567,Webcam,31,96.2,CENTRAL,  Alice Johnson,0.22,Refunded,2326.12
+ORD-2265,2024-09-24,CUST-542,Tablet,18,178.88, South,  Alice Johnson,0.06,Pending,3026.65
+ORD-1593,2023-10-24,CUST-412,Phone,15,1473.31,east,alice johnson,0.26,Pending,16353.74
+ORD-1043,2023-01-22,CUST-448,Tablet,42,169.33,North,David Lee,0.11,Completed,6329.56
+ORD-1274,2023-05-18,CUST-353,Webcam,-2,987.9, South,BOB SMITH,0.01,Cancelled,1956.04
+ORD-2536,2025-02-07,CUST-911,Mouse,3,1070.38,East,David Lee,0.24,Completed,2440.47
+ORD-1101,2023-02-20,CUST-763,Phone,48,470.12,central,carol white,0.01,Pending,22340.1
+ORD-1907,2024-03-29,CUST-581,Keyboard,39,1237.71,  North  ,Alice Johnson,0.17,Cancelled,40064.67
+ORD-2831,2025-07-04,CUST-165,Webcam,7,207.22,south,carol white,0.02,Completed,1421.53
+ORD-2477,2025-01-08,CUST-580,Laptop,0,1717.27,SOUTH,alice johnson,0.11,Refunded,
+ORD-1107,2023-02-23,CUST-846,Mouse,13,334.91, South,,0.06,Completed,4092.6
+ORD-2204,2024-08-25,CUST-260,Mouse,6,536.68,Central,Bob Smith,0.27,Pending,2350.66
+ORD-1497,2023-09-06,CUST-803,Monitor,41,1254.21,east, Bob Smith,0.02,Pending,50394.16
+ORD-2169,2024-08-07,CUST-882,Webcam,18,394.23,East,alice johnson,0.05,Pending,6741.33
+ORD-2864,2025-07-21,CUST-182,Tablet,26,574.39,WEST, Bob Smith,0.1,Pending,13440.73
+ORD-1786,2024-01-29,CUST-262,Webcam,3,1487.74,Central,  Alice Johnson,0.15,Refunded,3793.74
+ORD-1879,2024-03-15,CUST-706,Monitor,-2,220.79,West,  Alice Johnson,0.13,Refunded,384.17
+ORD-2785,2025-06-11,CUST-170,Laptop,50,1635.91, South,Alice Johnson,0.28,Completed,58892.76
+ORD-2329,2024-10-26,CUST-626,Phone,0,836.16,Central,eva martinez,0.24,Completed,0.0
+ORD-2459,2024-12-30,CUST-704,Tablet,-3,76.9,  North  ,BOB SMITH,0.3,Pending,161.49
+ORD-1620,2023-11-07,CUST-367,Monitor,37,1230.14,Central,Alice Johnson,0.21,Completed,35956.99
+ORD-1072,2023-02-06,CUST-470,Tablet,-3,1939.39,,David Lee,0.18,Pending,4770.9
+ORD-2807,2025-06-22,CUST-917,Mouse,11,1588.18,east,eva martinez,0.25,Pending,13102.48
+ORD-2244,2024-09-14,CUST-414,Keyboard,39,1870.73,CENTRAL,eva martinez,0.24,Refunded,55448.44
+ORD-2341,2024-11-01,CUST-737,Mouse,43,22.64,WEST,BOB SMITH,0.02,Pending,954.05
+ORD-1862,2024-03-07,CUST-597,Keyboard,1,40.36,west,alice johnson,0.13,Refunded,35.11
+ORD-1481,2023-08-29,CUST-206,Laptop,10,208.21,west,  Alice Johnson,0.13,Completed,1811.43
+ORD-2121,2024-07-14,CUST-114,Webcam,36,1513.41,north,carol white,0.19,Refunded,44131.04
+ORD-1506,2023-09-11,CUST-194,Phone,-2,68.64,North,  Alice Johnson,0.18,Refunded,112.57
+ORD-1704,2023-12-19,CUST-584,Webcam,33,1193.99,north,  Alice Johnson,0.2,Pending,31521.34
+ORD-2773,2025-06-05,CUST-757,Mouse,19,1056.05,South,  Alice Johnson,0.12,Refunded,17657.16
+ORD-1084,2023-02-12,CUST-338,Mouse,35,1611.37,West,Eva Martinez,0.29,Cancelled,40042.54
+ORD-2192,2024-08-19,CUST-881,Headphones,36,560.0,east,Carol White,0.14,Refunded,17337.6
+ORD-2360,2024-11-11,CUST-918,Webcam,9,1258.11,North,BOB SMITH,0.01,Cancelled,11209.76
+ORD-2503,2025-01-21,CUST-340,Keyboard,24,1891.19,NORTH, Bob Smith,,Pending,42211.36
+ORD-1311,2023-06-05,CUST-516,Webcam,6,324.77,WEST,Carol White,0.06,Pending,1831.7
+ORD-2729,2025-05-14,CUST-479,Monitor,28,1029.93,west,David Lee,0.23,Cancelled,22205.29
+ORD-1405,2023-07-22,CUST-643,Monitor,45,1008.63, South,Bob Smith,0.23,Refunded,34949.03
+ORD-1727,2023-12-30,CUST-125,Tablet,1,1261.67,CENTRAL,  Alice Johnson,0.04,Completed,1211.2
+ORD-2173,2024-08-09,CUST-909,Laptop,30,1316.64,east,,0.17,Completed,32784.34
+ORD-1309,2023-06-04,CUST-584,Tablet,16,809.1,CENTRAL,BOB SMITH,0.01,Cancelled,12816.14
+ORD-1226,2023-04-24,CUST-119,Keyboard,9,1467.48,SOUTH,Alice Johnson,0.0,Refunded,13207.32
+ORD-2741,2025-05-20,CUST-201,Monitor,17,718.41,SOUTH,Carol White,0.1,Refunded,10991.67
+ORD-2259,2024-09-21,CUST-652,Mouse,40,774.49,CENTRAL,BOB SMITH,0.23,Completed,23854.29
+ORD-2567,2025-02-22,CUST-701,Webcam,1,472.33,North,carol white,0.12,Refunded,415.65
+ORD-1861,2024-03-06,CUST-546,Keyboard,28,554.54,north,  Alice Johnson,0.11,Refunded,13819.14
+ORD-2309,2024-10-16,CUST-437,Monitor,30,221.6, South,Carol White,0.16,Completed,5584.32
+ORD-1148,2023-03-16,CUST-651,Keyboard,22,1688.66,east,Alice Johnson,0.05,Refunded,35292.99
+ORD-2412,2024-12-07,CUST-843,Tablet,33,1782.07,west,alice johnson,,Cancelled,58220.23
+ORD-1743,2024-01-07,CUST-606,Laptop,49,990.08,  North  , Bob Smith,0.16,Pending,40751.69
+ORD-2013,2024-05-21,CUST-945,Webcam,8,277.21,,  Alice Johnson,0.29,Pending,1574.55
+ORD-2446,2024-12-24,CUST-822,Tablet,36,1475.0,NORTH,eva martinez,0.1,Completed,47790.0
+ORD-2918,2025-08-17,CUST-168,Keyboard,16,145.78,south,Bob Smith,0.19,Completed,1889.31
+ORD-1575,2023-10-15,CUST-852,Tablet,44,74.14, South,carol white,0.18,Completed,2674.97
+ORD-1557,2023-10-06,CUST-867,Keyboard,2,1527.27,,alice johnson,0.13,Refunded,2657.45
+ORD-2429,2024-12-15,CUST-486,Mouse,40,693.72,NORTH,carol white,0.14,Cancelled,23863.97
+ORD-2185,2024-08-15,CUST-412,Laptop,8,1793.04,south,  Alice Johnson,0.06,Completed,13483.66
+ORD-2379,2024-11-20,CUST-833,Headphones,40,954.08,South,  Alice Johnson,0.19,Refunded,30912.19
+ORD-2340,2024-11-01,CUST-470,Laptop,5,979.07,south,BOB SMITH,0.26,Refunded,3622.56
+ORD-1651,2023-11-22,CUST-786,Laptop,36,1028.22,North,BOB SMITH,0.13,Refunded,32203.85
+ORD-1999,2024-05-14,CUST-256,Monitor,5,794.59,East,  Alice Johnson,0.29,Pending,2820.79
+ORD-1286,2023-05-24,CUST-824,Headphones,38,90.9,West,Bob Smith,0.24,Cancelled,2625.19
+ORD-2644,2025-04-02,CUST-305,Mouse,45,1171.03,south,carol white,0.27,Pending,38468.34
+ORD-2242,2024-09-13,CUST-269,Monitor,37,969.31,East,Bob Smith,0.02,Cancelled,35147.18
+ORD-1628,2023-11-11,CUST-453,Mouse,34,1559.67,,eva martinez,0.18,Completed,43483.6
+ORD-1598,2023-10-27,CUST-328,Keyboard,28,1191.67,north,eva martinez,0.15,Refunded,28361.75
+ORD-2272,2024-09-28,CUST-334,Mouse,23,983.57,east,Eva Martinez,0.1,Refunded,20359.9
+ORD-1832,2024-02-21,CUST-530,Monitor,3,1744.88,central,Carol White,0.01,Cancelled,5182.29
+ORD-2677,2025-04-18,CUST-670,Mouse,33,1793.89, South, Bob Smith,0.19,Pending,47950.68
+ORD-2626,2025-03-24,CUST-199,Laptop,30,1961.57,CENTRAL,Alice Johnson,,Pending,46489.21
+ORD-2067,2024-06-17,CUST-195,Headphones,-1,1030.2,CENTRAL,alice johnson,0.3,Pending,721.14
+ORD-2580,2025-03-01,CUST-209,Phone,11,1580.8,south,,0.25,Completed,13041.6
+ORD-2989,2025-09-21,CUST-379,Headphones,16,49.23,South,carol white,0.03,Completed,764.05
+ORD-1943,2024-04-16,CUST-835,Mouse,44,479.95,North,Alice Johnson,0.05,Completed,20061.91
+ORD-1909,2024-03-30,CUST-867,Monitor,39,790.23,SOUTH,Carol White,0.15,Completed,26196.12
+ORD-2234,2024-09-09,CUST-330,Headphones,34,877.75,central,Bob Smith,0.18,Pending,24471.67
+ORD-2448,2024-12-25,CUST-490,Laptop,21,661.32,central,alice johnson,0.05,Pending,13193.33
+ORD-1609,2023-11-01,CUST-459,Laptop,28,1472.99,South,BOB SMITH,0.18,Refunded,33819.85
+ORD-2890,2025-08-03,CUST-770,Monitor,44,138.77,Central, Bob Smith,0.02,Refunded,5983.76
+ORD-2112,2024-07-10,CUST-389,Headphones,20,1987.24, South,Carol White,0.06,Cancelled,37360.11
+ORD-2488,2025-01-14,CUST-972,Tablet,33,1722.16,  North  , Bob Smith,,Refunded,39781.9
+ORD-2041,2024-06-04,CUST-364,Mouse,41,1956.68,WEST,Eva Martinez,0.05,Completed,76212.69
+ORD-1493,2023-09-04,CUST-315,Webcam,44,792.87,North,Eva Martinez,0.07,Completed,32444.24
+ORD-2352,2024-11-07,CUST-394,Keyboard,42,1050.94,  North  ,Alice Johnson,0.26,Cancelled,32663.22
+ORD-1277,2023-05-19,CUST-446,Webcam,32,1604.03,North,eva martinez,0.27,Completed,37470.14
+ORD-2963,2025-09-08,CUST-669,Laptop,28,994.44,South,Alice Johnson,0.13,Pending,24224.56
+ORD-1358,2023-06-29,CUST-115,Webcam,39,1471.19,Central,Alice Johnson,0.26,Pending,42458.54
+ORD-2298,2024-10-11,CUST-603,Webcam,27,101.15,west,carol white,0.03,Pending,2649.12
+ORD-1236,2023-04-29,CUST-999,Mouse,49,11.43,West,,0.06,Completed,526.47
+ORD-1551,2023-10-03,CUST-462,Mouse,25,1789.32,Central,,0.24,Cancelled,33997.08
+ORD-2916,2025-08-16,CUST-803,Webcam,25,208.21,north,alice johnson,0.12,Pending,4580.62
+ORD-1936,2024-04-13,CUST-362,Tablet,18,688.02,,carol white,0.3,Completed,8669.05
+ORD-1208,2023-04-15,CUST-740,Keyboard,-4,473.02,, Bob Smith,0.13,Pending,1646.11
+ORD-2421,2024-12-11,CUST-557,Monitor,36,412.4,SOUTH,  Alice Johnson,0.12,Completed,13064.83
+ORD-2599,2025-03-10,CUST-862,Keyboard,18,91.89,north,Carol White,0.04,Completed,1587.86
+ORD-1058,2023-01-30,CUST-926,Laptop,20,502.32,,Alice Johnson,0.27,Refunded,7333.87
+ORD-1631,2023-11-12,CUST-421,Monitor,36,279.26,west,Carol White,0.1,Refunded,9048.02
+ORD-2623,2025-03-22,CUST-958,Tablet,6,953.08,SOUTH,Alice Johnson,0.21,Refunded,4517.6
+ORD-2908,2025-08-12,CUST-197,Webcam,34,974.22,west,Eva Martinez,0.1,Cancelled,29811.13
+ORD-2616,2025-03-19,CUST-356,Keyboard,43,921.5,SOUTH,carol white,0.04,Refunded,38039.52
+ORD-1363,2023-07-01,CUST-270,Webcam,19,1382.29,NORTH,eva martinez,0.26,Pending,19435.0
+ORD-1505,2023-09-10,CUST-152,Mouse,24,1631.57,CENTRAL,Eva Martinez,0.01,Pending,38766.1
+ORD-2953,2025-09-03,CUST-619,Headphones,4,980.04,East,David Lee,0.01,Completed,3880.96
+ORD-2151,2024-07-29,CUST-941,Monitor,29,788.4,central,BOB SMITH,0.11,Refunded,20348.6
+ORD-2830,2025-07-04,CUST-863,Phone,42,1144.77,East, Bob Smith,0.18,Pending,39425.88
+ORD-2358,2024-11-10,CUST-745,Monitor,43,1004.78,north,alice johnson,0.2,Completed,34564.43
+ORD-2419,2024-12-10,CUST-986,Phone,-1,1267.72,  North  ,carol white,,Refunded,1077.56
+ORD-2090,2024-06-29,CUST-357,Phone,4,562.92,South,,0.04,Completed,2161.61
+ORD-2782,2025-06-10,CUST-905,Webcam,38,964.24,central,Carol White,,Refunded,28580.07
+ORD-1118,2023-03-01,CUST-432,Keyboard,36,576.51,South,eva martinez,0.22,Completed,16188.4
+ORD-2601,2025-03-11,CUST-720,Webcam,4,261.68,east,  Alice Johnson,0.14,Pending,900.18
+ORD-2686,2025-04-23,CUST-565,Monitor,40,1920.59,CENTRAL,Eva Martinez,0.13,Cancelled,66836.53
+ORD-1522,2023-09-19,CUST-822,Mouse,49,665.28,South,alice johnson,0.22,Pending,25427.0
+ORD-1513,2023-09-14,CUST-441,Monitor,13,770.59,North,  Alice Johnson,0.01,Cancelled,9917.49
+ORD-1081,2023-02-10,CUST-396,Phone,24,626.23,north, Bob Smith,0.21,Completed,11873.32
+ORD-2314,2024-10-19,CUST-778,Phone,36,858.16,NORTH,BOB SMITH,0.2,Completed,24715.01
+ORD-2216,2024-08-31,CUST-389,Phone,-1,1433.65,south,alice johnson,0.07,Completed,1333.29
+ORD-1380,2023-07-10,CUST-533,Mouse,38,1208.58,central,alice johnson,0.22,Refunded,35822.31
+ORD-2658,2025-04-09,CUST-925,Mouse,40,1817.81,west,Carol White,0.02,Pending,71258.15
+ORD-2731,2025-05-15,CUST-860,Webcam,42,1692.11,SOUTH,BOB SMITH,0.08,Cancelled,65383.13
+ORD-1084,2023-02-12,CUST-338,Mouse,35,1611.37,West,Eva Martinez,0.29,Cancelled,40042.54
+ORD-2720,2025-05-10,CUST-411,Tablet,12,142.78,west,Bob Smith,0.09,Refunded,1559.16
+ORD-2009,2024-05-19,CUST-893,Laptop,16,1681.53,West,alice johnson,0.04,Pending,25828.3
+ORD-1329,2023-06-14,CUST-512,Keyboard,0,900.52,north,Bob Smith,0.07,Pending,0.0
+ORD-1006,2023-01-04,CUST-328,Headphones,42,357.33,WEST,alice johnson,0.21,Pending,11856.21
+ORD-2770,2025-06-04,CUST-193,Tablet,11,1795.14,east,carol white,0.2,Completed,15797.23
+ORD-1788,2024-01-30,CUST-982,Laptop,19,605.69,north,alice johnson,0.19,Refunded,9321.57
+ORD-2711,2025-05-05,CUST-575,Webcam,5,1311.09,central,eva martinez,0.02,Refunded,6424.34
+ORD-2344,2024-11-03,CUST-740,Mouse,23,1306.99,East,Carol White,0.21,Cancelled,23748.01
+ORD-1451,2023-08-14,CUST-736,Tablet,1,1080.63,  North  ,Alice Johnson,0.09,Cancelled,983.37
+ORD-1490,2023-09-03,CUST-378,Phone,26,502.31,South,BOB SMITH,0.25,Cancelled,9795.04
+ORD-2519,2025-01-29,CUST-810,Headphones,47,1878.9,WEST,Eva Martinez,0.13,Cancelled,76828.22
+ORD-1287,2023-05-24,CUST-746,Tablet,19,150.07,SOUTH,Alice Johnson,0.17,Refunded,2366.6
+ORD-1949,2024-04-19,CUST-210,Keyboard,38,1188.4, South,  Alice Johnson,0.18,Pending,37030.54
+ORD-2442,2024-12-22,CUST-144,Keyboard,25,1187.25,East,eva martinez,0.16,Refunded,24932.25
+ORD-2402,2024-12-02,CUST-908,Monitor,9,658.11,, Bob Smith,0.02,Pending,5804.53
+ORD-2228,2024-09-06,CUST-777,Headphones,3,1403.11,WEST,carol white,0.08,Refunded,3872.58
+ORD-2560,2025-02-19,CUST-394,Phone,32,272.73,WEST,BOB SMITH,0.26,Pending,6458.25
+ORD-1834,2024-02-22,CUST-888,Laptop,36,1876.67, South,Eva Martinez,0.24,Cancelled,51345.69
+ORD-2744,2025-05-22,CUST-730,Mouse,12,1873.27,south,David Lee,,Refunded,18208.18
+ORD-1964,2024-04-27,CUST-348,Headphones,32,1775.65,Central,Alice Johnson,0.21,Pending,44888.43
+ORD-1966,2024-04-28,CUST-813,Monitor,11,1275.9,  North  ,Bob Smith,0.03,Pending,13613.85
+ORD-2637,2025-03-29,CUST-234,Headphones,49,623.08,central,David Lee,0.04,Completed,29309.68
+ORD-2116,2024-07-12,CUST-403,Mouse,19,1278.77,Central,carol white,0.05,Refunded,23081.8
+ORD-2691,2025-04-25,CUST-368,Phone,6,834.88,north,  Alice Johnson,0.28,Refunded,3606.68
+ORD-1327,2023-06-13,CUST-200,Laptop,43,515.64,South,eva martinez,,Cancelled,19955.27
+ORD-1442,2023-08-10,CUST-787,Phone,37,1854.19,CENTRAL,Bob Smith,0.09,Refunded,62430.58
+ORD-1806,2024-02-08,CUST-830,Headphones,3,1730.54,east,Carol White,0.23,Cancelled,3997.55
+ORD-2107,2024-07-07,CUST-841,Tablet,11,177.96,CENTRAL,  Alice Johnson,,Cancelled,1957.56
+ORD-1963,2024-04-26,CUST-742,Laptop,5,1635.9,  North  ,Eva Martinez,0.0,Pending,8179.5
+ORD-1916,2024-04-03,CUST-899,Monitor,38,955.92,Central, Bob Smith,0.22,Refunded,28333.47
+ORD-1177,2023-03-30,CUST-641,Mouse,1,514.09,WEST,David Lee,0.17,Pending,426.69
+ORD-1767,2024-01-19,CUST-567,Phone,3,1374.81,South,David Lee,0.04,Refunded,3959.45
+ORD-1733,2024-01-02,CUST-886,Headphones,40,581.5, South,alice johnson,0.13,Pending,20236.2
+ORD-1086,2023-02-13,CUST-203,Mouse,38,737.91,North,Bob Smith,0.27,Cancelled,20469.62
+ORD-2444,2024-12-23,CUST-862,Headphones,32,565.55,  North  ,Carol White,0.17,Cancelled,15021.01
+ORD-2949,2025-09-01,CUST-419,Monitor,7,1415.06, South, Bob Smith,0.3,Pending,6933.79
+ORD-1457,2023-08-17,CUST-618,Tablet,2,291.28,CENTRAL,BOB SMITH,0.0,Refunded,582.56
+ORD-2876,2025-07-27,CUST-432,Headphones,31,1361.47,WEST,carol white,0.24,Completed,32076.23
+ORD-1054,2023-01-28,CUST-967,Monitor,-1,319.0,south,eva martinez,0.24,Completed,242.44
+ORD-2540,2025-02-09,CUST-180,Tablet,-5,1891.28,West, Bob Smith,0.27,Completed,6903.17
+ORD-1643,2023-11-18,CUST-101,Keyboard,15,1439.57,CENTRAL,Bob Smith,0.09,Cancelled,19650.13
+ORD-1677,2023-12-05,CUST-780,Tablet,30,1766.58,Central,Carol White,0.25,Cancelled,39748.05
+ORD-1221,2023-04-21,CUST-643,Laptop,47,596.48,CENTRAL,  Alice Johnson,0.01,Pending,27754.21
+ORD-1113,2023-02-26,CUST-755,Keyboard,31,486.73,central,eva martinez,0.2,Refunded,12070.9
+ORD-2961,2025-09-07,CUST-458,Monitor,49,1018.3,SOUTH, Bob Smith,0.06,Pending,46902.9
+ORD-2258,2024-09-21,CUST-612,Phone,9,88.27,WEST,Carol White,0.17,Completed,659.38
+ORD-2034,2024-06-01,CUST-971,Tablet,15,1160.1,west,Carol White,0.13,Refunded,15139.3
+ORD-1174,2023-03-29,CUST-490,Headphones,13,93.95,NORTH,BOB SMITH,0.08,Refunded,1123.64
+ORD-2052,2024-06-10,CUST-347,Webcam,26,935.22,  North  ,  Alice Johnson,0.28,Pending,17507.32
+ORD-1589,2023-10-22,CUST-304,Webcam,-3,920.51,CENTRAL,Bob Smith,0.23,Pending,2126.38
+ORD-2860,2025-07-19,CUST-602,Headphones,25,1118.69,NORTH,Carol White,0.11,Refunded,24890.85
+ORD-1018,2023-01-10,CUST-195,Laptop,26,1617.36,West,carol white,,Pending,30697.49
+ORD-1423,2023-07-31,CUST-708,Mouse,2,703.13, South,Bob Smith,0.29,Refunded,998.44
+ORD-2375,2024-11-18,CUST-763,Phone,-3,395.5,WEST,alice johnson,0.15,Refunded,1008.52
+ORD-1285,2023-05-23,CUST-172,Monitor,50,538.97,, Bob Smith,0.15,Completed,22906.22
+ORD-2622,2025-03-22,CUST-797,Laptop,25,1413.85,west,David Lee,0.09,Cancelled,32165.09
+ORD-1428,2023-08-03,CUST-773,Monitor,30,1975.43,NORTH, Bob Smith,0.13,Refunded,51558.72
+ORD-2548,2025-02-13,CUST-697,Keyboard,50,583.86,,alice johnson,0.02,Refunded,28609.14
+ORD-1780,2024-01-26,CUST-836,Laptop,6,1258.13,west,  Alice Johnson,0.2,Cancelled,6039.02
+ORD-1669,2023-12-01,CUST-434,Laptop,42,271.83,Central,alice johnson,0.15,Refunded,9704.33
+ORD-1031,2023-01-16,CUST-325,Phone,15,895.35,Central,Alice Johnson,0.09,Refunded,12221.53
+ORD-2935,2025-08-25,CUST-437,Keyboard,3,1720.75,NORTH,eva martinez,0.04,Cancelled,4955.76
+ORD-1722,2023-12-28,CUST-417,Mouse,13,1054.05,Central,eva martinez,0.06,Refunded,12880.49
+ORD-2170,2024-08-08,CUST-526,Webcam,-5,57.16,East,  Alice Johnson,0.28,Pending,205.78
+ORD-1214,2023-04-18,CUST-303,Keyboard,20,394.0,NORTH,  Alice Johnson,0.2,Completed,6304.0
+ORD-2428,2024-12-15,CUST-656,Laptop,33,350.69,west,  Alice Johnson,0.08,Pending,10646.95
+ORD-2343,2024-11-02,CUST-610,Tablet,3,187.39,central,Eva Martinez,0.28,Refunded,404.76
+ORD-1326,2023-06-13,CUST-761,Keyboard,45,1853.03,CENTRAL,,0.11,Refunded,74213.85
+ORD-1560,2023-10-08,CUST-985,Webcam,41,1138.42,CENTRAL,Carol White,0.02,Completed,45741.72
+ORD-2826,2025-07-02,CUST-859,Laptop,42,329.51,,Carol White,0.29,Pending,9825.99
+ORD-1700,2023-12-17,CUST-552,Phone,16,364.71,Central,eva martinez,0.05,Completed,5543.59
+ORD-2893,2025-08-04,CUST-887,Keyboard,2,1193.97,South,carol white,0.03,Completed,2316.3
+ORD-2419,2024-12-10,CUST-986,Phone,-1,1267.72,  North  ,carol white,,Refunded,1077.56
+ORD-1341,2023-06-20,CUST-532,Tablet,29,1645.66,west,,0.02,Completed,46769.66
+ORD-1629,2023-11-11,CUST-846,Keyboard,-2,1876.31, South,Eva Martinez,0.2,Refunded,3002.1
+ORD-1147,2023-03-15,CUST-674,Mouse,12,667.19,South, Bob Smith,0.0,Pending,8006.28
+ORD-2475,2025-01-07,CUST-258,Headphones,47,616.62,South,David Lee,0.22,Cancelled,22605.29
+ORD-1360,2023-06-30,CUST-871,Tablet,14,1587.88,WEST,,,Completed,20229.59
+ORD-1083,2023-02-11,CUST-975,Keyboard,20,1083.94,SOUTH,alice johnson,0.17,Pending,17993.4
+ORD-1048,2023-01-25,CUST-444,Laptop,18,1101.38,West,David Lee,0.27,Completed,14472.13
+ORD-1468,2023-08-23,CUST-656,Keyboard,7,1312.97,West,Bob Smith,0.13,Refunded,7995.99
+ORD-1155,2023-03-19,CUST-470,Mouse,24,1684.66,NORTH,,0.05,Pending,38410.25
+ORD-2910,2025-08-13,CUST-537,Phone,11,1538.32,West,  Alice Johnson,,Cancelled,14044.86
+ORD-2058,2024-06-13,CUST-346,Tablet,27,1921.22,north, Bob Smith,0.1,Refunded,46685.65
+ORD-2230,2024-09-07,CUST-302,Monitor,36,1153.53, South,Eva Martinez,0.18,Completed,
+ORD-1339,2023-06-19,CUST-559,Headphones,-5,1712.88,NORTH,  Alice Johnson,0.07,Pending,7964.89
+ORD-2232,2024-09-08,CUST-217,Tablet,1,1880.42, South,Alice Johnson,0.05,Pending,1786.4
+ORD-2670,2025-04-15,CUST-980,Keyboard,22,894.0,Central,Alice Johnson,0.22,Pending,15341.04
+ORD-1500,2023-09-08,CUST-370,Mouse,36,1007.49,NORTH,Carol White,0.25,Pending,27202.23
+ORD-2809,2025-06-23,CUST-212,Mouse,13,127.94,  North  ,eva martinez,0.13,Completed,1447.0
+ORD-1179,2023-03-31,CUST-666,Tablet,-1,405.46,North,Carol White,0.25,Completed,304.09
+ORD-2134,2024-07-21,CUST-870,Keyboard,1,33.61,west,  Alice Johnson,0.03,Pending,32.6
+ORD-2800,2025-06-19,CUST-102,Tablet,21,1384.73,North, Bob Smith,0.04,Completed,27916.16
+ORD-2694,2025-04-27,CUST-942,Monitor,23,1512.94,east,Bob Smith,0.22,Pending,27142.14
+ORD-1915,2024-04-02,CUST-170,Headphones,45,70.23,central,David Lee,0.22,Cancelled,2465.07
+ORD-2355,2024-11-08,CUST-596,Monitor,17,1224.97,SOUTH,alice johnson,0.18,Refunded,17076.08
+ORD-2659,2025-04-09,CUST-402,Headphones,-2,728.52,central,Bob Smith,0.07,Refunded,1355.05
+ORD-1528,2023-09-22,CUST-807,Webcam,37,1726.55, South, Bob Smith,,Completed,51105.88
+ORD-1346,2023-06-23,CUST-995,Phone,15,1852.59,North,Carol White,0.27,Cancelled,20285.86
+ORD-2422,2024-12-12,CUST-651,Webcam,12,263.15,,  Alice Johnson,0.05,Cancelled,2999.91
+ORD-1176,2023-03-30,CUST-579,Laptop,38,1046.64,CENTRAL,David Lee,0.18,Cancelled,32613.3
+ORD-2033,2024-05-31,CUST-606,Keyboard,38,1213.1,WEST,Eva Martinez,0.04,Cancelled,44253.89
+ORD-2180,2024-08-13,CUST-553,Laptop,20,268.52,North,Bob Smith,0.29,Cancelled,3812.98
+ORD-2386,2024-11-24,CUST-594,Keyboard,11,675.25,south,Alice Johnson,0.1,Cancelled,6684.98
+ORD-1601,2023-10-28,CUST-297,Webcam,31,1575.97,South,David Lee,0.13,Cancelled,42503.91
+ORD-2797,2025-06-17,CUST-251,Laptop,9,259.43,Central,Carol White,0.02,Cancelled,2288.17
+ORD-1243,2023-05-02,CUST-170,Headphones,1,485.19,East,Carol White,0.13,Completed,422.12
+ORD-2813,2025-06-25,CUST-234,Webcam,42,1338.5,,  Alice Johnson,0.24,Cancelled,42724.92
+ORD-1802,2024-02-06,CUST-344,Keyboard,16,1686.39,WEST,  Alice Johnson,0.11,Completed,24014.19
+ORD-2198,2024-08-22,CUST-183,Phone,9,157.25,South,BOB SMITH,0.03,Cancelled,1372.79
+ORD-2901,2025-08-08,CUST-523,Tablet,38,553.22,,carol white,0.02,Refunded,20601.91
+ORD-1312,2023-06-06,CUST-294,Tablet,15,1996.88,,BOB SMITH,0.18,Cancelled,24561.62
+ORD-1435,2023-08-06,CUST-785,Phone,38,407.37,CENTRAL,  Alice Johnson,0.07,Cancelled,14396.46
+ORD-2948,2025-09-01,CUST-714,Webcam,19,613.06,  North  , Bob Smith,0.05,Refunded,11065.73
+ORD-1973,2024-05-01,CUST-223,Laptop,4,399.38,NORTH,  Alice Johnson,0.27,Completed,1166.19
+ORD-1308,2023-06-04,CUST-903,Mouse,26,368.99,WEST,Alice Johnson,0.28,Completed,6907.49
+ORD-1430,2023-08-04,CUST-678,Laptop,25,1980.42,west,alice johnson,0.23,Cancelled,38123.08
+ORD-1660,2023-11-27,CUST-779,Keyboard,31,1738.95,central,Bob Smith,0.05,Completed,51212.08
+ORD-1370,2023-07-05,CUST-160,Headphones,-3,166.17,north,eva martinez,0.12,Cancelled,438.69
+ORD-1566,2023-10-11,CUST-125,Mouse,32,958.44,NORTH,Bob Smith,0.24,Cancelled,23309.26
+ORD-2022,2024-05-26,CUST-385,Laptop,-5,837.55,central,David Lee,0.23,Refunded,3224.57
+ORD-1181,2023-04-01,CUST-111,Mouse,12,1728.68,SOUTH,Eva Martinez,0.01,Cancelled,20536.72
+ORD-1905,2024-03-28,CUST-954,Monitor,45,455.35,north,David Lee,0.08,Cancelled,18851.49
+ORD-1621,2023-11-07,CUST-282,Mouse,38,118.55,WEST,BOB SMITH,0.22,Refunded,3513.82
+ORD-2557,2025-02-17,CUST-109,Tablet,44,593.41,WEST,BOB SMITH,0.19,Refunded,21149.13
+ORD-2222,2024-09-03,CUST-339,Phone,7,1794.06,SOUTH, Bob Smith,0.28,Completed,9042.06
+ORD-1994,2024-05-12,CUST-470,Headphones,6,724.9,NORTH,eva martinez,0.19,Completed,3523.01
+ORD-1813,2024-02-11,CUST-182,Tablet,14,482.91,SOUTH,Eva Martinez,0.12,Refunded,5949.45
+ORD-2457,2024-12-29,CUST-229,Phone,35,946.6,south,Alice Johnson,0.02,Cancelled,32468.38
+ORD-2888,2025-08-02,CUST-217,Phone,50,1851.33,CENTRAL,  Alice Johnson,0.1,Pending,83309.85
+ORD-2998,2025-09-26,CUST-246,Tablet,-4,1971.67,South,alice johnson,0.24,Refunded,5993.88
+ORD-2225,2024-09-04,CUST-910,Tablet,26,1866.46, South,,0.28,Completed,34940.13
+ORD-1296,2023-05-29,CUST-343,Mouse,7,505.04,West,carol white,0.27,Refunded,2580.75
+ORD-1940,2024-04-15,CUST-720,Keyboard,42,876.35,WEST,Carol White,0.1,Completed,33126.03
+ORD-1461,2023-08-19,CUST-170,Mouse,7,1330.42,  North  ,Alice Johnson,0.17,Pending,7729.74
+ORD-2334,2024-10-29,CUST-655,Mouse,37,90.99,central,Alice Johnson,0.25,Cancelled,2524.97
+ORD-2206,2024-08-26,CUST-518,Mouse,46,988.53,CENTRAL,eva martinez,0.11,Cancelled,40470.42
+ORD-1377,2023-07-08,CUST-903,Tablet,28,1740.88,,  Alice Johnson,0.09,Refunded,44357.62
+ORD-1798,2024-02-04,CUST-896,Laptop,43,568.12,  North  ,Eva Martinez,0.04,Refunded,23451.99
+ORD-2132,2024-07-20,CUST-753,Headphones,17,298.85,WEST,Carol White,0.28,Pending,3657.92
+ORD-1105,2023-02-22,CUST-275,Webcam,39,1125.5,South,Carol White,0.09,Refunded,39944.0
+ORD-1126,2023-03-05,CUST-924,Phone,-4,1239.28, South,Carol White,0.18,Refunded,4064.84
+ORD-2999,2025-09-26,CUST-679,Headphones,21,761.7,SOUTH,BOB SMITH,0.26,Cancelled,11836.82
+ORD-2160,2024-08-03,CUST-255,Webcam,13,1099.75,North,Bob Smith,0.08,Completed,13153.01
+ORD-2323,2024-10-23,CUST-358,Monitor,49,1588.27,Central, Bob Smith,0.2,Cancelled,62260.18
+ORD-1355,2023-06-27,CUST-767,Mouse,41,192.89,west,Carol White,0.21,Refunded,6247.71
+ORD-2656,2025-04-08,CUST-944,Webcam,39,1214.1,west,  Alice Johnson,0.11,Pending,42141.41
+ORD-1682,2023-12-08,CUST-730,Keyboard,33,168.02,north,  Alice Johnson,,Cancelled,4823.85
+ORD-2973,2025-09-13,CUST-674,Headphones,31,1486.69,east,David Lee,0.06,Pending,43322.15
+ORD-2268,2024-09-26,CUST-718,Monitor,41,288.49,central,Carol White,0.14,Pending,10172.16
+ORD-2187,2024-08-16,CUST-735,Keyboard,42,514.14,South,BOB SMITH,0.08,Refunded,19866.37
+ORD-1209,2023-04-15,CUST-405,Webcam,36,1963.53,central,,0.04,Cancelled,67859.6
+ORD-1922,2024-04-06,CUST-304,Keyboard,11,263.51,west,David Lee,0.16,Cancelled,2434.83
+ORD-1140,2023-03-12,CUST-758,Tablet,11,992.22,north,eva martinez,0.2,Cancelled,8731.54
+ORD-2473,2025-01-06,CUST-991,Monitor,41,190.55,SOUTH,David Lee,0.23,Completed,6015.66
+ORD-2823,2025-06-30,CUST-371,Tablet,31,1884.27,NORTH,Bob Smith,0.28,Completed,42056.91
+ORD-2087,2024-06-27,CUST-564,Laptop,-1,174.2,WEST,BOB SMITH,,Refunded,128.91
+ORD-2613,2025-03-17,CUST-751,Mouse,12,815.08,East,eva martinez,0.08,Refunded,8998.48
+ORD-2125,2024-07-16,CUST-380,Laptop,43,609.72,East,  Alice Johnson,0.17,Pending,21760.91
+ORD-1886,2024-03-19,CUST-238,Tablet,-3,1401.74,North,alice johnson,0.17,Cancelled,3490.33
+ORD-1930,2024-04-10,CUST-785,Monitor,48,807.62,WEST,Carol White,0.16,Cancelled,32563.24
+ORD-1711,2023-12-22,CUST-390,Tablet,2,605.6,east,Eva Martinez,0.16,Pending,1017.41
+ORD-2987,2025-09-20,CUST-129,Keyboard,23,616.78,Central,  Alice Johnson,0.13,Pending,12341.77
+ORD-1903,2024-03-27,CUST-531,Monitor,27,936.14,CENTRAL,Eva Martinez,0.18,Refunded,20726.14
+ORD-2894,2025-08-05,CUST-664,Keyboard,39,1981.42,central,BOB SMITH,0.05,Refunded,73411.61
+ORD-2050,2024-06-09,CUST-295,Laptop,27,1967.5,east, Bob Smith,0.06,Refunded,49935.15
+ORD-1010,2023-01-06,CUST-792,Tablet,-4,980.11,,,,Pending,2822.72
+ORD-2737,2025-05-18,CUST-844,Headphones,41,334.98,CENTRAL,  Alice Johnson,0.09,Cancelled,12498.1
+ORD-2812,2025-06-25,CUST-126,Headphones,38,141.83,East,Bob Smith,0.22,Cancelled,4203.84
+ORD-1282,2023-05-22,CUST-702,Headphones,7,744.45,Central, Bob Smith,0.23,Pending,4012.59
+ORD-1810,2024-02-10,CUST-443,Headphones,39,72.94,  North  ,Carol White,0.16,Pending,2389.51
+ORD-2120,2024-07-14,CUST-409,Monitor,-5,1288.1,east,carol white,0.12,Cancelled,5667.64
+ORD-1291,2023-05-26,CUST-132,Laptop,-2,203.27,,Bob Smith,0.1,Cancelled,365.89
+ORD-1754,2024-01-13,CUST-897,Monitor,21,1997.98,  North  , Bob Smith,0.07,Completed,
+ORD-1626,2023-11-10,CUST-710,Webcam,47,1448.07,CENTRAL,Alice Johnson,0.05,Refunded,64656.33
+ORD-1984,2024-05-07,CUST-618,Headphones,45,26.16,East,Alice Johnson,0.17,Completed,977.08
+ORD-1900,2024-03-26,CUST-384,Laptop,30,916.61,Central,,0.25,Pending,20623.72
+ORD-1129,2023-03-06,CUST-374,Laptop,44,383.7,WEST,,0.12,Cancelled,14856.86
+ORD-2322,2024-10-23,CUST-422,Phone,41,1674.49,North,David Lee,0.2,Cancelled,54923.27
+ORD-1843,2024-02-26,CUST-106,Laptop,43,1377.23,West,,0.22,Pending,46192.29
+ORD-1323,2023-06-11,CUST-155,Keyboard,43,1130.66,West,  Alice Johnson,0.04,Refunded,46673.64
+ORD-2118,2024-07-13,CUST-469,Monitor,2,1471.38,south,  Alice Johnson,0.18,Completed,2413.06
+ORD-2084,2024-06-26,CUST-438,Webcam,22,1619.7,WEST,eva martinez,0.21,Refunded,28150.39
+ORD-2005,2024-05-17,CUST-376,Headphones,17,954.99,north,carol white,0.07,Pending,15098.39
+ORD-2913,2025-08-14,CUST-361,Tablet,11,999.57, South,David Lee,0.22,Refunded,8576.31
+ORD-1904,2024-03-28,CUST-358,Webcam,45,471.07,  North  ,alice johnson,0.26,Refunded,15686.63
+ORD-2474,2025-01-07,CUST-770,Monitor,37,964.77,west,,0.09,Cancelled,32483.81
+ORD-1695,2023-12-14,CUST-721,Tablet,-2,1677.65,east,alice johnson,0.29,Pending,2382.26
+ORD-1215,2023-04-18,CUST-256,Headphones,19,1381.61,  North  , Bob Smith,0.07,Refunded,24413.05
+ORD-2965,2025-09-09,CUST-217,Phone,41,1237.71, South,eva martinez,0.23,Completed,39074.5
+ORD-2124,2024-07-16,CUST-229,Keyboard,-1,803.5,East,carol white,0.09,Cancelled,731.18
+ORD-2292,2024-10-08,CUST-384,Webcam,35,1850.38,West,,0.12,Pending,56991.7
+ORD-1158,2023-03-21,CUST-621,Keyboard,28,252.7,East,Eva Martinez,0.17,Pending,5872.75
+ORD-2911,2025-08-13,CUST-420,Laptop,6,224.99, South, Bob Smith,0.14,Cancelled,1160.95
+ORD-2453,2024-12-27,CUST-767,Tablet,31,1151.66,north,eva martinez,0.12,Pending,31417.28
+ORD-1931,2024-04-10,CUST-217,Mouse,9,832.75,WEST,alice johnson,0.04,Cancelled,7194.96
+ORD-1841,2024-02-25,CUST-489,Laptop,40,18.18,WEST,Alice Johnson,0.15,Cancelled,618.12
+ORD-1634,2023-11-14,CUST-623,Keyboard,49,365.97,West,eva martinez,0.08,Completed,16497.93
+ORD-1516,2023-09-16,CUST-752,Laptop,38,1254.79,East,Eva Martinez,,Cancelled,45297.92
+ORD-2464,2025-01-02,CUST-965,Mouse,11,910.36,east,David Lee,0.23,Completed,7710.75
+ORD-2559,2025-02-18,CUST-576,Phone,17,1087.46,NORTH,alice johnson,0.25,Completed,13865.12
+ORD-1597,2023-10-26,CUST-333,Webcam,38,1487.51,Central,Alice Johnson,0.02,Completed,55394.87
+ORD-1195,2023-04-08,CUST-261,Tablet,10,749.08,WEST,eva martinez,0.12,Refunded,6591.9
+ORD-2683,2025-04-21,CUST-370,Laptop,36,1736.38,central,alice johnson,0.16,Completed,52508.13
+ORD-2249,2024-09-16,CUST-395,Mouse,18,1918.06,NORTH,Alice Johnson,0.2,Pending,27620.06
+ORD-1410,2023-07-25,CUST-971,Tablet,44,980.84,CENTRAL,eva martinez,0.25,Pending,32367.72
+ORD-1096,2023-02-18,CUST-314,Tablet,32,1894.45,west,,0.05,Refunded,57591.28
+ORD-1440,2023-08-09,CUST-505,Headphones,37,118.53,South, Bob Smith,0.3,Completed,3069.93
+ORD-1987,2024-05-08,CUST-112,Phone,17,263.84,West,Carol White,0.18,Completed,3677.93
+ORD-1156,2023-03-20,CUST-324,Phone,14,1636.33,east,David Lee,0.05,Completed,21763.19
+ORD-1419,2023-07-29,CUST-222,Keyboard,48,1849.03,WEST,Eva Martinez,0.28,Completed,63902.48
+ORD-2850,2025-07-14,CUST-569,Laptop,38,765.43,SOUTH,eva martinez,0.2,Refunded,23269.07
+ORD-1477,2023-08-27,CUST-936,Laptop,8,1302.33, South,carol white,0.07,Cancelled,9689.34
+ORD-2904,2025-08-10,CUST-564,Laptop,32,806.47,west, Bob Smith,0.14,Refunded,22194.05
+ORD-1668,2023-12-01,CUST-518,Monitor,26,243.93,WEST,alice johnson,0.17,Pending,5264.01
+ORD-2719,2025-05-09,CUST-138,Headphones,0,1988.72,central,eva martinez,0.18,Refunded,0.0
+ORD-2921,2025-08-18,CUST-187,Webcam,26,771.44,,BOB SMITH,0.1,Completed,18051.7
+ORD-2331,2024-10-27,CUST-101,Phone,18,1111.28,east,Alice Johnson,0.15,Completed,17002.58
+ORD-1447,2023-08-12,CUST-869,Webcam,39,231.44,West,Alice Johnson,0.08,Pending,8304.07
+ORD-1553,2023-10-04,CUST-673,Headphones,21,554.85,east,eva martinez,0.07,Refunded,
+ORD-1178,2023-03-31,CUST-357,Keyboard,25,1280.65,  North  ,Eva Martinez,0.18,Cancelled,26253.33
+ORD-1390,2023-07-15,CUST-403,Tablet,-4,110.53,SOUTH,Carol White,0.18,Completed,362.54
+ORD-1578,2023-10-17,CUST-373,Webcam,-4,547.02,East, Bob Smith,0.04,Refunded,2100.56
+ORD-2040,2024-06-04,CUST-916,Phone,29,740.27,North,Eva Martinez,0.2,Pending,17174.26
+ORD-2749,2025-05-24,CUST-479,Headphones,20,1507.73,  North  , Bob Smith,0.27,Cancelled,22012.86
+ORD-2318,2024-10-21,CUST-663,Laptop,20,655.23,CENTRAL,Carol White,0.04,Pending,12580.42
+ORD-2684,2025-04-22,CUST-649,Headphones,28,1973.41,SOUTH,BOB SMITH,0.02,Refunded,54150.37
+ORD-1937,2024-04-13,CUST-885,Laptop,43,1629.69,WEST,BOB SMITH,0.22,Refunded,54659.8
+ORD-1820,2024-02-15,CUST-823,Laptop,42,1557.8,East,Carol White,0.07,Completed,60847.67
+ORD-2872,2025-07-25,CUST-748,Phone,12,385.68,west,Eva Martinez,0.04,Refunded,4443.03
+ORD-2027,2024-05-28,CUST-683,Mouse,10,367.8,east,,0.02,Completed,3604.44
+ORD-2075,2024-06-21,CUST-695,Keyboard,22,1846.5,South,  Alice Johnson,0.18,Pending,33310.86
+ORD-1664,2023-11-29,CUST-407,Monitor,26,625.94,west,eva martinez,0.03,Refunded,15786.21
+ORD-1142,2023-03-13,CUST-246,Monitor,46,630.04,east,BOB SMITH,0.27,Cancelled,21156.74
+ORD-2555,2025-02-16,CUST-361,Tablet,25,1046.17,WEST,Bob Smith,0.05,Refunded,24846.54
+ORD-2465,2025-01-02,CUST-550,Tablet,6,488.62,,Alice Johnson,0.14,Completed,2521.28
+ORD-1864,2024-03-08,CUST-498,Tablet,19,1032.98,South,Alice Johnson,0.12,Completed,17271.43
+ORD-1421,2023-07-30,CUST-352,Tablet,-2,1346.78,east,eva martinez,,Cancelled,2047.11
+ORD-1636,2023-11-15,CUST-494,Keyboard,49,1428.14,CENTRAL,Eva Martinez,0.07,Completed,65080.34
+ORD-2442,2024-12-22,CUST-144,Keyboard,25,1187.25,East,eva martinez,0.16,Refunded,24932.25
+ORD-1799,2024-02-04,CUST-633,Phone,10,72.03,  North  ,Carol White,0.16,Refunded,605.05
+ORD-2094,2024-07-01,CUST-297,Keyboard,16,38.26,south,,0.26,Cancelled,453.0
+ORD-1615,2023-11-04,CUST-649,Monitor,37,802.1,west,Eva Martinez,0.27,Refunded,21664.72
+ORD-1294,2023-05-28,CUST-172,Laptop,4,387.03,CENTRAL,David Lee,,Pending,1207.53
+ORD-1962,2024-04-26,CUST-950,Laptop,3,190.16,South,Bob Smith,0.3,Completed,399.34
+ORD-1968,2024-04-29,CUST-408,Tablet,16,301.98,east,Bob Smith,0.03,Completed,4686.73
+ORD-2952,2025-09-03,CUST-691,Phone,42,1434.29,East,Eva Martinez,0.23,Pending,46384.94
+ORD-1088,2023-02-14,CUST-384,Phone,10,614.11,West,BOB SMITH,0.05,Refunded,5834.04
+ORD-1041,2023-01-21,CUST-814,Keyboard,47,1881.47,  North  ,alice johnson,0.15,Pending,75164.73
+ORD-2849,2025-07-13,CUST-408,Phone,0,716.1,North,BOB SMITH,0.16,Refunded,
+ORD-2985,2025-09-19,CUST-810,Phone,35,1821.67,West,,0.0,Completed,63758.45
+ORD-1131,2023-03-07,CUST-316,Monitor,-5,108.77, South, Bob Smith,,Cancelled,467.71
+ORD-2467,2025-01-03,CUST-638,Keyboard,20,34.72, South,David Lee,0.05,Completed,659.68
+ORD-1409,2023-07-24,CUST-182,Phone,11,1123.0,West,Bob Smith,0.1,Completed,11117.7
+ORD-2347,2024-11-04,CUST-152,Keyboard,31,1616.75,central,Carol White,0.18,Completed,41097.79
+ORD-2903,2025-08-09,CUST-947,Mouse,19,1291.22,,BOB SMITH,0.25,Refunded,18399.89
+ORD-2376,2024-11-19,CUST-952,Webcam,36,1595.26,CENTRAL,BOB SMITH,0.27,Pending,41923.43
+ORD-2537,2025-02-07,CUST-284,Keyboard,33,591.61,  North  , Bob Smith,0.12,Refunded,17180.35
+ORD-1164,2023-03-24,CUST-212,Mouse,-5,76.69,West, Bob Smith,0.28,Pending,276.08
+ORD-1724,2023-12-29,CUST-925,Headphones,28,1227.99,South,  Alice Johnson,0.15,Pending,29226.16
+ORD-1290,2023-05-26,CUST-169,Phone,21,1921.57,,Carol White,0.24,Cancelled,30668.26
+ORD-2441,2024-12-21,CUST-520,Mouse,25,1991.37,West,Bob Smith,0.18,Pending,40823.09
+ORD-2574,2025-02-26,CUST-965,Monitor,49,1190.78,north, Bob Smith,0.16,Cancelled,
+ORD-2946,2025-08-31,CUST-152,Headphones,22,1117.77,SOUTH,Eva Martinez,0.2,Cancelled,19672.75
+ORD-2047,2024-06-07,CUST-669,Mouse,18,292.75,,  Alice Johnson,0.19,Refunded,4268.3
+ORD-2394,2024-11-28,CUST-713,Webcam,18,975.27,  North  ,carol white,0.1,Refunded,15799.37
+ORD-1778,2024-01-25,CUST-727,Phone,27,1294.85,north, Bob Smith,0.17,Pending,29017.59
+ORD-1839,2024-02-24,CUST-883,Phone,35,1430.22,CENTRAL,Alice Johnson,0.26,Pending,37042.7
+ORD-1348,2023-06-24,CUST-553,Phone,48,85.1,CENTRAL,BOB SMITH,0.04,Pending,3921.41
+ORD-2996,2025-09-25,CUST-285,Keyboard,11,1394.96, South,Alice Johnson,0.21,Refunded,12122.2
+ORD-1571,2023-10-13,CUST-521,Headphones,23,1705.74,SOUTH,Bob Smith,0.07,Cancelled,
+ORD-1917,2024-04-03,CUST-767,Mouse,15,709.37,East,Bob Smith,0.28,Pending,7661.2
+ORD-2165,2024-08-05,CUST-187,Tablet,45,216.78,East,Carol White,0.23,Cancelled,7511.43
+ORD-2936,2025-08-26,CUST-786,Monitor,31,1097.77,west,eva martinez,0.09,Pending,30968.09
+ORD-2506,2025-01-23,CUST-394,Headphones,-1,230.82,North,eva martinez,0.09,Completed,210.05
+ORD-2630,2025-03-26,CUST-416,Webcam,31,1814.69,west,Carol White,0.04,Completed,54005.17
+ORD-2740,2025-05-20,CUST-770,Monitor,32,1825.09,SOUTH,BOB SMITH,0.16,Cancelled,49058.42
+ORD-2892,2025-08-04,CUST-998,Headphones,24,683.88,east,carol white,0.17,Pending,13622.89
+ORD-1136,2023-03-10,CUST-317,Webcam,33,1433.24, South,David Lee,0.12,Pending,41621.29
+ORD-1458,2023-08-18,CUST-371,Tablet,45,1400.52,west,Carol White,0.01,Refunded,62393.17
+ORD-1375,2023-07-07,CUST-371,Webcam,28,838.88,north,Carol White,0.25,Refunded,17616.48
+ORD-2374,2024-11-18,CUST-220,Laptop,-3,560.09,SOUTH,David Lee,0.04,Cancelled,1613.06
+ORD-1333,2023-06-16,CUST-982,Keyboard,35,1195.57,  North  , Bob Smith,0.23,Pending,32220.61
+ORD-2338,2024-10-31,CUST-292,Monitor,34,1557.55,north,David Lee,0.13,Cancelled,46072.33
+ORD-2189,2024-08-17,CUST-724,Monitor,17,1873.0,East,alice johnson,0.16,Cancelled,26746.44
+ORD-2974,2025-09-14,CUST-885,Headphones,-2,63.53,north,eva martinez,0.28,Completed,91.48
+ORD-2805,2025-06-21,CUST-653,Headphones,39,94.61,South,Carol White,0.2,Completed,2951.83
+ORD-2494,2025-01-17,CUST-741,Phone,6,546.88,north,David Lee,0.08,Cancelled,3018.78
+ORD-1816,2024-02-13,CUST-336,Tablet,30,440.12,South,alice johnson,0.05,Refunded,12543.42
+ORD-2144,2024-07-26,CUST-448,Monitor,19,869.25,east,Alice Johnson,0.09,Cancelled,15029.33
+ORD-1605,2023-10-30,CUST-985,Monitor,37,94.41,South,BOB SMITH,0.09,Pending,3178.78
+ORD-2905,2025-08-10,CUST-508,Headphones,1,956.89,south,BOB SMITH,0.27,Completed,698.53
+ORD-2018,2024-05-24,CUST-972,Monitor,30,879.1,CENTRAL,eva martinez,0.09,Cancelled,23999.43
+ORD-2652,2025-04-06,CUST-379,Phone,16,183.88,SOUTH,Bob Smith,0.19,Completed,2383.08
+ORD-1910,2024-03-31,CUST-652,Monitor,37,1402.23,North,eva martinez,0.29,Cancelled,36836.58
+ORD-2278,2024-10-01,CUST-121,Headphones,1,904.12,NORTH,eva martinez,0.26,Completed,669.05
+ORD-2981,2025-09-17,CUST-126,Headphones,47,1325.87,central,,0.15,Refunded,52968.51
+ORD-2766,2025-06-02,CUST-225,Laptop,29,213.81,West,Alice Johnson,0.14,Refunded,5332.42
+ORD-1328,2023-06-14,CUST-162,Monitor,44,1923.69, South, Bob Smith,0.28,Pending,60942.5
+ORD-2080,2024-06-24,CUST-452,Tablet,48,951.59,central, Bob Smith,0.16,Cancelled,38368.11
+ORD-1318,2023-06-09,CUST-533,Monitor,8,749.72,north,  Alice Johnson,0.11,Refunded,5338.01
+ORD-2568,2025-02-23,CUST-406,Mouse,22,1895.42,South,Eva Martinez,0.16,Completed,35027.36
+ORD-2391,2024-11-26,CUST-248,Laptop,19,1850.47,SOUTH,Carol White,0.03,Pending,34104.16
+ORD-2777,2025-06-07,CUST-151,Tablet,10,236.79,North,Carol White,0.1,Pending,2131.11
+ORD-1167,2023-03-25,CUST-263,Tablet,48,1047.07, South,Eva Martinez,0.15,Pending,42720.46
+ORD-1012,2023-01-07,CUST-658,Keyboard,47,1780.37,CENTRAL,Carol White,0.01,Completed,82840.62
+ORD-2978,2025-09-16,CUST-791,Laptop,5,696.83, South, Bob Smith,0.12,Pending,3066.05
+ORD-1171,2023-03-27,CUST-710,Mouse,36,631.1,,BOB SMITH,0.21,Cancelled,17948.48
+ORD-1649,2023-11-21,CUST-859,Tablet,9,774.33,  North  ,Bob Smith,0.26,Completed,5157.04
+ORD-2089,2024-06-28,CUST-413,Mouse,38,1704.38,South,Eva Martinez,0.25,Refunded,48574.83
+ORD-1260,2023-05-11,CUST-873,Phone,42,412.14, South,eva martinez,0.05,Completed,16444.39
+ORD-2313,2024-10-18,CUST-395,Webcam,25,1610.86,WEST,  Alice Johnson,,Pending,31411.77
+ORD-2472,2025-01-06,CUST-519,Keyboard,41,1298.8,South,Alice Johnson,0.23,Refunded,41003.12
+ORD-1901,2024-03-26,CUST-870,Phone,19,1372.11,,eva martinez,0.01,Cancelled,25809.39
+ORD-1672,2023-12-03,CUST-402,Mouse,1,513.69,south,Eva Martinez,0.01,Pending,508.55
+ORD-1258,2023-05-10,CUST-316,Webcam,17,268.25,NORTH,carol white,0.11,Refunded,4058.62
+ORD-2544,2025-02-11,CUST-734,Mouse,22,1784.89,East,BOB SMITH,0.14,Completed,33770.12
+ORD-1844,2024-02-27,CUST-460,Monitor,17,1192.63,NORTH,carol white,0.01,Pending,20071.96
+ORD-1867,2024-03-09,CUST-795,Laptop,37,643.78,CENTRAL,Alice Johnson,0.21,Pending,18817.69
+ORD-2255,2024-09-19,CUST-816,Mouse,15,1535.35,east,eva martinez,0.13,Cancelled,20036.32
+ORD-1138,2023-03-11,CUST-611,Mouse,-5,473.29,west,  Alice Johnson,0.01,Completed,2342.79
+ORD-1893,2024-03-22,CUST-435,Webcam,38,1947.63,south,BOB SMITH,0.16,Pending,62168.35
+ORD-2885,2025-07-31,CUST-201,Headphones,27,807.24,north,David Lee,0.1,Cancelled,19615.93
+ORD-1549,2023-10-02,CUST-782,Mouse,39,891.58,East,Alice Johnson,0.27,Refunded,25383.28
+ORD-1319,2023-06-09,CUST-520,Laptop,43,1530.73,east,David Lee,0.04,Pending,63188.53
+ORD-2565,2025-02-21,CUST-552,Monitor,39,135.27,North,,0.22,Refunded,4114.91
+ORD-2841,2025-07-09,CUST-326,Webcam,10,435.89, South,  Alice Johnson,,Pending,3399.94
+ORD-2853,2025-07-15,CUST-162,Webcam,34,234.56,West,alice johnson,0.21,Pending,6300.28
+ORD-1558,2023-10-07,CUST-258,Phone,3,1227.84,west,carol white,0.29,Completed,2615.3
+ORD-1139,2023-03-11,CUST-505,Phone,9,309.86,North,BOB SMITH,0.2,Completed,2230.99
+ORD-2779,2025-06-08,CUST-441,Webcam,16,162.04,South,alice johnson,0.14,Refunded,2229.67
+ORD-1531,2023-09-23,CUST-136,Laptop,16,1052.37, South,BOB SMITH,0.19,Cancelled,13638.72
+ORD-1224,2023-04-23,CUST-431,Phone,41,381.39,NORTH,alice johnson,,Cancelled,15480.62
+ORD-1723,2023-12-28,CUST-330,Phone,30,1394.7,  North  ,David Lee,0.14,Completed,35983.26
+ORD-2760,2025-05-30,CUST-760,Monitor,13,35.67,SOUTH,  Alice Johnson,0.06,Refunded,435.89
+ORD-1325,2023-06-12,CUST-769,Webcam,26,1533.76,  North  ,Alice Johnson,0.27,Cancelled,29110.76
+ORD-2293,2024-10-08,CUST-285,Tablet,-1,83.39,East,,0.02,Completed,81.72
+ORD-1714,2023-12-24,CUST-748,Tablet,37,144.66,west, Bob Smith,,Completed,4014.32
+ORD-1846,2024-02-28,CUST-871,Headphones,25,939.08,South,  Alice Johnson,0.16,Refunded,19720.68
+ORD-1193,2023-04-07,CUST-400,Headphones,28,955.79,south, Bob Smith,0.26,Pending,19803.97
+ORD-1573,2023-10-14,CUST-785,Laptop,34,283.65,South,Alice Johnson,0.2,Cancelled,7715.28
+ORD-1946,2024-04-18,CUST-938,Monitor,13,1862.42,North,Carol White,0.24,Pending,18400.71
+ORD-1503,2023-09-09,CUST-357,Headphones,13,1758.57,south,,0.13,Pending,
+ORD-2202,2024-08-24,CUST-665,Phone,7,129.52,,David Lee,0.14,Refunded,779.71
+ORD-2193,2024-08-19,CUST-312,Webcam,49,859.7,Central,carol white,0.1,Refunded,37912.77
+ORD-2833,2025-07-05,CUST-559,Mouse,42,37.83,south,alice johnson,0.1,Refunded,1429.97
+ORD-1003,2023-01-02,CUST-859,Laptop,39,405.93, South,Carol White,0.29,Completed,11240.2
+ORD-2179,2024-08-12,CUST-561,Tablet,33,1714.32,East,David Lee,0.1,Completed,50915.3
+ORD-1467,2023-08-22,CUST-953,Tablet,28,115.64,NORTH,BOB SMITH,,Cancelled,2298.92
+ORD-1005,2023-01-03,CUST-350,Monitor,-2,1301.77,East,Eva Martinez,0.29,Pending,1848.51
+ORD-2818,2025-06-28,CUST-343,Tablet,6,1803.34,WEST,Bob Smith,0.05,Pending,10279.04
+ORD-1547,2023-10-01,CUST-798,Tablet,48,833.94,SOUTH,Alice Johnson,0.06,Cancelled,37627.37
+ORD-1228,2023-04-25,CUST-471,Tablet,29,1664.39,North, Bob Smith,0.17,Completed,40061.87
+ORD-1542,2023-09-29,CUST-915,Webcam,2,642.02, South,alice johnson,0.24,Completed,975.87
+ORD-1242,2023-05-02,CUST-935,Monitor,13,1554.27,East,  Alice Johnson,0.24,Completed,15356.19
+ORD-1898,2024-03-25,CUST-879,Keyboard,42,1840.18,,  Alice Johnson,0.12,Pending,68013.05
+ORD-2163,2024-08-04,CUST-676,Monitor,14,33.8,west,Alice Johnson,0.11,Refunded,421.15
+ORD-2221,2024-09-02,CUST-803,Mouse,1,897.31,NORTH,Carol White,0.01,Cancelled,888.34
+ORD-2114,2024-07-11,CUST-952,Webcam,15,483.52,WEST,Bob Smith,0.04,Pending,6962.69
+ORD-1842,2024-02-26,CUST-588,Webcam,2,1865.35,central,BOB SMITH,0.21,Completed,2947.25
+ORD-2454,2024-12-28,CUST-255,Headphones,32,20.1,,Eva Martinez,0.12,Completed,566.02
+ORD-2602,2025-03-12,CUST-863,Mouse,22,528.21,central,carol white,0.08,Pending,10690.97
+ORD-1957,2024-04-23,CUST-832,Webcam,-3,1629.99,, Bob Smith,0.21,Pending,3863.08
+ORD-1661,2023-11-27,CUST-968,Keyboard,23,365.94,north,Eva Martinez,0.28,Completed,6059.97
+ORD-2240,2024-09-12,CUST-173,Headphones,16,1908.77,east,Bob Smith,0.2,Completed,24432.26
+ORD-1314,2023-06-07,CUST-199,Phone,-2,711.12,  North  ,  Alice Johnson,0.21,Completed,1123.57
+ORD-1691,2023-12-12,CUST-315,Tablet,24,1310.02,SOUTH,  Alice Johnson,0.03,Cancelled,30497.27
+ORD-2542,2025-02-10,CUST-991,Phone,38,1882.34,north,eva martinez,0.22,Cancelled,55792.56
+ORD-1424,2023-08-01,CUST-140,Monitor,21,648.27,NORTH,  Alice Johnson,0.28,Refunded,9801.84
+ORD-1594,2023-10-25,CUST-940,Headphones,-5,766.94, South, Bob Smith,0.25,Refunded,2876.02
+ORD-1854,2024-03-03,CUST-659,Mouse,48,648.55,west,David Lee,0.13,Pending,
+ORD-1622,2023-11-08,CUST-694,Webcam,36,1038.77,south,Bob Smith,0.22,Refunded,29168.66
+ORD-2200,2024-08-23,CUST-345,Headphones,48,771.77,south,Carol White,0.27,Cancelled,27042.82
+ORD-2481,2025-01-10,CUST-738,Phone,25,1545.95,south,Bob Smith,0.04,Completed,37102.8
+ORD-1227,2023-04-24,CUST-214,Phone,38,557.9,South,  Alice Johnson,0.23,Cancelled,16324.15
+ORD-2742,2025-05-21,CUST-953,Laptop,17,586.81,Central,carol white,0.2,Cancelled,7980.62
+ORD-2828,2025-07-03,CUST-638,Mouse,7,1459.82,central,  Alice Johnson,0.07,Pending,9503.43
+ORD-2964,2025-09-09,CUST-476,Headphones,29,1942.03,Central,carol white,,Pending,52939.74
+ORD-1066,2023-02-03,CUST-665,Headphones,7,657.15,SOUTH,carol white,0.16,Cancelled,3864.04
+ORD-1024,2023-01-13,CUST-674,Webcam,9,332.38,South,  Alice Johnson,0.26,Cancelled,2213.65
+ORD-1144,2023-03-14,CUST-242,Webcam,40,1995.95,central, Bob Smith,0.04,Refunded,76644.48
+ORD-1536,2023-09-26,CUST-251,Monitor,41,1866.73,WEST,  Alice Johnson,0.3,Refunded,53575.15
+ORD-1811,2024-02-10,CUST-427,Headphones,42,833.6,West,carol white,0.3,Refunded,24507.84
+ORD-2317,2024-10-20,CUST-878,Mouse,18,1360.01,CENTRAL,eva martinez,,Completed,23256.17
+ORD-1085,2023-02-12,CUST-987,Monitor,2,889.3,south,,0.04,Pending,1707.46
+ORD-2364,2024-11-13,CUST-418,Headphones,9,478.92,central,Bob Smith,0.13,Cancelled,3749.94
+ORD-2817,2025-06-27,CUST-907,Monitor,30,418.75,north, Bob Smith,0.02,Pending,12311.25
+ORD-2417,2024-12-09,CUST-775,Headphones,5,281.45,SOUTH,  Alice Johnson,0.21,Completed,1111.73
+ORD-2852,2025-07-15,CUST-131,Headphones,26,462.83,central,alice johnson,0.25,Pending,9025.18
+ORD-2865,2025-07-21,CUST-429,Webcam,31,1204.78,central,  Alice Johnson,0.07,Refunded,34733.81
+ORD-2406,2024-12-04,CUST-906,Keyboard,47,1478.12,  North  ,Carol White,0.17,Cancelled,57661.46
+ORD-2915,2025-08-15,CUST-256,Phone,12,277.87,central,Alice Johnson,0.27,Pending,2434.14
+ORD-1362,2023-07-01,CUST-342,Mouse,1,1653.15,North,carol white,0.17,Pending,1372.11
+ORD-2651,2025-04-05,CUST-613,Tablet,45,1346.4,south,Alice Johnson,0.28,Completed,43623.36
+ORD-2182,2024-08-14,CUST-980,Mouse,30,1800.8,West, Bob Smith,0.22,Pending,42138.72
+ORD-2026,2024-05-28,CUST-575,Tablet,23,857.15,North,David Lee,0.1,Cancelled,17743.0
+ORD-2030,2024-05-30,CUST-488,Tablet,34,905.59,,BOB SMITH,0.05,Refunded,29250.56
+ORD-2247,2024-09-15,CUST-944,Tablet,31,807.22,,BOB SMITH,0.12,Refunded,22020.96
+ORD-2387,2024-11-24,CUST-583,Mouse,32,1612.26,East,Eva Martinez,0.01,Cancelled,51076.4
+ORD-2100,2024-07-04,CUST-806,Headphones,45,1617.6,SOUTH,Eva Martinez,0.2,Pending,
+ORD-1665,2023-11-29,CUST-619,Monitor,23,1539.57,CENTRAL, Bob Smith,0.07,Pending,32931.4
+ORD-1364,2023-07-02,CUST-516,Laptop,27,1156.7,  North  , Bob Smith,0.07,Pending,29044.74
+ORD-1077,2023-02-08,CUST-146,Phone,7,1275.34,  North  ,Bob Smith,0.04,Completed,8570.28
+ORD-1027,2023-01-14,CUST-765,Monitor,42,589.8,NORTH,  Alice Johnson,0.23,Completed,19074.13
+ORD-2472,2025-01-06,CUST-519,Keyboard,41,1298.8,South,Alice Johnson,0.23,Refunded,41003.12
+ORD-1525,2023-09-20,CUST-109,Tablet,-5,285.77, South,Bob Smith,0.28,Refunded,1028.77
+ORD-2882,2025-07-30,CUST-617,Laptop,25,1320.51,central, Bob Smith,0.3,Cancelled,23108.92
+ORD-1055,2023-01-28,CUST-452,Mouse,14,1313.12,east,,0.17,Refunded,15258.45
+ORD-1638,2023-11-16,CUST-294,Monitor,50,914.82,east,Bob Smith,0.01,Refunded,45283.59
+ORD-1302,2023-06-01,CUST-235,Monitor,15,1280.86,West,Eva Martinez,0.07,Pending,17868.0
+ORD-1718,2023-12-26,CUST-938,Monitor,17,277.75,east,Bob Smith,0.07,Completed,4391.23
+ORD-1624,2023-11-09,CUST-139,Mouse,4,1661.49,East,alice johnson,0.25,Cancelled,4984.47
+ORD-1007,2023-01-04,CUST-242,Headphones,25,1562.82, South,  Alice Johnson,0.04,Completed,37507.68
+ORD-1803,2024-02-06,CUST-381,Headphones,13,1146.25,NORTH,BOB SMITH,0.23,Pending,11473.96
+ORD-2049,2024-06-08,CUST-629,Mouse,46,1967.32,,alice johnson,0.28,Refunded,65157.64
+ORD-1336,2023-06-18,CUST-296,Headphones,22,610.66,south,alice johnson,0.01,Pending,13300.17
+ORD-1047,2023-01-24,CUST-881,Phone,50,1758.6,  North  ,  Alice Johnson,0.14,Completed,75619.8
+ORD-2518,2025-01-29,CUST-270,Keyboard,21,962.2,WEST,Carol White,0.13,Pending,17579.39
+ORD-1106,2023-02-23,CUST-646,Mouse,0,795.56,West,alice johnson,0.15,Cancelled,0.0
+ORD-1349,2023-06-24,CUST-927,Headphones,28,717.75,NORTH,Bob Smith,,Refunded,17685.36
+ORD-2079,2024-06-23,CUST-643,Phone,29,132.22,  North  ,BOB SMITH,0.19,Pending,3105.85
+ORD-1238,2023-04-30,CUST-180,Headphones,48,764.3, South,David Lee,0.15,Pending,31183.44
+ORD-1213,2023-04-17,CUST-723,Webcam,21,883.05,east,eva martinez,0.15,Cancelled,15762.44
+ORD-2283,2024-10-03,CUST-690,Webcam,48,95.2,,Eva Martinez,0.29,Pending,3244.42
+ORD-2211,2024-08-28,CUST-398,Webcam,43,296.31,south,eva martinez,0.18,Refunded,10447.89
+ORD-1793,2024-02-01,CUST-353,Phone,27,1374.13,WEST,Carol White,0.16,Completed,31165.27
+ORD-2096,2024-07-02,CUST-222,Headphones,0,357.48,Central,carol white,0.26,Cancelled,0.0
+ORD-2361,2024-11-11,CUST-345,Tablet,-1,1567.34,SOUTH,David Lee,0.08,Pending,1441.95
+ORD-2914,2025-08-15,CUST-483,Keyboard,10,1260.46,west,eva martinez,0.28,Pending,
+ORD-2621,2025-03-21,CUST-775,Webcam,30,669.25,  North  ,David Lee,0.21,Cancelled,15861.22
+ORD-2861,2025-07-19,CUST-829,Phone,18,90.81,WEST,BOB SMITH,0.23,Refunded,1258.63
+ORD-1523,2023-09-19,CUST-537,Mouse,43,1089.05,CENTRAL,Alice Johnson,0.24,Cancelled,35590.15
+ORD-1232,2023-04-27,CUST-414,Headphones,37,318.5,South,Carol White,0.29,Refunded,8366.99
+ORD-1644,2023-11-19,CUST-632,Keyboard,10,255.85,CENTRAL,Eva Martinez,0.12,Refunded,2251.48
+ORD-2546,2025-02-12,CUST-346,Keyboard,21,169.54,west,Alice Johnson,0.06,Completed,3346.72
+ORD-1533,2023-09-24,CUST-478,Headphones,23,1991.41,north,eva martinez,,Pending,
+ORD-2547,2025-02-12,CUST-609,Phone,18,1796.91, South,,0.04,Refunded,31050.6
+ORD-1603,2023-10-29,CUST-436,Headphones,31,908.7,  North  ,Alice Johnson,0.21,Pending,22254.06
+ORD-2239,2024-09-11,CUST-245,Headphones,23,16.58,  North  ,Carol White,0.04,Cancelled,366.09
+ORD-2074,2024-06-21,CUST-779,Laptop,38,80.3,central,alice johnson,0.14,Cancelled,2624.2
+ORD-2336,2024-10-30,CUST-523,Tablet,49,1696.26,WEST,alice johnson,0.03,Refunded,80623.24
+ORD-1060,2023-01-31,CUST-847,Laptop,44,1256.7,WEST, Bob Smith,0.02,Completed,54188.9
+ORD-2943,2025-08-29,CUST-533,Headphones,46,758.91,north,BOB SMITH,0.02,Completed,34211.66
+ORD-1092,2023-02-16,CUST-473,Mouse,23,694.33,North,Carol White,0.24,Refunded,12136.89
+ORD-1666,2023-11-30,CUST-416,Laptop,15,898.05,central,Alice Johnson,0.08,Completed,12393.09
+ORD-1280,2023-05-21,CUST-667,Tablet,-1,1877.11,west,  Alice Johnson,0.25,Completed,1407.83
+ORD-2690,2025-04-25,CUST-788,Tablet,47,1829.68,Central,eva martinez,0.05,Cancelled,81695.21
+ORD-1359,2023-06-29,CUST-195,Headphones,17,1449.93,South,alice johnson,0.13,Cancelled,21444.46
+ORD-2662,2025-04-11,CUST-446,Monitor,35,745.56,WEST,Bob Smith,0.18,Refunded,21397.57
+ORD-2582,2025-03-02,CUST-490,Phone,-5,527.41,East,Eva Martinez,0.24,Completed,
+ORD-1847,2024-02-28,CUST-499,Webcam,32,101.82,SOUTH,Alice Johnson,0.28,Completed,2345.93
+ORD-2962,2025-09-08,CUST-965,Tablet,35,788.86,north,  Alice Johnson,,Pending,27334.0
+ORD-1110,2023-02-25,CUST-573,Phone,-2,762.93,South,eva martinez,0.08,Cancelled,1403.79
+ORD-1042,2023-01-22,CUST-532,Monitor,21,1404.39,,  Alice Johnson,0.21,Refunded,23298.83
+ORD-1125,2023-03-04,CUST-132,Phone,27,1277.42,north,Carol White,0.03,Refunded,33455.63
+ORD-1204,2023-04-13,CUST-282,Keyboard,15,1292.7,NORTH,BOB SMITH,0.19,Completed,15706.3
+ORD-1052,2023-01-27,CUST-199,Tablet,45,175.67,Central,alice johnson,0.04,Refunded,7588.94
+ORD-1545,2023-09-30,CUST-466,Phone,24,1533.22,CENTRAL,alice johnson,0.16,Pending,30909.72
+ORD-1068,2023-02-04,CUST-949,Phone,7,1950.21,east,David Lee,0.03,Completed,13241.93
+ORD-2281,2024-10-02,CUST-941,Tablet,33,121.55,South,eva martinez,0.1,Completed,3610.04
+ORD-2586,2025-03-04,CUST-402,Laptop,-5,104.16,WEST,eva martinez,0.12,Pending,458.3
+ORD-1183,2023-04-02,CUST-838,Monitor,15,234.73,south, Bob Smith,0.07,Pending,3274.48
+ORD-1137,2023-03-10,CUST-771,Phone,46,1456.94,Central,Carol White,0.17,Refunded,55625.97
+ORD-1899,2024-03-25,CUST-488,Headphones,36,941.87,south,alice johnson,,Completed,26447.71
+ORD-1796,2024-02-03,CUST-383,Mouse,33,713.66,south,  Alice Johnson,0.29,Cancelled,16721.05
+ORD-1132,2023-03-08,CUST-680,Mouse,25,1074.59,east,  Alice Johnson,0.24,Refunded,20417.21
+ORD-1080,2023-02-10,CUST-891,Headphones,47,1282.66,CENTRAL,alice johnson,,Cancelled,47022.32
+ORD-2521,2025-01-30,CUST-129,Laptop,33,1918.62,East,BOB SMITH,0.01,Refunded,62681.32
+ORD-2829,2025-07-03,CUST-216,Monitor,26,491.23,west,Bob Smith,0.3,Completed,8940.39
+ORD-1541,2023-09-28,CUST-473,Webcam,6,245.59,South,Alice Johnson,0.26,Completed,1090.42
+ORD-2717,2025-05-08,CUST-243,Laptop,-5,247.52,West,Bob Smith,0.03,Cancelled,1200.47
+ORD-1983,2024-05-06,CUST-170,Laptop,26,187.68,North, Bob Smith,0.28,Cancelled,3513.37
+ORD-1165,2023-03-24,CUST-256,Keyboard,27,927.06,NORTH,David Lee,0.02,Pending,24530.01
+ORD-1248,2023-05-05,CUST-231,Mouse,41,1052.9,CENTRAL,Carol White,0.16,Refunded,36261.88
+ORD-1446,2023-08-12,CUST-423,Webcam,33,1390.65,Central,carol white,0.08,Pending,42220.13
+ORD-2178,2024-08-12,CUST-489,Mouse,31,248.75,SOUTH,Carol White,0.09,Refunded,7017.24
+ORD-1858,2024-03-05,CUST-599,Tablet,22,887.82,WEST,Bob Smith,,Pending,18946.08
+ORD-2873,2025-07-25,CUST-699,Phone,20,148.52,NORTH,Alice Johnson,0.19,Pending,2406.02
+ORD-1097,2023-02-18,CUST-786,Keyboard,30,959.36,NORTH,Carol White,0.26,Completed,21297.79
+ORD-1813,2024-02-11,CUST-182,Tablet,14,482.91,SOUTH,Eva Martinez,0.12,Refunded,5949.45
+ORD-1737,2024-01-04,CUST-744,Mouse,1,1990.1,Central,Bob Smith,0.01,Refunded,
+ORD-2286,2024-10-05,CUST-874,Tablet,47,1337.96,East,  Alice Johnson,0.05,Cancelled,59739.91
+ORD-1102,2023-02-21,CUST-173,Tablet,11,24.36,south,  Alice Johnson,0.15,Completed,227.77
+ORD-1434,2023-08-06,CUST-309,Tablet,39,1638.16,east,Bob Smith,0.3,Pending,44721.77
+ORD-1074,2023-02-07,CUST-296,Mouse,-2,362.3,North,  Alice Johnson,0.17,Pending,601.42
+ORD-2838,2025-07-08,CUST-211,Tablet,9,1078.88,SOUTH,Eva Martinez,0.26,Pending,7185.34
+ORD-2231,2024-09-07,CUST-535,Headphones,10,1035.61, South,  Alice Johnson,0.05,Pending,9838.29
+ORD-1918,2024-04-04,CUST-141,Keyboard,30,927.87,west,Carol White,0.13,Refunded,24217.41
+ORD-2754,2025-05-27,CUST-975,Monitor,21,609.13,SOUTH,Eva Martinez,0.2,Completed,10233.38
+ORD-2713,2025-05-06,CUST-409,Tablet,-3,840.14,East,  Alice Johnson,0.02,Refunded,2470.01
+ORD-2660,2025-04-10,CUST-864,Phone,5,304.41, South,alice johnson,0.06,Pending,1430.73
+ORD-1762,2024-01-17,CUST-151,Monitor,23,1582.49,South,Alice Johnson,0.05,Refunded,34577.41
+ORD-1989,2024-05-09,CUST-530,Monitor,45,744.75,SOUTH,Bob Smith,0.06,Pending,31502.92
+ORD-1388,2023-07-14,CUST-258,Webcam,46,1009.78,North,eva martinez,0.25,Cancelled,34837.41
+ORD-1235,2023-04-28,CUST-346,Webcam,14,740.55,East,alice johnson,0.06,Completed,9745.64
+ORD-2545,2025-02-11,CUST-799,Headphones,28,921.17,CENTRAL,Carol White,0.21,Pending,20376.28
+ORD-1267,2023-05-14,CUST-787,Keyboard,11,1405.61,West,David Lee,0.19,Completed,12523.99
+ORD-2335,2024-10-29,CUST-573,Headphones,10,208.94,west,Alice Johnson,0.29,Pending,1483.47
+ORD-1117,2023-02-28,CUST-801,Phone,9,1372.43,south,eva martinez,0.04,Refunded,11857.8
+ORD-2646,2025-04-03,CUST-905,Webcam,5,1871.97,North,,0.19,Pending,7581.48
+ORD-1673,2023-12-03,CUST-667,Webcam,20,922.7,central,Bob Smith,0.27,Refunded,13471.42
+ORD-1249,2023-05-05,CUST-775,Phone,46,1000.12,south,David Lee,0.03,Cancelled,44625.35
+ORD-2489,2025-01-14,CUST-790,Headphones,4,150.69,north, Bob Smith,0.29,Pending,427.96
+ORD-1791,2024-01-31,CUST-365,Laptop,33,1076.41,west,BOB SMITH,0.07,Cancelled,33035.02
+ORD-1094,2023-02-17,CUST-479,Monitor,50,26.55,NORTH,David Lee,0.06,Pending,1247.85
+ORD-1033,2023-01-17,CUST-703,Webcam,41,732.7,west,carol white,0.28,Cancelled,21629.3
+ORD-2501,2025-01-20,CUST-732,Laptop,38,1474.16,east,,0.15,Cancelled,47615.37
+ORD-2710,2025-05-05,CUST-943,Laptop,34,950.36,central,eva martinez,,Cancelled,23911.06
+ORD-1448,2023-08-13,CUST-174,Mouse,3,905.62,NORTH,David Lee,0.2,Completed,2173.49
+ORD-1716,2023-12-25,CUST-443,Mouse,-5,1105.44,south,carol white,0.28,Completed,3979.58
+ORD-2498,2025-01-19,CUST-993,Keyboard,11,1577.51,East,carol white,0.21,Completed,13708.56
+ORD-2556,2025-02-17,CUST-782,Mouse,45,1258.28,SOUTH,eva martinez,0.14,Pending,48695.44
+ORD-1000,2023-01-01,CUST-754,Headphones,-3,251.26,central,Carol White,0.26,Completed,557.8
+ORD-2587,2025-03-04,CUST-816,Headphones,31,712.71,south,Carol White,0.28,Completed,15907.69
+ORD-2101,2024-07-04,CUST-289,Tablet,11,529.89,east,eva martinez,0.27,Refunded,4255.02
+ORD-2108,2024-07-08,CUST-703,Phone,21,298.69,Central, Bob Smith,0.2,Refunded,5017.99
+ORD-2811,2025-06-24,CUST-987,Tablet,20,513.49,CENTRAL,  Alice Johnson,0.17,Completed,8523.93
+ORD-1082,2023-02-11,CUST-181,Headphones,27,700.86,East,Bob Smith,0.15,Pending,16084.74
+ORD-2319,2024-10-21,CUST-137,Webcam,9,1951.95,East,Alice Johnson,0.15,Pending,14932.42
+ORD-1676,2023-12-05,CUST-530,Laptop,30,21.44,  North  ,,0.15,Pending,546.72
+ORD-2487,2025-01-13,CUST-436,Mouse,21,1270.47,East,alice johnson,0.23,Completed,20543.5
+ORD-2046,2024-06-07,CUST-382,Phone,44,1384.09,east,carol white,0.13,Cancelled,52982.97
+ORD-1770,2024-01-21,CUST-575,Monitor,28,1235.83,Central,,0.26,Cancelled,25606.4
+ORD-2245,2024-09-14,CUST-709,Phone,32,724.25,central,Eva Martinez,0.04,Refunded,22248.96
+ORD-2592,2025-03-07,CUST-505,Mouse,19,577.64,west,Bob Smith,0.25,Cancelled,8231.37
+ORD-2619,2025-03-20,CUST-838,Monitor,30,1479.61,NORTH,Carol White,0.26,Completed,32847.34
+ORD-2664,2025-04-12,CUST-217,Keyboard,46,576.45, South,David Lee,0.04,Refunded,25456.03
+ORD-1404,2023-07-22,CUST-973,Webcam,36,179.31,East,alice johnson,0.01,Completed,6390.61
+ORD-2771,2025-06-04,CUST-778,Tablet,39,1230.72, South,BOB SMITH,0.1,Cancelled,43198.27
+ORD-2330,2024-10-27,CUST-944,Webcam,20,1395.63,WEST,Bob Smith,0.27,Cancelled,20376.2
+ORD-2615,2025-03-18,CUST-735,Headphones,20,299.31,NORTH,Alice Johnson,0.01,Cancelled,5926.34
+ORD-1104,2023-02-22,CUST-750,Webcam,48,829.35,South,eva martinez,0.28,Pending,28662.34
+ORD-1688,2023-12-11,CUST-100,Laptop,8,1652.25,NORTH,Carol White,0.04,Refunded,12689.28
+ORD-2773,2025-06-05,CUST-757,Mouse,19,1056.05,South,  Alice Johnson,0.12,Refunded,17657.16
+ORD-1826,2024-02-18,CUST-655,Monitor,34,388.52,West,David Lee,0.24,Completed,10039.36
+ORD-1062,2023-02-01,CUST-649,Phone,28,1678.65,East,David Lee,0.04,Refunded,45122.11
+ORD-1852,2024-03-02,CUST-865,Keyboard,38,631.16,NORTH,carol white,0.26,Pending,17748.22
+ORD-2385,2024-11-23,CUST-954,Mouse,42,875.0,East,alice johnson,0.01,Refunded,36382.5
+ORD-1223,2023-04-22,CUST-713,Mouse,16,387.65,south,  Alice Johnson,0.03,Cancelled,6016.33
+ORD-1145,2023-03-14,CUST-352,Tablet,40,932.73,,alice johnson,0.26,Refunded,27608.81
+ORD-2088,2024-06-28,CUST-377,Phone,42,1016.14,East,David Lee,0.02,Pending,41824.32
+ORD-1373,2023-07-06,CUST-102,Laptop,24,702.38,south,Carol White,0.02,Refunded,16519.98
+ORD-2456,2024-12-29,CUST-137,Monitor,3,89.72,South,Eva Martinez,0.17,Pending,223.4
+ORD-2142,2024-07-25,CUST-590,Keyboard,43,1278.47,east, Bob Smith,0.26,Refunded,40680.92
+ORD-2874,2025-07-26,CUST-661,Mouse,9,1683.71,South,carol white,0.13,Cancelled,13183.45
+ORD-2788,2025-06-13,CUST-667,Laptop,2,1529.54,WEST,BOB SMITH,0.09,Completed,2783.76
+ORD-2641,2025-03-31,CUST-865,Keyboard,42,194.04,  North  ,Alice Johnson,0.26,Completed,6030.76
+ORD-2301,2024-10-12,CUST-456,Webcam,47,352.78,central,,0.05,Cancelled,15751.63
+ORD-1009,2023-01-05,CUST-204,Mouse,18,1349.65,SOUTH,,0.13,Pending,21135.52
+ORD-1449,2023-08-13,CUST-109,Tablet,21,55.27,North,Carol White,0.23,Refunded,893.72
+ORD-1708,2023-12-21,CUST-273,Monitor,18,1162.14,North,Bob Smith,,Completed,20709.33
+ORD-1255,2023-05-08,CUST-993,Webcam,36,1051.17,east,Eva Martinez,0.09,Pending,34436.33
+ORD-1882,2024-03-17,CUST-127,Webcam,13,366.18,,Alice Johnson,0.09,Pending,4331.91
+ORD-1389,2023-07-14,CUST-294,Phone,20,449.39,East,,0.08,Cancelled,8268.78
+ORD-1908,2024-03-30,CUST-119,Laptop,13,1826.59,west,Carol White,0.15,Refunded,20183.82
+ORD-1924,2024-04-07,CUST-120,Mouse,34,1636.93,central,,0.06,Cancelled,52316.28
+ORD-2746,2025-05-23,CUST-386,Webcam,33,1535.22,,Carol White,0.23,Pending,39009.94
+ORD-2262,2024-09-23,CUST-182,Tablet,22,1793.96,CENTRAL,Carol White,0.03,Refunded,38283.11
+ORD-1460,2023-08-19,CUST-457,Monitor,26,1170.18,  North  ,BOB SMITH,0.19,Cancelled,24643.99
+ORD-2959,2025-09-06,CUST-967,Tablet,26,957.06,central,Eva Martinez,,Refunded,18413.83
+ORD-2743,2025-05-21,CUST-601,Headphones,47,1063.93,,Eva Martinez,0.15,Cancelled,42504.0
+ORD-2168,2024-08-07,CUST-671,Phone,36,573.76,,eva martinez,0.21,Cancelled,16317.73
+ORD-1958,2024-04-24,CUST-303,Tablet,22,1544.97,Central,alice johnson,0.14,Refunded,29230.83
+ORD-1501,2023-09-08,CUST-617,Mouse,9,1625.67,west,  Alice Johnson,0.2,Cancelled,11704.82
+ORD-1739,2024-01-05,CUST-299,Laptop,34,268.13,central,Carol White,0.18,Pending,7475.46
+ORD-2898,2025-08-07,CUST-540,Laptop,39,564.25,south,carol white,0.14,Cancelled,18924.94
+ORD-1868,2024-03-10,CUST-917,Mouse,-2,291.7,WEST,  Alice Johnson,0.15,Refunded,495.89
+ORD-1731,2024-01-01,CUST-725,Laptop,3,1868.44,CENTRAL,David Lee,0.22,Refunded,4372.15
+ORD-1539,2023-09-27,CUST-142,Laptop,47,1119.11,CENTRAL,David Lee,0.16,Completed,44182.46
+ORD-2201,2024-08-23,CUST-277,Phone,11,671.98,,Alice Johnson,0.05,Pending,7022.19
+ORD-1697,2023-12-15,CUST-429,Laptop,9,1841.57,CENTRAL,  Alice Johnson,0.22,Refunded,12927.82
+ORD-2427,2024-12-14,CUST-881,Laptop,18,922.57,West,  Alice Johnson,0.2,Refunded,13285.01
+ORD-2786,2025-06-12,CUST-949,Monitor,-4,1780.56,WEST,carol white,0.25,Refunded,5341.68
+ORD-2145,2024-07-26,CUST-288,Mouse,20,1836.9,east,David Lee,0.2,Completed,29390.4
+ORD-2031,2024-05-30,CUST-444,Headphones,10,717.06,East, Bob Smith,0.19,Cancelled,5808.19
+ORD-1372,2023-07-06,CUST-488,Tablet,13,1544.09,WEST,,0.15,Completed,17062.19
+ORD-1667,2023-11-30,CUST-782,Monitor,2,1256.64,west, Bob Smith,0.03,Completed,2437.88
+ORD-2564,2025-02-21,CUST-175,Laptop,48,590.12,east,Alice Johnson,0.02,Pending,27759.24
+ORD-1357,2023-06-28,CUST-956,Keyboard,9,1836.58,central,BOB SMITH,0.27,Pending,12066.33
+ORD-1967,2024-04-28,CUST-891,Phone,-5,10.37,North,David Lee,0.14,Completed,44.59
+ORD-1783,2024-01-27,CUST-950,Headphones,6,676.87, South,eva martinez,0.13,Cancelled,3533.26
+ORD-1735,2024-01-03,CUST-566,Webcam,41,639.81,  North  ,Bob Smith,0.18,Cancelled,21510.41
+ORD-2035,2024-06-01,CUST-432,Monitor,19,1695.14,NORTH,Alice Johnson,0.13,Cancelled,28020.66
+ORD-1970,2024-04-30,CUST-800,Monitor,40,1067.2,West,Alice Johnson,0.18,Refunded,35004.16
+ORD-2563,2025-02-20,CUST-261,Laptop,43,1292.92,central,BOB SMITH,0.22,Completed,43364.54
+ORD-2525,2025-02-01,CUST-157,Phone,34,711.9,east,,0.02,Refunded,23720.51
+ORD-2562,2025-02-20,CUST-659,Laptop,42,893.28,  North  ,Alice Johnson,0.07,Refunded,34891.52
+ORD-2810,2025-06-24,CUST-776,Tablet,0,246.66, South,Bob Smith,0.11,Completed,0.0
+ORD-2573,2025-02-25,CUST-567,Headphones,9,659.35,NORTH,Carol White,0.27,Refunded,4331.93
+ORD-2697,2025-04-28,CUST-210,Headphones,49,769.72,north,eva martinez,0.08,Pending,34698.98
+ORD-2252,2024-09-18,CUST-579,Phone,22,1922.24,west,David Lee,0.09,Refunded,38483.24
+ORD-2736,2025-05-18,CUST-860,Keyboard,13,279.64,CENTRAL,David Lee,0.14,Pending,3126.38
+ORD-2758,2025-05-29,CUST-476,Webcam,-1,1164.29,  North  ,carol white,0.21,Cancelled,919.79
+ORD-2236,2024-09-10,CUST-252,Laptop,7,1564.06,East,David Lee,0.16,Completed,9196.67
+ORD-1885,2024-03-18,CUST-538,Headphones,29,1673.99, South,alice johnson,0.03,Completed,47089.34
+ORD-1079,2023-02-09,CUST-333,Headphones,18,1051.69,CENTRAL,Bob Smith,0.15,Refunded,16090.86
+ORD-2172,2024-08-09,CUST-710,Headphones,50,1877.63,SOUTH,,0.05,Cancelled,89187.42
+ORD-1814,2024-02-12,CUST-241,Mouse,48,909.29,North,eva martinez,0.22,Pending,34043.82
+ORD-2316,2024-10-20,CUST-933,Keyboard,4,1964.56,East,Carol White,0.24,Refunded,5972.26
+ORD-1671,2023-12-02,CUST-813,Headphones,-4,1248.9,West,eva martinez,0.18,Refunded,4096.39
+ORD-2881,2025-07-29,CUST-564,Webcam,22,881.74,WEST,eva martinez,0.17,Pending,16100.57
+ORD-1057,2023-01-29,CUST-370,Headphones,27,625.65,west,,0.19,Refunded,13682.97
+ORD-1133,2023-03-08,CUST-997,Webcam,3,380.02,West,David Lee,0.04,Completed,1094.46
+ORD-2140,2024-07-24,CUST-391,Headphones,0,91.63,north,carol white,0.19,Cancelled,0.0
+ORD-1933,2024-04-11,CUST-323,Headphones,40,1100.42,  North  ,Eva Martinez,0.13,Refunded,38294.62
+ORD-2727,2025-05-13,CUST-497,Tablet,32,1391.55,East,Bob Smith,0.18,Completed,36514.27
+ORD-1823,2024-02-16,CUST-524,Webcam,8,59.62,South,David Lee,0.23,Completed,367.26
+ORD-2214,2024-08-30,CUST-395,Webcam,36,1290.24,north,alice johnson,0.22,Cancelled,36229.94
+ORD-1504,2023-09-10,CUST-966,Tablet,11,1781.9, South,eva martinez,0.08,Cancelled,18032.83
+ORD-2820,2025-06-29,CUST-431,Keyboard,15,709.55,east,David Lee,0.28,Cancelled,7663.14
+ORD-1347,2023-06-23,CUST-177,Headphones,43,317.88,,Alice Johnson,0.3,Refunded,9568.19
+ORD-1386,2023-07-13,CUST-835,Mouse,7,1084.46,central,Bob Smith,0.29,Cancelled,5389.77
+ORD-2024,2024-05-27,CUST-349,Keyboard,37,1579.97,WEST,Eva Martinez,0.11,Completed,52028.41
+ORD-1894,2024-03-23,CUST-316,Mouse,42,1513.93,west,carol white,0.25,Cancelled,47688.8
+ORD-1828,2024-02-19,CUST-525,Webcam,13,1467.56,east,Bob Smith,0.08,Cancelled,17552.02
+ORD-2942,2025-08-29,CUST-868,Mouse,12,635.97,WEST,,0.1,Pending,6868.48
+ORD-1475,2023-08-26,CUST-108,Laptop,30,47.97,North,alice johnson,0.26,Cancelled,1064.93
+ORD-2993,2025-09-23,CUST-447,Webcam,30,1140.42, South,BOB SMITH,0.28,Cancelled,24633.07
+ORD-2483,2025-01-11,CUST-507,Webcam,25,816.67,,BOB SMITH,0.06,Refunded,19191.74
+ORD-2431,2024-12-16,CUST-429,Headphones,2,1211.24, South,Bob Smith,0.19,Pending,1962.21
+ORD-1652,2023-11-23,CUST-301,Keyboard,19,1900.01,NORTH,alice johnson,0.08,Pending,33212.17
+ORD-1172,2023-03-28,CUST-165,Tablet,33,652.9,SOUTH,Carol White,0.15,Refunded,18313.84
+ORD-2149,2024-07-28,CUST-589,Mouse,25,205.57, South,eva martinez,0.22,Completed,4008.62
+ORD-1038,2023-01-20,CUST-877,Laptop,7,55.97,CENTRAL,Eva Martinez,0.03,Completed,380.04
+ORD-1713,2023-12-23,CUST-779,Keyboard,43,764.09,Central,alice johnson,0.17,Cancelled,27270.37
+ORD-1090,2023-02-15,CUST-750,Monitor,26,1632.61,north,alice johnson,0.22,Pending,33109.33
+ORD-2988,2025-09-21,CUST-284,Mouse,42,681.81,North,Alice Johnson,0.29,Completed,20331.57
+ORD-2205,2024-08-25,CUST-102,Keyboard,37,886.74,WEST,  Alice Johnson,0.06,Pending,30840.82
+ORD-1875,2024-03-13,CUST-737,Headphones,38,892.86,east,Alice Johnson,0.14,Completed,29178.66
+ORD-2383,2024-11-22,CUST-379,Webcam,12,1293.27,NORTH,,0.25,Completed,11639.43
+ORD-2939,2025-08-27,CUST-462,Tablet,47,866.51,central,David Lee,0.28,Cancelled,29322.7
+ORD-2093,2024-06-30,CUST-838,Laptop,40,1717.14,East,eva martinez,0.09,Completed,62503.9
+ORD-2155,2024-07-31,CUST-175,Monitor,20,1181.56,North,Carol White,0.12,Cancelled,20795.46
+ORD-2324,2024-10-24,CUST-431,Keyboard,13,1530.81,south,,0.13,Refunded,17313.46
+ORD-2620,2025-03-21,CUST-885,Headphones,45,1951.45,CENTRAL,Alice Johnson,0.17,Completed,72886.66
+ORD-2050,2024-06-09,CUST-295,Laptop,27,1967.5,east, Bob Smith,0.06,Refunded,49935.15
+ORD-1499,2023-09-07,CUST-973,Tablet,11,1956.71,East,Eva Martinez,0.17,Pending,17864.76
+ORD-1338,2023-06-19,CUST-649,Webcam,19,451.55,Central, Bob Smith,0.26,Completed,6348.79
+ORD-2188,2024-08-17,CUST-161,Monitor,41,939.24,WEST, Bob Smith,0.28,Completed,27726.36
+ORD-1028,2023-01-15,CUST-818,Phone,23,542.27, South,alice johnson,0.08,Refunded,11474.43
+ORD-2217,2024-08-31,CUST-819,Keyboard,13,215.54, South,carol white,,Refunded,2185.58
+ORD-2357,2024-11-09,CUST-129,Mouse,9,368.2,SOUTH,Carol White,0.13,Pending,2883.01
+ORD-2868,2025-07-23,CUST-167,Keyboard,26,893.47,east,Alice Johnson,0.29,Cancelled,16493.46
+ORD-1945,2024-04-17,CUST-896,Headphones,7,165.01,,eva martinez,0.21,Completed,912.51
+ORD-1169,2023-03-26,CUST-796,Keyboard,18,950.92,WEST,Alice Johnson,0.18,Completed,14035.58
+ORD-2879,2025-07-28,CUST-643,Phone,28,988.38,Central,Alice Johnson,0.3,Refunded,19372.25
+ORD-2197,2024-08-21,CUST-776,Webcam,6,332.31,NORTH,Carol White,0.1,Completed,1794.47
+ORD-2253,2024-09-18,CUST-805,Keyboard,5,170.11,  North  ,  Alice Johnson,0.06,Pending,799.52
+ORD-2433,2024-12-17,CUST-293,Webcam,9,1279.62,South,  Alice Johnson,0.07,Cancelled,10710.42
+ORD-1912,2024-04-01,CUST-458,Webcam,19,1579.67, South,David Lee,0.14,Pending,25811.81
+ORD-1491,2023-09-03,CUST-388,Laptop,4,1063.54,North,Eva Martinez,0.16,Refunded,3573.49
+ORD-1953,2024-04-21,CUST-689,Tablet,42,360.59,North,Eva Martinez,0.22,Completed,
+ORD-2097,2024-07-02,CUST-860,Phone,-1,1187.62,CENTRAL, Bob Smith,0.2,Pending,950.1
+ORD-2032,2024-05-31,CUST-129,Phone,-3,379.72,SOUTH,BOB SMITH,0.08,Refunded,1048.03
+ORD-1587,2023-10-21,CUST-581,Webcam,21,984.99,NORTH,Alice Johnson,0.05,Completed,19650.55
+ORD-1750,2024-01-11,CUST-868,Phone,40,1254.67,  North  ,alice johnson,0.19,Completed,40651.31
+ORD-1657,2023-11-25,CUST-438,Webcam,24,1135.33,SOUTH,carol white,0.09,Completed,24795.61
+ORD-1234,2023-04-28,CUST-159,Monitor,27,534.07,East,,0.16,Pending,12112.71
+ORD-1732,2024-01-02,CUST-970,Keyboard,47,1972.69,south,Carol White,0.06,Refunded,87153.44
+ORD-1809,2024-02-09,CUST-378,Webcam,33,635.85,north,carol white,0.06,Pending,19724.07
+ORD-2672,2025-04-16,CUST-841,Monitor,-1,1609.33,central,  Alice Johnson,0.24,Pending,1223.09
+ORD-2156,2024-08-01,CUST-690,Webcam,45,397.9,Central,Alice Johnson,0.25,Completed,13429.12
+ORD-2507,2025-01-23,CUST-332,Phone,9,737.53,North, Bob Smith,0.28,Cancelled,4779.19
+ORD-2460,2024-12-31,CUST-439,Phone,31,1066.93, South,BOB SMITH,0.02,Pending,32413.33
+ORD-2667,2025-04-13,CUST-244,Phone,4,1749.86,East, Bob Smith,0.17,Pending,5809.54
+ORD-1934,2024-04-12,CUST-576,Laptop,40,1948.04,West,  Alice Johnson,0.0,Cancelled,77921.6
+ORD-2209,2024-08-27,CUST-708,Webcam,-2,365.1,East,alice johnson,0.23,Completed,562.25
+ORD-2065,2024-06-16,CUST-911,Keyboard,-5,1559.27,north,,0.19,Pending,6315.04
+ORD-1108,2023-02-24,CUST-350,Tablet,-4,1476.86,NORTH,Bob Smith,0.07,Refunded,5493.92
+ORD-2581,2025-03-01,CUST-342,Mouse,7,351.76,central, Bob Smith,0.02,Pending,2413.07
+ORD-1568,2023-10-12,CUST-854,Mouse,46,1213.38,south,Alice Johnson,0.25,Completed,41861.61
+ORD-2167,2024-08-06,CUST-221,Headphones,41,446.64,north, Bob Smith,0.25,Refunded,13734.18
+ORD-2174,2024-08-10,CUST-733,Mouse,4,1672.56,West,Carol White,0.3,Pending,4683.17
+ORD-1890,2024-03-21,CUST-151,Monitor,1,1428.67,West, Bob Smith,0.03,Pending,1385.81
+ORD-1947,2024-04-18,CUST-267,Webcam,23,1152.63,SOUTH,Bob Smith,0.29,Cancelled,18822.45
+ORD-2048,2024-06-08,CUST-110,Headphones,27,1465.27,north,Alice Johnson,0.26,Refunded,29276.09
+ORD-2384,2024-11-23,CUST-525,Keyboard,48,577.28,central,Eva Martinez,,Pending,22998.84
+ORD-2405,2024-12-03,CUST-448,Tablet,17,205.15,  North  ,Bob Smith,0.24,Completed,2650.54
+ORD-2891,2025-08-03,CUST-766,Monitor,6,1950.66,south,BOB SMITH,0.03,Completed,11352.84
+ORD-1884,2024-03-18,CUST-758,Headphones,43,1189.58,NORTH,Carol White,0.19,Cancelled,41433.07
+ORD-2794,2025-06-16,CUST-338,Mouse,9,1715.06,,Bob Smith,,Pending,11885.37
+ORD-1850,2024-03-01,CUST-529,Laptop,40,631.84,SOUTH,alice johnson,0.12,Refunded,22240.77
+ORD-1734,2024-01-03,CUST-174,Monitor,42,1221.6,East,Alice Johnson,0.15,Refunded,43611.12
+ORD-1717,2023-12-25,CUST-195,Keyboard,16,592.74,central,alice johnson,0.19,Pending,7681.91
+ORD-1454,2023-08-16,CUST-175,Phone,34,524.73,central, Bob Smith,0.25,Refunded,13380.62
+ORD-1264,2023-05-13,CUST-830,Tablet,45,1674.24,East,  Alice Johnson,0.16,Completed,63286.27
+ORD-1075,2023-02-07,CUST-821,Phone,18,1199.19,east,eva martinez,0.21,Pending,17052.48
+ORD-2699,2025-04-29,CUST-339,Phone,46,94.04,North, Bob Smith,0.22,Cancelled,3374.16
+ORD-1444,2023-08-11,CUST-407,Mouse,12,1642.07,  North  ,BOB SMITH,0.01,Pending,19507.79
+ORD-1395,2023-07-17,CUST-655,Monitor,8,1014.41,South, Bob Smith,0.12,Completed,7141.45
+ORD-1176,2023-03-30,CUST-579,Laptop,38,1046.64,CENTRAL,David Lee,0.18,Cancelled,32613.3
+ORD-2042,2024-06-05,CUST-448,Laptop,13,1140.62,West,  Alice Johnson,0.26,Cancelled,10972.76
+ORD-2780,2025-06-09,CUST-349,Keyboard,44,1639.5,,Carol White,0.18,Refunded,59153.16
+ORD-2436,2024-12-19,CUST-685,Headphones,16,1940.57,South,Carol White,0.18,Refunded,25460.28
+ORD-2549,2025-02-13,CUST-246,Phone,-3,1913.69,SOUTH,BOB SMITH,0.01,Cancelled,5683.66
+ORD-2414,2024-12-08,CUST-957,Headphones,27,1856.5,SOUTH,,0.06,Pending,47117.97
+ORD-1595,2023-10-25,CUST-914,Keyboard,40,632.67,West,alice johnson,0.01,Pending,25053.73
+ORD-1061,2023-01-31,CUST-570,Webcam,49,271.24,NORTH,eva martinez,0.25,Cancelled,9968.07
+ORD-2296,2024-10-10,CUST-750,Webcam,-4,947.73,North,  Alice Johnson,0.01,Cancelled,3753.01
+ORD-1872,2024-03-12,CUST-960,Headphones,45,151.77,north,carol white,0.29,Cancelled,4849.05
+ORD-2995,2025-09-24,CUST-106,Tablet,46,540.57,North,Alice Johnson,0.07,Refunded,23125.58
+ORD-2928,2025-08-22,CUST-931,Mouse,18,1537.47,central,Bob Smith,0.06,Completed,26013.99
+ORD-1278,2023-05-20,CUST-121,Laptop,32,130.79,West,Bob Smith,0.02,Refunded,4101.57
+ORD-2392,2024-11-27,CUST-492,Laptop,36,360.02,west,Alice Johnson,0.15,Pending,11016.61
+ORD-1036,2023-01-19,CUST-990,Monitor,36,833.84,WEST,Alice Johnson,0.23,Completed,23114.04
+ORD-2554,2025-02-16,CUST-570,Webcam,46,1751.24,south,  Alice Johnson,0.07,Cancelled,74918.05
+ORD-1662,2023-11-28,CUST-227,Tablet,0,1426.97,south,carol white,0.08,Pending,0.0
+ORD-2854,2025-07-16,CUST-590,Headphones,-5,1969.38,east,BOB SMITH,0.04,Completed,9453.02
+ORD-2480,2025-01-10,CUST-446,Headphones,33,915.13,West,  Alice Johnson,0.28,Refunded,21743.49
+ORD-1977,2024-05-03,CUST-142,Laptop,44,1827.28, South,Eva Martinez,,Pending,73164.29
+ORD-2610,2025-03-16,CUST-921,Monitor,31,333.57,East,Alice Johnson,0.21,Cancelled,8169.13
+ORD-1738,2024-01-05,CUST-689,Keyboard,11,714.17,central,Carol White,0.21,Refunded,6206.14
+ORD-1191,2023-04-06,CUST-448,Mouse,7,93.57,SOUTH,Carol White,0.24,Pending,497.79
+ORD-1919,2024-04-04,CUST-872,Headphones,-2,349.9,north,alice johnson,0.02,Refunded,685.8
+ORD-1456,2023-08-17,CUST-318,Keyboard,13,1462.55,, Bob Smith,0.01,Refunded,18823.02
+ORD-1675,2023-12-04,CUST-296,Tablet,-3,1091.57,East,alice johnson,0.06,Pending,3078.23
+ORD-1760,2024-01-16,CUST-630,Headphones,2,410.36,CENTRAL,BOB SMITH,0.07,Cancelled,763.27
+ORD-2855,2025-07-16,CUST-967,Tablet,43,255.99,West,carol white,0.23,Completed,8475.83
+ORD-2642,2025-04-01,CUST-525,Mouse,9,119.52,CENTRAL,Carol White,0.16,Pending,903.57
+ORD-1728,2023-12-31,CUST-147,Webcam,-3,1974.51,NORTH,David Lee,0.19,Refunded,4798.06
+ORD-2399,2024-11-30,CUST-171,Webcam,28,658.68,  North  ,Bob Smith,0.22,Refunded,14385.57
+ORD-1412,2023-07-26,CUST-170,Webcam,34,400.24,CENTRAL,Bob Smith,0.23,Refunded,10478.28
+ORD-2098,2024-07-03,CUST-648,Monitor,-2,310.76, South,eva martinez,,Pending,484.79
+ORD-1825,2024-02-17,CUST-438,Headphones,8,1005.11,North,carol white,0.15,Cancelled,6834.75
+ORD-2627,2025-03-24,CUST-742,Monitor,25,1151.72,SOUTH,  Alice Johnson,0.2,Completed,23034.4
+ORD-1616,2023-11-05,CUST-439,Headphones,41,616.06,  North  , Bob Smith,0.19,Cancelled,20459.35
+ORD-1114,2023-02-27,CUST-804,Keyboard,44,1531.43,east,Bob Smith,0.04,Pending,64687.6
+ORD-1417,2023-07-28,CUST-340,Mouse,1,1555.78,NORTH,,,Completed,1151.28
+ORD-2960,2025-09-07,CUST-210,Monitor,3,1710.16,CENTRAL,BOB SMITH,0.26,Cancelled,3796.56
+ORD-1969,2024-04-29,CUST-970,Laptop,24,306.94,North,eva martinez,0.19,Completed,5966.91
+ORD-1604,2023-10-30,CUST-385,Tablet,9,1655.75,  North  ,eva martinez,,Cancelled,13858.63
+ORD-2970,2025-09-12,CUST-926,Mouse,11,99.79,,David Lee,0.17,Completed,911.08
+ORD-1089,2023-02-14,CUST-564,Phone,18,10.18,SOUTH,,0.19,Cancelled,148.42
+ORD-1848,2024-02-29,CUST-973,Monitor,31,1045.95,west,BOB SMITH,0.03,Refunded,31451.72
+ORD-2558,2025-02-18,CUST-923,Keyboard,19,1939.45, South,BOB SMITH,0.24,Completed,28005.66
+ORD-2968,2025-09-11,CUST-687,Tablet,26,647.76,South,eva martinez,0.29,Cancelled,11957.65
+ORD-1753,2024-01-12,CUST-209,Monitor,43,1601.13,East,  Alice Johnson,0.09,Pending,62652.22
+ORD-1498,2023-09-07,CUST-749,Mouse,1,480.05,CENTRAL,Bob Smith,0.06,Refunded,451.25
+ORD-2276,2024-09-30,CUST-689,Tablet,26,1072.54,NORTH,Carol White,0.08,Completed,25655.16
+ORD-2325,2024-10-24,CUST-218,Laptop,3,1190.24,south,eva martinez,0.02,Completed,3499.31
+ORD-1011,2023-01-06,CUST-858,Mouse,16,1475.69,Central,alice johnson,0.09,Refunded,21486.05
+ORD-1396,2023-07-18,CUST-162,Phone,41,451.95,west, Bob Smith,0.01,Refunded,18344.65
+ORD-1284,2023-05-23,CUST-107,Mouse,2,1649.05,north, Bob Smith,0.02,Cancelled,3232.14
+ORD-2066,2024-06-17,CUST-117,Tablet,35,943.05,west,  Alice Johnson,,Pending,29045.94
+ORD-2191,2024-08-18,CUST-201,Mouse,21,1846.16,  North  ,BOB SMITH,0.14,Pending,33341.65
+ORD-2440,2024-12-21,CUST-894,Mouse,38,983.53,SOUTH,  Alice Johnson,0.13,Cancelled,32515.5
+ORD-2789,2025-06-13,CUST-312,Webcam,11,690.67,Central,  Alice Johnson,0.22,Refunded,5925.95
+ORD-1690,2023-12-12,CUST-393,Headphones,37,305.03,WEST,Alice Johnson,0.15,Pending,9593.19
+ORD-2671,2025-04-15,CUST-792,Laptop,0,1985.27, South, Bob Smith,0.25,Pending,0.0
+ORD-2925,2025-08-20,CUST-862,Tablet,39,201.7,west,Eva Martinez,,Completed,6057.05
+ORD-1689,2023-12-11,CUST-411,Tablet,36,107.35,west,Carol White,0.27,Refunded,2821.16
+ORD-1851,2024-03-01,CUST-651,Tablet,21,1159.34,West, Bob Smith,0.25,Cancelled,18259.6
+ORD-1159,2023-03-21,CUST-605,Keyboard,47,1538.61,SOUTH,carol white,0.14,Pending,62190.62
+ORD-1895,2024-03-23,CUST-565,Phone,30,936.73,CENTRAL,eva martinez,0.23,Completed,21638.46
+ORD-2614,2025-03-18,CUST-294,Laptop,38,1003.84,south,Eva Martinez,0.08,Completed,35094.25
+ORD-1257,2023-05-09,CUST-533,Webcam,9,1672.03,  North  ,Eva Martinez,0.12,Pending,13242.48
+ORD-1335,2023-06-17,CUST-354,Mouse,20,1986.89,,,0.16,Cancelled,33379.75
+ORD-2929,2025-08-22,CUST-233,Tablet,49,1587.54,WEST,  Alice Johnson,0.25,Cancelled,58342.09
+ORD-2039,2024-06-03,CUST-463,Tablet,11,1096.87,CENTRAL,Bob Smith,0.27,Pending,8807.87
+ORD-1515,2023-09-15,CUST-233,Phone,46,1228.77,,David Lee,0.09,Completed,51436.31
+ORD-2348,2024-11-05,CUST-308,Phone,31,1547.4,East,Bob Smith,0.26,Completed,35497.36
+ORD-2015,2024-05-22,CUST-706,Mouse,34,41.26,east,  Alice Johnson,0.24,Completed,1066.16
+ORD-1768,2024-01-20,CUST-236,Phone,26,689.31,Central,BOB SMITH,0.26,Refunded,13262.32
+ORD-2791,2025-06-14,CUST-321,Mouse,19,67.23,WEST,eva martinez,0.09,Refunded,1162.41
+ORD-1761,2024-01-16,CUST-575,Webcam,44,570.44,South,  Alice Johnson,,Pending,21836.44
+ORD-2246,2024-09-15,CUST-866,Phone,4,1366.85,SOUTH,Alice Johnson,0.1,Completed,4920.66
+ORD-2203,2024-08-24,CUST-176,Tablet,2,1911.66,central,Eva Martinez,0.1,Cancelled,3440.99
+ORD-2505,2025-01-22,CUST-800,Headphones,32,1777.08,CENTRAL,Bob Smith,0.23,Completed,43787.25
+ORD-2105,2024-07-06,CUST-595,Keyboard,47,1725.41,south,Alice Johnson,0.22,Pending,63253.53
+ORD-1521,2023-09-18,CUST-664,Tablet,1,1820.37,North,David Lee,0.21,Pending,1438.09
+ORD-1022,2023-01-12,CUST-716,Headphones,1,1699.31,east,David Lee,0.05,Pending,1614.34
+ORD-1356,2023-06-28,CUST-653,Keyboard,10,805.6,,Carol White,0.24,Completed,6122.56
+ORD-2277,2024-09-30,CUST-701,Headphones,30,1670.16,west, Bob Smith,0.2,Refunded,40083.84
+ORD-2312,2024-10-18,CUST-607,Webcam,29,448.94,  North  ,carol white,0.1,Pending,11717.33
+ORD-2937,2025-08-26,CUST-225,Keyboard,38,1905.64,west,David Lee,0.03,Pending,70241.89
+ORD-1340,2023-06-20,CUST-243,Mouse,-3,53.19,East,carol white,0.02,Completed,156.38
+ORD-1431,2023-08-04,CUST-635,Mouse,39,890.0,south,Carol White,0.08,Cancelled,31933.2
+ORD-1473,2023-08-25,CUST-769,Mouse,5,1323.6,central,  Alice Johnson,0.07,Pending,6154.74
+ORD-1217,2023-04-19,CUST-880,Tablet,-3,278.12,West,BOB SMITH,0.13,Refunded,725.89
+ORD-1911,2024-03-31,CUST-153,Phone,-2,1333.71,north,carol white,,Completed,2480.7
+ORD-2227,2024-09-05,CUST-703,Mouse,17,540.21,SOUTH,eva martinez,0.13,Pending,7989.71
+ORD-2635,2025-03-28,CUST-473,Phone,42,287.45,NORTH,,0.26,Cancelled,8933.95
+ORD-2011,2024-05-20,CUST-576,Tablet,18,1994.94,  North  ,eva martinez,0.0,Cancelled,35908.92
+ORD-1379,2023-07-09,CUST-392,Monitor,22,1309.03,NORTH,Alice Johnson,0.04,Refunded,27646.71
+ORD-1093,2023-02-16,CUST-266,Tablet,6,943.7,north,  Alice Johnson,0.19,Cancelled,4586.38
+ORD-2008,2024-05-19,CUST-651,Webcam,37,1849.72,CENTRAL, Bob Smith,0.18,Cancelled,56120.5
+ORD-2070,2024-06-19,CUST-514,Mouse,35,847.82,north,carol white,0.02,Refunded,29080.23
+ORD-2092,2024-06-30,CUST-223,Headphones,24,569.13,NORTH,  Alice Johnson,0.21,Completed,10790.7
+ORD-2624,2025-03-23,CUST-240,Keyboard,18,586.76,East,,0.17,Refunded,8766.19
+ORD-2308,2024-10-16,CUST-264,Keyboard,-3,1637.42,East,David Lee,0.12,Refunded,4322.79
+ORD-1696,2023-12-15,CUST-770,Keyboard,47,603.9,west,Bob Smith,0.24,Cancelled,21571.31
+ORD-2840,2025-07-09,CUST-615,Mouse,48,206.38,South,Alice Johnson,0.29,Refunded,7033.43
+ORD-1996,2024-05-13,CUST-948,Mouse,-1,1732.7,West,BOB SMITH,0.17,Pending,1438.14
+ORD-2458,2024-12-30,CUST-614,Phone,27,1539.53,WEST,  Alice Johnson,0.15,Pending,35332.21
+ORD-1153,2023-03-18,CUST-697,Mouse,11,945.59,West,  Alice Johnson,0.16,Pending,8737.25
+ORD-2099,2024-07-03,CUST-880,Tablet,6,898.84,  North  ,,0.1,Refunded,4853.74
+ORD-2761,2025-05-30,CUST-467,Tablet,16,1041.16,NORTH,Bob Smith,0.03,Cancelled,16158.8
+ORD-2717,2025-05-08,CUST-243,Laptop,-5,247.52,West,Bob Smith,0.03,Cancelled,1200.47
+ORD-1789,2024-01-30,CUST-586,Headphones,37,1452.68,CENTRAL,eva martinez,0.01,Completed,53211.67
+ORD-1580,2023-10-18,CUST-906,Tablet,38,1487.31,North,Bob Smith,0.15,Cancelled,48040.11
+ORD-2470,2025-01-05,CUST-839,Keyboard,35,274.1,SOUTH,Bob Smith,,Pending,7962.6
+ORD-1703,2023-12-18,CUST-623,Webcam,34,1386.11,South,Alice Johnson,,Pending,36759.64
+ORD-2212,2024-08-29,CUST-133,Phone,30,1539.73,WEST,BOB SMITH,0.18,Cancelled,37877.36
+ORD-2295,2024-10-09,CUST-546,Headphones,-1,1311.12,West,David Lee,0.15,Cancelled,1114.45
+ORD-2708,2025-05-04,CUST-164,Mouse,39,1912.49,South,David Lee,0.14,Completed,64144.91
+ORD-2260,2024-09-22,CUST-605,Mouse,42,390.1,  North  ,BOB SMITH,0.0,Completed,16384.2
+ORD-1487,2023-09-01,CUST-860,Headphones,48,921.39,south,alice johnson,0.29,Completed,31400.97
+ORD-1559,2023-10-07,CUST-342,Headphones,39,541.06,central,David Lee,0.12,Refunded,18569.18
+ORD-2141,2024-07-24,CUST-580,Mouse,13,1836.25, South,  Alice Johnson,0.14,Completed,20529.28
+ORD-2119,2024-07-13,CUST-283,Webcam,29,696.7,north,BOB SMITH,0.21,Refunded,15961.4
+ORD-1801,2024-02-05,CUST-741,Laptop,20,1256.76,south,alice johnson,0.01,Refunded,24883.85
+ORD-1512,2023-09-14,CUST-103,Webcam,49,184.71, South,carol white,0.09,Completed,8236.22
+ORD-1633,2023-11-13,CUST-720,Keyboard,27,907.26,NORTH, Bob Smith,0.22,Pending,19106.9
+ORD-2517,2025-01-28,CUST-554,Phone,38,235.98,South,carol white,0.17,Cancelled,7442.81
+ORD-2834,2025-07-06,CUST-896,Phone,10,441.83, South,Bob Smith,0.16,Completed,3711.37
+ORD-2559,2025-02-18,CUST-576,Phone,17,1087.46,NORTH,alice johnson,0.25,Completed,13865.12
+ORD-2150,2024-07-29,CUST-216,Phone,5,1312.14,WEST,Bob Smith,0.09,Refunded,5970.24
+ORD-1790,2024-01-31,CUST-560,Keyboard,33,637.85, South,alice johnson,0.13,Refunded,18312.67
+ORD-1116,2023-02-28,CUST-324,Mouse,49,1617.07,East,Eva Martinez,0.01,Cancelled,78444.07
+ORD-2497,2025-01-18,CUST-599,Laptop,27,1591.01,central,carol white,0.2,Pending,34365.82
+ORD-1740,2024-01-06,CUST-835,Keyboard,7,1129.64,West,alice johnson,0.19,Refunded,6405.06
+ORD-2763,2025-05-31,CUST-507,Monitor,46,974.95,NORTH,carol white,0.09,Refunded,40811.41
+ORD-2081,2024-06-24,CUST-535,Phone,39,346.47,  North  ,Carol White,0.03,Cancelled,13106.96
+ORD-1830,2024-02-20,CUST-311,Tablet,17,1553.31,NORTH,  Alice Johnson,0.19,Pending,21389.08
+ORD-1119,2023-03-01,CUST-963,Webcam,9,1488.42,SOUTH,David Lee,0.07,Cancelled,12458.08
+ORD-1656,2023-11-25,CUST-780,Keyboard,0,1825.38,central,alice johnson,0.05,Pending,0.0
+ORD-2957,2025-09-05,CUST-593,Webcam,6,1373.89,South,Carol White,0.28,Pending,5935.2
+ORD-1635,2023-11-14,CUST-218,Monitor,25,1184.73,Central,eva martinez,0.23,Completed,22806.05
+ORD-1369,2023-07-04,CUST-510,Phone,47,1156.8,WEST,carol white,0.1,Completed,48932.64
+ORD-1268,2023-05-15,CUST-765,Monitor,32,519.32,NORTH,BOB SMITH,0.16,Completed,13959.32
+ORD-1655,2023-11-24,CUST-171,Webcam,10,1538.84,WEST,carol white,0.1,Pending,13849.56
+ORD-1935,2024-04-12,CUST-816,Monitor,36,773.79,east,carol white,0.04,Cancelled,26742.18
+ORD-1822,2024-02-16,CUST-165,Keyboard,35,893.11,North,carol white,0.25,Completed,23444.14
+ORD-1866,2024-03-09,CUST-784,Webcam,-2,707.13,south,BOB SMITH,0.09,Refunded,1286.98
+ORD-1046,2023-01-24,CUST-320,Mouse,28,136.95,East,  Alice Johnson,0.29,Pending,2722.57
+ORD-2373,2024-11-17,CUST-572,Mouse,24,1322.06,North, Bob Smith,0.04,Pending,30460.26
+ORD-2945,2025-08-30,CUST-838,Laptop,30,75.39,  North  ,Carol White,,Pending,1628.42
+ORD-1991,2024-05-10,CUST-601,Keyboard,15,115.72,SOUTH,Carol White,0.17,Cancelled,1440.71
+ORD-1876,2024-03-14,CUST-646,Tablet,11,268.85, South,alice johnson,0.17,Pending,2454.6
+ORD-1773,2024-01-22,CUST-672,Mouse,30,667.72, South,alice johnson,0.01,Refunded,19831.28
+ORD-2219,2024-09-01,CUST-564,Phone,-1,1146.98,NORTH,,0.14,Refunded,986.4
+ORD-2126,2024-07-17,CUST-146,Headphones,42,1494.84,East,  Alice Johnson,0.04,Cancelled,60271.95
+ORD-1004,2023-01-03,CUST-381,Phone,10,1156.03,South, Bob Smith,0.17,Pending,9595.05
+ORD-2003,2024-05-16,CUST-634,Laptop,20,1094.79,North,Eva Martinez,0.06,Refunded,20582.05
+ORD-2767,2025-06-02,CUST-968,Monitor,47,317.56,NORTH,carol white,0.21,Cancelled,11791.0
+ORD-1263,2023-05-12,CUST-305,Monitor,21,1146.31,central,alice johnson,0.07,Refunded,22387.43
+ORD-2608,2025-03-15,CUST-335,Headphones,29,752.1, South,Bob Smith,0.23,Refunded,16794.39
+ORD-2878,2025-07-28,CUST-711,Phone,-2,1997.46,South,Alice Johnson,0.02,Pending,3915.02
+ORD-1443,2023-08-10,CUST-760,Tablet,28,1738.82,South,Bob Smith,0.17,Pending,40410.18
+ORD-2002,2024-05-16,CUST-851,Phone,29,769.31,  North  ,Alice Johnson,0.27,Cancelled,16286.29
+ORD-2077,2024-06-22,CUST-584,Mouse,1,1456.67,east,carol white,0.05,Refunded,1383.84
+ORD-1837,2024-02-23,CUST-120,Monitor,29,1451.9,CENTRAL,Bob Smith,0.25,Refunded,31578.83
+ORD-2837,2025-07-07,CUST-707,Mouse,8,1804.3,  North  , Bob Smith,0.14,Refunded,12413.58
+ORD-1304,2023-06-02,CUST-684,Mouse,40,922.85,CENTRAL,BOB SMITH,0.14,Refunded,31746.04
+ORD-2365,2024-11-13,CUST-664,Webcam,-3,243.84,west,  Alice Johnson,0.09,Completed,665.68
+ORD-2596,2025-03-09,CUST-985,Mouse,46,1336.05,WEST,carol white,0.22,Refunded,47937.47
+ORD-1313,2023-06-06,CUST-196,Tablet,35,891.59,south,Alice Johnson,0.11,Cancelled,27773.03
+ORD-1149,2023-03-16,CUST-369,Headphones,19,1903.77,  North  ,  Alice Johnson,0.15,Pending,30745.89
+ORD-2148,2024-07-28,CUST-982,Headphones,-4,541.5,east,alice johnson,0.22,Cancelled,1689.48
+ORD-2213,2024-08-29,CUST-337,Webcam,24,444.59,east,Alice Johnson,0.21,Pending,8429.43
+ORD-1574,2023-10-15,CUST-984,Laptop,19,394.59,CENTRAL,David Lee,0.2,Completed,5997.77
+ORD-1050,2023-01-26,CUST-194,Headphones,-2,800.05,north,BOB SMITH,0.23,Pending,1232.08
+ORD-2591,2025-03-06,CUST-774,Keyboard,-5,1426.51,CENTRAL,BOB SMITH,0.03,Completed,6918.57
+ORD-1726,2023-12-30,CUST-250,Tablet,39,1462.16,CENTRAL,Alice Johnson,0.15,Completed,48470.6
+ORD-1833,2024-02-21,CUST-498,Phone,40,1646.06,north,David Lee,0.22,Completed,51357.07
+ORD-2377,2024-11-19,CUST-257,Mouse,15,1373.64,central,Bob Smith,0.1,Completed,18544.14
+ORD-2115,2024-07-11,CUST-298,Phone,-4,885.97,west,Carol White,0.08,Cancelled,3260.37
+ORD-2166,2024-08-06,CUST-354,Headphones,50,897.42,Central, Bob Smith,0.16,Cancelled,37691.64
+ORD-1470,2023-08-24,CUST-409,Tablet,40,783.4,,carol white,0.24,Pending,23815.36
+ORD-1971,2024-04-30,CUST-714,Webcam,4,786.07,Central,Bob Smith,0.02,Pending,3081.39
+ORD-1653,2023-11-23,CUST-472,Phone,20,763.57,NORTH,carol white,0.26,Completed,11300.84
+ORD-1399,2023-07-19,CUST-158,Webcam,27,273.06,west,Carol White,0.07,Pending,6856.54
+ORD-1511,2023-09-13,CUST-145,Keyboard,-3,1317.29, South,Bob Smith,0.28,Completed,2845.35
+ORD-1320,2023-06-10,CUST-578,Monitor,44,866.87,SOUTH,David Lee,0.21,Refunded,30132.4
+ORD-1019,2023-01-10,CUST-323,Phone,49,681.4,north,  Alice Johnson,0.27,Refunded,24373.68
+ORD-1684,2023-12-09,CUST-408,Keyboard,35,496.98,central,alice johnson,0.14,Cancelled,14959.1
+ORD-1035,2023-01-18,CUST-928,Laptop,33,1931.4,CENTRAL,  Alice Johnson,0.06,Completed,59912.03
+ORD-1902,2024-03-27,CUST-951,Monitor,10,1423.33,east,Alice Johnson,,Cancelled,11244.31
+ORD-2824,2025-07-01,CUST-153,Laptop,12,1898.1,Central,Eva Martinez,0.23,Cancelled,17538.44
+ORD-1827,2024-02-18,CUST-577,Monitor,40,1848.04,East,David Lee,0.01,Cancelled,73182.38
+ORD-2844,2025-07-11,CUST-844,Monitor,17,739.26,East,Eva Martinez,0.18,Cancelled,10305.28
+ORD-1407,2023-07-23,CUST-158,Webcam,19,269.45,,  Alice Johnson,0.27,Refunded,3737.27
+ORD-1920,2024-04-05,CUST-131,Webcam,-5,1538.2,SOUTH, Bob Smith,0.04,Refunded,7383.36
+ORD-1537,2023-09-26,CUST-540,Mouse,0,1835.05,NORTH,carol white,0.19,Completed,0.0
+ORD-1758,2024-01-15,CUST-923,Webcam,38,1278.63,Central,BOB SMITH,0.13,Refunded,42271.51
+ORD-2954,2025-09-04,CUST-317,Laptop,25,227.67,East,,0.26,Completed,4211.89
+ORD-2062,2024-06-15,CUST-828,Monitor,44,631.87,south,Eva Martinez,0.0,Completed,27802.28
+ORD-2199,2024-08-22,CUST-260,Keyboard,34,1556.44,south,Eva Martinez,0.11,Refunded,47097.87
+ORD-1245,2023-05-03,CUST-645,Mouse,3,1320.0,East,Eva Martinez,0.26,Cancelled,2930.4
+ORD-2416,2024-12-09,CUST-693,Monitor,23,780.79,,Eva Martinez,0.08,Completed,16521.52
+ORD-2127,2024-07-17,CUST-155,Mouse,32,1507.33,NORTH,alice johnson,0.14,Refunded,41481.72
+ORD-1784,2024-01-28,CUST-661,Webcam,41,1570.14,North,BOB SMITH,0.08,Cancelled,59225.68
+ORD-2787,2025-06-12,CUST-883,Monitor,25,1199.32,CENTRAL, Bob Smith,0.11,Refunded,26684.87
+ORD-1489,2023-09-02,CUST-259,Webcam,37,52.76,East,BOB SMITH,0.25,Completed,1464.09
+ORD-1154,2023-03-19,CUST-508,Phone,8,392.46,west,  Alice Johnson,0.15,Cancelled,2668.73
+ORD-1961,2024-04-25,CUST-807,Phone,11,1323.73,North,  Alice Johnson,0.14,Completed,12522.49
+ORD-1853,2024-03-02,CUST-852,Monitor,42,1785.35,south,alice johnson,0.24,Completed,56988.37
+ORD-2311,2024-10-17,CUST-810,Tablet,29,1600.36,  North  ,Bob Smith,0.24,Refunded,35271.93
+ORD-1625,2023-11-09,CUST-211,Tablet,48,908.88,  North  , Bob Smith,0.15,Pending,37082.3
+ORD-1685,2023-12-09,CUST-515,Laptop,14,1099.21,south,Alice Johnson,,Refunded,
+ORD-2600,2025-03-11,CUST-150,Monitor,1,640.09,east,  Alice Johnson,0.07,Completed,595.28
+ORD-1569,2023-10-12,CUST-440,Tablet,31,1426.92,SOUTH,alice johnson,0.3,Pending,30964.16
+ORD-2958,2025-09-06,CUST-329,Tablet,21,1148.7,south,carol white,0.01,Completed,23881.47
+ORD-1017,2023-01-09,CUST-130,Tablet,48,343.48,west,David Lee,0.12,Refunded,14508.6
+ORD-1127,2023-03-05,CUST-423,Headphones,50,551.55,Central,Alice Johnson,0.11,Completed,24543.98
+ORD-2346,2024-11-04,CUST-878,Keyboard,6,838.28,NORTH,,0.15,Completed,4275.23
+ORD-2279,2024-10-01,CUST-883,Tablet,6,1991.71,West,eva martinez,0.18,Completed,9799.21
+ORD-2178,2024-08-12,CUST-489,Mouse,31,248.75,SOUTH,Carol White,0.09,Refunded,7017.24
+ORD-1927,2024-04-08,CUST-344,Phone,50,1302.41,West,Eva Martinez,0.27,Refunded,47537.96
+ORD-1980,2024-05-05,CUST-538,Laptop,48,875.11,West,Alice Johnson,0.22,Refunded,32764.12
+ORD-1403,2023-07-21,CUST-614,Keyboard,40,804.39,Central,David Lee,0.2,Cancelled,25740.48
+ORD-1190,2023-04-06,CUST-756,Laptop,14,27.77,South,alice johnson,0.28,Pending,279.92
+ORD-2139,2024-07-23,CUST-687,Tablet,33,1368.92,  North  ,Bob Smith,0.0,Completed,45174.36
+ORD-1992,2024-05-11,CUST-208,Mouse,28,1409.67,NORTH,BOB SMITH,0.04,Pending,37891.93
+ORD-2511,2025-01-25,CUST-200,Keyboard,1,1121.99,east,Eva Martinez,0.0,Cancelled,1121.99
+ORD-2906,2025-08-11,CUST-525,Phone,15,1210.3,north,David Lee,0.3,Refunded,12708.15
+ORD-1606,2023-10-31,CUST-171,Laptop,50,1991.71,South,eva martinez,0.1,Refunded,89626.95
+ORD-1180,2023-04-01,CUST-981,Monitor,16,1776.16,north,carol white,0.02,Completed,27850.19
+ORD-1301,2023-05-31,CUST-652,Mouse,4,219.97, South,Alice Johnson,0.15,Pending,747.9
+ORD-1496,2023-09-06,CUST-308,Webcam,41,710.31,south,eva martinez,0.03,Pending,28249.03
+ORD-2738,2025-05-19,CUST-258,Tablet,48,552.61,west,,0.19,Cancelled,21485.48
+ORD-2752,2025-05-26,CUST-555,Laptop,11,1655.38,,eva martinez,0.05,Refunded,17298.72
+ORD-2703,2025-05-01,CUST-674,Phone,-3,1122.97,south,  Alice Johnson,0.04,Completed,3234.15
+ORD-2848,2025-07-13,CUST-633,Keyboard,2,369.89,CENTRAL,alice johnson,0.1,Cancelled,665.8
+ORD-1517,2023-09-16,CUST-368,Keyboard,15,462.58,west,BOB SMITH,0.18,Pending,5689.73
+ORD-1074,2023-02-07,CUST-296,Mouse,-2,362.3,North,  Alice Johnson,0.17,Pending,601.42
+ORD-2069,2024-06-18,CUST-326,Headphones,37,1470.29,South,,0.08,Completed,50048.67
+ORD-1476,2023-08-27,CUST-783,Phone,26,1736.15,SOUTH, Bob Smith,0.2,Completed,36111.92
+ORD-1157,2023-03-20,CUST-241,Headphones,38,1658.22,west, Bob Smith,0.2,Cancelled,50409.89
+ORD-2243,2024-09-13,CUST-911,Monitor,14,1138.82,west,Bob Smith,0.03,Completed,15465.18
+ORD-2195,2024-08-20,CUST-316,Mouse,4,1542.06,SOUTH,David Lee,0.2,Refunded,4934.59
+ORD-1016,2023-01-09,CUST-132,Tablet,12,298.25,East,David Lee,0.12,Cancelled,3149.52
+ORD-2535,2025-02-06,CUST-798,Webcam,37,1359.83,central,Alice Johnson,0.18,Refunded,41257.24
+ORD-2072,2024-06-20,CUST-349,Phone,8,1598.46,,carol white,0.01,Pending,12659.8
+ORD-1492,2023-09-04,CUST-719,Tablet,0,673.8,East,David Lee,0.01,Cancelled,0.0
+ORD-1546,2023-10-01,CUST-315,Headphones,12,1761.46,North,,0.1,Cancelled,19023.77
+ORD-2539,2025-02-08,CUST-279,Mouse,47,1601.81,NORTH,Carol White,0.06,Refunded,70767.97
+ORD-1658,2023-11-26,CUST-738,Monitor,23,1322.47,CENTRAL,alice johnson,0.15,Refunded,25854.29
+ORD-2665,2025-04-12,CUST-579,Webcam,0,709.2,East,Alice Johnson,0.06,Pending,0.0
+ORD-2019,2024-05-24,CUST-351,Monitor,47,1980.53,,eva martinez,0.23,Completed,71675.38
+ORD-2704,2025-05-02,CUST-435,Monitor,45,932.27,West, Bob Smith,0.09,Refunded,38176.46
+ORD-2504,2025-01-22,CUST-746,Headphones,33,1352.56,North,alice johnson,0.12,Pending,39278.34
+ORD-1959,2024-04-24,CUST-177,Laptop,12,764.03,central,David Lee,0.1,Cancelled,8251.52
+ORD-2931,2025-08-23,CUST-161,Laptop,12,1327.57, South,Carol White,0.27,Pending,11629.51
+ORD-1283,2023-05-22,CUST-325,Laptop,27,1419.78,south,,0.27,Completed,27983.86
+ORD-2632,2025-03-27,CUST-551,Phone,44,1381.4,East, Bob Smith,0.26,Pending,44978.38
+ORD-1797,2024-02-03,CUST-884,Phone,39,1939.53,south,  Alice Johnson,0.18,Pending,62026.17
+ORD-2666,2025-04-13,CUST-177,Keyboard,47,1955.27,south,Alice Johnson,0.15,Completed,78113.04
+ORD-1225,2023-04-23,CUST-600,Phone,40,701.85,Central,Eva Martinez,0.04,Completed,26951.04
+ORD-1026,2023-01-14,CUST-833,Keyboard,14,640.59,West,eva martinez,0.04,Pending,8609.53
+ORD-2816,2025-06-27,CUST-908,Mouse,-1,1841.0,Central,Eva Martinez,0.08,Pending,1693.72
+ORD-1437,2023-08-07,CUST-421,Keyboard,-5,1517.89,north,Carol White,0.08,Completed,6982.29
+ORD-1852,2024-03-02,CUST-865,Keyboard,38,631.16,NORTH,carol white,0.26,Pending,17748.22
+ORD-2388,2024-11-25,CUST-349,Tablet,29,1519.23,west,David Lee,,Completed,36127.29
+ORD-1229,2023-04-25,CUST-999,Keyboard,35,1829.8,CENTRAL,David Lee,0.26,Refunded,47391.82
+ORD-1037,2023-01-19,CUST-106,Headphones,0,375.93,East,alice johnson,0.25,Cancelled,0.0
+ORD-1749,2024-01-10,CUST-105,Keyboard,7,57.73, South,carol white,0.15,Cancelled,343.49
+ORD-2045,2024-06-06,CUST-818,Monitor,47,968.25, South,eva martinez,0.1,Refunded,40956.98
+ORD-2398,2024-11-30,CUST-984,Webcam,-1,1189.49,south,alice johnson,0.06,Refunded,1118.12
+ORD-1469,2023-08-23,CUST-820,Phone,17,26.59,South, Bob Smith,0.08,Completed,415.87
+ORD-2735,2025-05-17,CUST-701,Phone,30,1757.85,NORTH,alice johnson,0.1,Pending,47461.95
+ORD-1183,2023-04-02,CUST-838,Monitor,15,234.73,south, Bob Smith,0.07,Pending,3274.48
+ORD-1687,2023-12-10,CUST-953,Monitor,30,1119.52,East,,0.28,Completed,24181.63
+ORD-2891,2025-08-03,CUST-766,Monitor,6,1950.66,south,BOB SMITH,0.03,Completed,11352.84
+ORD-1639,2023-11-16,CUST-360,Webcam,5,507.66,south,carol white,0.16,Completed,2132.17
+ORD-2755,2025-05-27,CUST-471,Laptop,27,1374.03,East,eva martinez,0.03,Cancelled,35985.85
+ORD-2218,2024-09-01,CUST-980,Laptop,37,155.11,East,BOB SMITH,0.18,Cancelled,4706.04
+ORD-2158,2024-08-02,CUST-802,Phone,49,1383.65,NORTH,Carol White,0.06,Pending,63730.92
+ORD-2415,2024-12-08,CUST-701,Keyboard,3,915.43,CENTRAL,eva martinez,0.28,Refunded,1977.33
+ORD-2527,2025-02-02,CUST-467,Laptop,-3,1363.65,South,Bob Smith,0.12,Cancelled,3600.04
+ORD-2696,2025-04-28,CUST-480,Monitor,7,380.15,,carol white,0.29,Refunded,1889.35
+ORD-2300,2024-10-12,CUST-581,Webcam,-4,269.77,,Eva Martinez,0.05,Cancelled,1025.13
+ORD-2870,2025-07-24,CUST-381,Mouse,43,588.27,West,BOB SMITH,0.18,Refunded,20742.4
+ORD-1800,2024-02-05,CUST-596,Webcam,12,1967.4,  North  , Bob Smith,0.29,Pending,16762.25
+ORD-2603,2025-03-12,CUST-608,Webcam,36,377.15,WEST,alice johnson,0.1,Pending,12219.66
+ORD-1160,2023-03-22,CUST-193,Tablet,34,505.44,  North  ,  Alice Johnson,0.26,Cancelled,12716.87
+ORD-1956,2024-04-23,CUST-506,Tablet,19,226.4,Central,Bob Smith,0.05,Completed,4086.52
+ORD-2186,2024-08-16,CUST-682,Phone,42,1394.35,central,Carol White,0.07,Completed,54463.31
+ORD-1821,2024-02-15,CUST-319,Laptop,30,1827.57,,David Lee,0.0,Completed,54827.1
+ORD-2218,2024-09-01,CUST-980,Laptop,37,155.11,East,BOB SMITH,0.18,Cancelled,4706.04
+ORD-1877,2024-03-14,CUST-127,Webcam,4,946.76,central,BOB SMITH,0.01,Pending,3749.17
+ORD-1913,2024-04-01,CUST-329,Monitor,19,1765.98,West, Bob Smith,0.14,Completed,28856.11
+ORD-1152,2023-03-18,CUST-538,Laptop,24,152.06,central,Carol White,0.27,Completed,2664.09
+ORD-2884,2025-07-31,CUST-540,Tablet,-3,295.3,west,David Lee,0.26,Refunded,655.57
+ORD-2822,2025-06-30,CUST-278,Tablet,8,1693.26,central, Bob Smith,0.29,Pending,9617.72
+ORD-1509,2023-09-12,CUST-949,Webcam,6,311.9,south,eva martinez,0.27,Refunded,1366.12
+ORD-2135,2024-07-21,CUST-602,Mouse,13,1855.17,CENTRAL,BOB SMITH,0.1,Pending,21705.49
+ORD-2250,2024-09-17,CUST-549,Monitor,46,190.43,south, Bob Smith,0.06,Completed,8234.19
+ORD-2706,2025-05-03,CUST-326,Tablet,27,14.87,SOUTH,  Alice Johnson,0.07,Completed,373.39
+ORD-1103,2023-02-21,CUST-723,Webcam,42,753.55,east, Bob Smith,0.12,Pending,27851.21
+ORD-2445,2024-12-23,CUST-584,Tablet,5,1462.74,North,BOB SMITH,0.1,Refunded,6582.33
+ORD-2443,2024-12-22,CUST-425,Tablet,8,1675.61,north,Carol White,0.14,Refunded,11528.2
+ORD-2783,2025-06-10,CUST-678,Laptop,24,630.03,West,David Lee,0.07,Pending,
+ORD-1586,2023-10-21,CUST-979,Mouse,2,1735.59,north,Bob Smith,0.14,Pending,2985.21
+ORD-2814,2025-06-26,CUST-115,Mouse,47,1511.56,WEST,Alice Johnson,0.19,Cancelled,57545.09
+ORD-2143,2024-07-25,CUST-551,Webcam,23,1912.81,North,carol white,0.28,Pending,31676.13
+ORD-1053,2023-01-27,CUST-467,Headphones,5,532.28,  North  ,Carol White,0.27,Completed,1942.82
+ORD-1151,2023-03-17,CUST-698,Mouse,17,1553.55,North,,0.06,Pending,24825.73
+ORD-1403,2023-07-21,CUST-614,Keyboard,40,804.39,Central,David Lee,0.2,Cancelled,25740.48
+ORD-2994,2025-09-24,CUST-459,Laptop,30,1803.81,east,eva martinez,0.2,Refunded,43291.44
+ORD-1207,2023-04-14,CUST-991,Monitor,41,260.4,SOUTH, Bob Smith,0.03,Refunded,10356.11
+ORD-2944,2025-08-30,CUST-988,Monitor,10,924.72,west,BOB SMITH,0.26,Completed,6842.93
+ORD-2682,2025-04-21,CUST-114,Tablet,34,954.48,South,  Alice Johnson,0.25,Refunded,24339.24
+ORD-2122,2024-07-15,CUST-825,Phone,41,240.83,CENTRAL,,0.25,Pending,7405.52
+ORD-2956,2025-09-05,CUST-772,Phone,-5,1323.56,Central,  Alice Johnson,0.04,Cancelled,6353.09
+ORD-1008,2023-01-05,CUST-854,Webcam,12,716.67,WEST,BOB SMITH,0.22,Pending,6708.03
+ORD-2014,2024-05-22,CUST-848,Headphones,43,152.77,north,eva martinez,0.04,Completed,6306.35
+ORD-2843,2025-07-10,CUST-144,Keyboard,34,1418.43,east,,0.26,Pending,35687.7
+ORD-2060,2024-06-14,CUST-587,Phone,1,1271.04,WEST,  Alice Johnson,0.27,Refunded,927.86
+ORD-1452,2023-08-15,CUST-676,Headphones,27,415.56,SOUTH, Bob Smith,0.2,Completed,8976.1
+ORD-2675,2025-04-17,CUST-966,Phone,18,1941.02,Central,,0.11,Completed,31095.14
+ORD-1253,2023-05-07,CUST-371,Laptop,38,1285.4,east,David Lee,0.01,Completed,
+ORD-2327,2024-10-25,CUST-513,Keyboard,27,250.28,North, Bob Smith,0.22,Cancelled,5270.9
+ORD-1896,2024-03-24,CUST-434,Monitor,50,272.27,  North  ,Alice Johnson,0.02,Refunded,13341.23
+ORD-2778,2025-06-08,CUST-905,Monitor,43,926.38,north,Bob Smith,0.15,Cancelled,33859.19
+ORD-1880,2024-03-16,CUST-677,Keyboard,39,117.06,north,Bob Smith,0.14,Pending,3926.19
+ORD-2595,2025-03-08,CUST-679,Laptop,39,1388.79,WEST,carol white,0.24,Cancelled,41163.74
+ORD-2938,2025-08-27,CUST-520,Laptop,9,72.88,East,carol white,0.16,Refunded,550.97
+ORD-1623,2023-11-08,CUST-371,Headphones,19,293.06,South, Bob Smith,0.18,Refunded,4565.87
+ORD-1345,2023-06-22,CUST-355,Keyboard,-5,1117.08,East,BOB SMITH,0.18,Cancelled,4580.03
+ORD-2745,2025-05-22,CUST-517,Webcam,9,1032.59,East,Bob Smith,0.03,Pending,9014.51
+ORD-1262,2023-05-12,CUST-806,Keyboard,14,206.52,WEST,Bob Smith,0.16,Refunded,2428.68
+ORD-2634,2025-03-28,CUST-693,Headphones,20,1801.35, South,BOB SMITH,0.07,Cancelled,33505.11
+ORD-2321,2024-10-22,CUST-190,Headphones,32,283.29,  North  ,Bob Smith,0.0,Pending,9065.28
+ORD-2438,2024-12-20,CUST-339,Phone,2,182.08,CENTRAL,,0.18,Refunded,298.61
+ORD-1150,2023-03-17,CUST-864,Headphones,49,121.52,central,Carol White,0.26,Pending,4406.32
+ORD-1472,2023-08-25,CUST-926,Tablet,13,1705.65,,Eva Martinez,0.15,Refunded,18847.43
+ORD-1640,2023-11-17,CUST-145,Mouse,-1,1386.52,,Bob Smith,0.16,Pending,1164.68
+ORD-1734,2024-01-03,CUST-174,Monitor,42,1221.6,East,Alice Johnson,0.15,Refunded,43611.12
+ORD-2932,2025-08-24,CUST-700,Keyboard,23,985.6,Central,eva martinez,0.21,Cancelled,17908.35
+ORD-1550,2023-10-03,CUST-205,Headphones,49,1868.2, South,Bob Smith,0.1,Pending,82387.62
+ORD-2825,2025-07-01,CUST-229,Headphones,6,702.19,CENTRAL,Carol White,0.12,Pending,3707.56
+ORD-1928,2024-04-09,CUST-229,Webcam,50,1586.94,CENTRAL,Alice Johnson,0.15,Cancelled,67444.95
+ORD-1488,2023-09-02,CUST-666,Keyboard,31,1853.44,North,BOB SMITH,0.0,Completed,57456.64
+ORD-2859,2025-07-18,CUST-210,Mouse,49,1412.41, South,carol white,0.29,Pending,49137.74
+ORD-2171,2024-08-08,CUST-720,Headphones,30,192.96,west,alice johnson,0.18,Completed,4746.82
+ORD-1146,2023-03-15,CUST-862,Mouse,36,1584.94,Central,Bob Smith,0.14,Completed,49069.74
+ORD-2747,2025-05-23,CUST-133,Mouse,7,374.66,SOUTH,Bob Smith,0.05,Cancelled,2491.49
+ORD-2980,2025-09-17,CUST-670,Phone,8,709.03,SOUTH, Bob Smith,0.03,Cancelled,5502.07
+ORD-1402,2023-07-21,CUST-588,Keyboard,18,108.13,South,alice johnson,0.16,Refunded,1634.93
+ORD-1954,2024-04-22,CUST-793,Mouse,27,1912.21,  North  ,BOB SMITH,0.3,Completed,36140.77
+ORD-2927,2025-08-21,CUST-481,Headphones,18,1505.7,North,BOB SMITH,0.2,Cancelled,21682.08
+ORD-1659,2023-11-26,CUST-421,Monitor,46,308.68,north,alice johnson,0.07,Refunded,13205.33
+ORD-2372,2024-11-17,CUST-216,Webcam,25,1542.96,Central,eva martinez,0.16,Cancelled,32402.16
+ORD-1463,2023-08-20,CUST-478,Phone,7,348.94,WEST,Alice Johnson,0.17,Cancelled,2027.34
+ORD-2349,2024-11-05,CUST-373,Tablet,37,1387.79,,Eva Martinez,0.13,Completed,44672.96
+ORD-1186,2023-04-04,CUST-649,Tablet,11,343.05,East,David Lee,0.2,Refunded,3018.84
+ORD-2147,2024-07-27,CUST-358,Keyboard,37,676.59,East,carol white,0.26,Refunded,18525.03
+ORD-2224,2024-09-04,CUST-906,Monitor,32,1284.27,Central,Alice Johnson,0.28,Cancelled,29589.58
+ORD-1608,2023-11-01,CUST-385,Monitor,28,797.27,north,BOB SMITH,0.1,Cancelled,20091.2
+ORD-1143,2023-03-13,CUST-371,Webcam,14,1600.93,West,BOB SMITH,0.11,Cancelled,19947.59
+ORD-1751,2024-01-11,CUST-981,Keyboard,16,244.67,south,  Alice Johnson,0.18,Refunded,3210.07
+ORD-2534,2025-02-06,CUST-679,Tablet,25,1422.55,North,alice johnson,0.01,Cancelled,35208.11
+ORD-1981,2024-05-05,CUST-777,Keyboard,37,1965.33, South,BOB SMITH,0.11,Pending,64718.32
+ORD-1197,2023-04-09,CUST-103,Tablet,46,323.82, South,Bob Smith,0.28,Pending,10724.92
+ORD-2633,2025-03-27,CUST-134,Tablet,40,1465.96,West,BOB SMITH,0.08,Refunded,53947.33
+ORD-1883,2024-03-17,CUST-185,Laptop,8,1196.28,CENTRAL,Eva Martinez,0.04,Cancelled,9187.43
+ORD-1279,2023-05-20,CUST-702,Monitor,34,1120.46,central,David Lee,0.06,Refunded,35809.9
+ORD-1293,2023-05-27,CUST-438,Webcam,49,1068.01,WEST,eva martinez,0.12,Cancelled,46052.59
+ORD-2871,2025-07-24,CUST-739,Keyboard,27,1712.18,South,carol white,0.28,Refunded,33284.78
+ORD-1400,2023-07-20,CUST-151,Headphones,5,174.26,south,Bob Smith,0.11,Cancelled,775.46
+ORD-1122,2023-03-03,CUST-157,Laptop,12,1708.43,  North  ,Carol White,0.06,Pending,
+ORD-2207,2024-08-26,CUST-561,Webcam,31,1857.89,east,Eva Martinez,0.05,Completed,54714.86
+ORD-1202,2023-04-12,CUST-612,Monitor,20,1254.01,west,alice johnson,0.13,Pending,21819.77
+ORD-2462,2025-01-01,CUST-202,Mouse,-2,1598.05,NORTH,Eva Martinez,0.16,Completed,2684.72
+ORD-1835,2024-02-22,CUST-698,Headphones,6,1356.67,North,Bob Smith,0.11,Cancelled,7244.62
+ORD-1246,2023-05-04,CUST-884,Monitor,42,1082.52,CENTRAL,Bob Smith,0.17,Cancelled,37736.65
+ORD-2439,2024-12-20,CUST-976,Phone,25,1715.38,  North  ,eva martinez,0.14,Cancelled,36880.67
+ORD-2733,2025-05-16,CUST-653,Webcam,-1,126.44,North,carol white,0.08,Cancelled,116.32
+ORD-2798,2025-06-18,CUST-907,Laptop,46,269.13,WEST,alice johnson,0.12,Completed,10894.38
+ORD-2951,2025-09-02,CUST-206,Keyboard,46,277.63,south,Alice Johnson,0.28,Completed,9195.11
+ORD-2707,2025-05-03,CUST-763,Phone,28,532.73,North,BOB SMITH,0.23,Pending,11485.66
+ORD-2930,2025-08-23,CUST-669,Webcam,20,411.84,CENTRAL,Bob Smith,0.28,Refunded,5930.5
+ORD-2153,2024-07-30,CUST-510,Laptop,3,1500.69,central,Alice Johnson,0.08,Cancelled,4141.9
+ORD-2661,2025-04-10,CUST-991,Mouse,19,1709.07,NORTH,  Alice Johnson,0.05,Pending,30848.71
+ORD-2426,2024-12-14,CUST-665,Webcam,5,1704.79,,alice johnson,0.23,Refunded,6563.44
+ORD-1384,2023-07-12,CUST-669,Tablet,17,616.52,SOUTH,Alice Johnson,0.13,Refunded,9118.33
+ORD-2803,2025-06-20,CUST-248,Phone,29,1551.64,south,carol white,0.25,Cancelled,33748.17
+ORD-2759,2025-05-29,CUST-657,Mouse,27,1648.4,South,  Alice Johnson,0.25,Pending,33380.1
+ORD-1854,2024-03-03,CUST-659,Mouse,48,648.55,west,David Lee,0.13,Pending,
+ORD-2589,2025-03-05,CUST-122,Webcam,2,341.06,WEST,Carol White,0.13,Pending,593.44
+ORD-1219,2023-04-20,CUST-652,Tablet,40,975.75,north,eva martinez,0.24,Completed,29662.8
+ORD-1641,2023-11-17,CUST-825,Webcam,43,1815.25,east,BOB SMITH,0.15,Cancelled,66347.39
+ORD-1001,2023-01-01,CUST-214,Phone,20,1736.06,WEST,carol white,0.24,Cancelled,26388.11
+ORD-1112,2023-02-26,CUST-376,Webcam,49,850.26,WEST,eva martinez,0.13,Refunded,36246.58
+ORD-1698,2023-12-16,CUST-576,Laptop,49,107.57,South, Bob Smith,0.07,Completed,4901.96
+ORD-2969,2025-09-11,CUST-331,Keyboard,14,66.01,,alice johnson,0.15,Completed,785.52
+ORD-1951,2024-04-20,CUST-126,Webcam,6,1114.62,NORTH,,0.06,Completed,6286.46
+ORD-2648,2025-04-04,CUST-997,Monitor,8,54.87,CENTRAL,BOB SMITH,0.15,Completed,373.12
+ORD-2636,2025-03-29,CUST-849,Laptop,3,1106.41,Central,  Alice Johnson,0.17,Refunded,2754.96
+ORD-2793,2025-06-15,CUST-990,Tablet,45,452.49,Central,Carol White,0.17,Completed,16900.5
+ORD-2410,2024-12-06,CUST-102,Phone,45,947.27,  North  , Bob Smith,0.24,Cancelled,32396.63
+ORD-2409,2024-12-05,CUST-940,Keyboard,26,449.12,west,Alice Johnson,0.16,Pending,9808.78
+ORD-2533,2025-02-05,CUST-521,Laptop,0,254.19,WEST,carol white,0.29,Refunded,0.0
+ORD-2291,2024-10-07,CUST-552,Laptop,41,1162.9,west,Carol White,0.18,Pending,39096.7
+ORD-2856,2025-07-17,CUST-511,Headphones,49,229.53, South,alice johnson,0.26,Refunded,8322.76
+ORD-1441,2023-08-09,CUST-234,Headphones,1,1898.39,CENTRAL,eva martinez,0.23,Completed,1461.76
+ORD-2520,2025-01-30,CUST-406,Monitor,4,1164.44,East, Bob Smith,0.06,Refunded,4378.29
+ORD-2136,2024-07-22,CUST-205,Monitor,45,903.15,WEST,BOB SMITH,0.19,Pending,32919.82
+ORD-2715,2025-05-07,CUST-518,Headphones,10,1378.81,SOUTH,carol white,0.13,Cancelled,11995.65
+ORD-2256,2024-09-20,CUST-512,Headphones,10,1299.11,north,carol white,0.22,Pending,10133.06
+ORD-2912,2025-08-14,CUST-781,Monitor,30,508.87,East,eva martinez,,Cancelled,11754.9
+ORD-2631,2025-03-26,CUST-907,Phone,17,889.79,  North  , Bob Smith,0.18,Pending,12403.67
+ORD-2695,2025-04-27,CUST-753,Tablet,-5,282.48,east,Eva Martinez,,Refunded,1341.78
+ORD-2397,2024-11-29,CUST-239,Tablet,48,1445.59,North,BOB SMITH,0.12,Completed,61061.72
+ORD-1663,2023-11-28,CUST-837,Phone,49,844.97,north,alice johnson,0.18,Completed,33950.89
+ORD-2883,2025-07-30,CUST-719,Headphones,29,179.16,North,Bob Smith,0.29,Cancelled,3688.9
+ORD-2257,2024-09-20,CUST-378,Headphones,45,361.47,  North  ,Carol White,0.05,Pending,15452.84
+ORD-2839,2025-07-08,CUST-562,Phone,7,1947.42,  North  , Bob Smith,0.02,Pending,13359.3
+ORD-2700,2025-04-30,CUST-582,Keyboard,28,1654.23,south,BOB SMITH,0.22,Refunded,36128.38
+ORD-1317,2023-06-08,CUST-462,Keyboard,12,656.06,south,,0.12,Cancelled,6927.99
+ORD-1648,2023-11-21,CUST-836,Mouse,27,1052.4,North,carol white,0.28,Cancelled,20458.66
+ORD-2434,2024-12-18,CUST-814,Phone,21,1226.94,Central,carol white,0.21,Refunded,20354.93
+ORD-2479,2025-01-09,CUST-371,Webcam,23,58.58,North,BOB SMITH,0.11,Cancelled,1199.13
+ORD-1709,2023-12-21,CUST-774,Phone,40,1863.64,  North  ,alice johnson,0.03,Refunded,72309.23
+ORD-2382,2024-11-22,CUST-822,Monitor,48,95.8, South,Alice Johnson,,Completed,3310.85
+ORD-2282,2024-10-03,CUST-375,Tablet,0,1577.68,South, Bob Smith,0.2,Pending,0.0
+ORD-2768,2025-06-03,CUST-943,Headphones,45,450.02,WEST,eva martinez,0.28,Pending,14580.65
+ORD-1972,2024-05-01,CUST-924,Mouse,-3,1160.08,East, Bob Smith,0.19,Pending,2818.99
+ORD-1627,2023-11-10,CUST-544,Mouse,30,235.21,North,David Lee,0.0,Cancelled,7056.3
+ORD-1632,2023-11-13,CUST-546,Monitor,5,832.98,SOUTH,eva martinez,,Pending,3956.65
+ORD-2306,2024-10-15,CUST-207,Keyboard,32,349.67,east,Bob Smith,0.29,Completed,7944.5
+ORD-2400,2024-12-01,CUST-382,Laptop,11,405.52,NORTH,eva martinez,0.22,Refunded,3479.36
+ORD-2408,2024-12-05,CUST-373,Mouse,17,757.31,NORTH,eva martinez,0.18,Refunded,10556.9
+ORD-2248,2024-09-16,CUST-682,Mouse,31,1268.22,West,BOB SMITH,0.14,Refunded,33810.75
+ORD-2080,2024-06-24,CUST-452,Tablet,48,951.59,central, Bob Smith,0.16,Cancelled,38368.11
+ORD-2254,2024-09-19,CUST-411,Webcam,-5,924.68,Central,carol white,0.26,Completed,3421.32
+ORD-2496,2025-01-18,CUST-877,Phone,37,1089.45,north, Bob Smith,0.19,Completed,32650.82
+ORD-2371,2024-11-16,CUST-961,Webcam,19,446.36,north,Carol White,0.05,Completed,8056.8
+ORD-2529,2025-02-03,CUST-541,Tablet,29,136.1,WEST,BOB SMITH,0.18,Cancelled,3236.46
+ORD-2663,2025-04-11,CUST-923,Webcam,-5,751.93,south,BOB SMITH,,Refunded,2932.53
+ORD-2354,2024-11-08,CUST-815,Tablet,25,1876.8,NORTH,Carol White,0.02,Cancelled,45981.6
+ORD-2821,2025-06-29,CUST-116,Keyboard,17,190.65, South,  Alice Johnson,0.18,Pending,2657.66
+ORD-2977,2025-09-15,CUST-728,Webcam,39,203.73,central,carol white,0.3,Pending,5561.83
+ORD-2950,2025-09-02,CUST-460,Webcam,4,988.04,west,Bob Smith,,Pending,3675.51
+ORD-2643,2025-04-01,CUST-279,Headphones,23,1286.21,CENTRAL, Bob Smith,0.14,Pending,25441.23
+ORD-2897,2025-08-06,CUST-320,Phone,15,1453.15,WEST,eva martinez,0.17,Cancelled,18091.72
+ORD-1795,2024-02-02,CUST-752,Headphones,21,1777.18, South,carol white,0.03,Pending,36201.16
+ORD-1645,2023-11-19,CUST-925,Phone,16,237.19,CENTRAL,eva martinez,0.23,Cancelled,2922.18
+ORD-2012,2024-05-21,CUST-546,Phone,13,1343.43, South,carol white,0.02,Cancelled,17115.3
+ORD-2887,2025-08-01,CUST-818,Laptop,20,212.43,central,alice johnson,0.08,Cancelled,3908.71
+ORD-1556,2023-10-06,CUST-735,Mouse,5,377.65,  North  ,  Alice Johnson,0.21,Completed,1491.72
+ORD-1681,2023-12-07,CUST-278,Monitor,45,826.2,NORTH,Carol White,0.13,Cancelled,32345.73
+ORD-1577,2023-10-16,CUST-354,Webcam,34,39.88,east,David Lee,0.1,Cancelled,1220.33
+ORD-2819,2025-06-28,CUST-702,Headphones,25,377.72,  North  ,  Alice Johnson,0.22,Cancelled,7365.54
+ORD-2109,2024-07-08,CUST-878,Tablet,19,1868.54,west,Carol White,0.12,Completed,31241.99
+ORD-2266,2024-09-25,CUST-852,Mouse,3,1269.25,WEST,alice johnson,0.14,Pending,3274.66
+ORD-2722,2025-05-11,CUST-218,Monitor,20,1166.32,NORTH,Carol White,0.13,Refunded,
+ORD-2183,2024-08-14,CUST-702,Headphones,0,1136.48,South,alice johnson,0.08,Pending,0.0
+ORD-1524,2023-09-20,CUST-674,Monitor,-3,421.45,CENTRAL,alice johnson,0.21,Refunded,998.84
+ORD-2059,2024-06-13,CUST-807,Headphones,0,165.38,central,alice johnson,0.27,Pending,0.0
+ORD-1540,2023-09-28,CUST-415,Keyboard,16,1897.72, South,David Lee,0.04,Refunded,29148.98
+ORD-2194,2024-08-20,CUST-740,Tablet,27,1807.75,,carol white,0.17,Pending,40511.68
+ORD-2678,2025-04-19,CUST-474,Headphones,-3,287.74,west,alice johnson,0.29,Refunded,612.89
+ORD-1748,2024-01-10,CUST-804,Headphones,45,13.15,south,  Alice Johnson,0.2,Pending,473.4
+ORD-2900,2025-08-08,CUST-333,Webcam,-5,1168.02,east,BOB SMITH,0.06,Completed,5489.69
+ORD-2430,2024-12-16,CUST-566,Phone,47,1773.95,East,BOB SMITH,0.24,Cancelled,63365.49
+ORD-1484,2023-08-31,CUST-370,Keyboard,37,1067.81,west,Alice Johnson,0.07,Cancelled,36743.34
+ORD-2757,2025-05-28,CUST-802,Laptop,30,200.71,CENTRAL,alice johnson,0.1,Pending,5419.17
+ORD-1095,2023-02-17,CUST-463,Phone,25,1844.96,WEST, Bob Smith,0.02,Completed,45201.52
+ORD-2020,2024-05-25,CUST-950,Webcam,43,178.48,WEST,alice johnson,0.07,Refunded,7137.42
+ORD-1563,2023-10-09,CUST-930,Tablet,5,1377.88,,,0.11,Refunded,6131.57
+ORD-2264,2024-09-24,CUST-140,Phone,48,724.93,,BOB SMITH,0.12,Completed,30621.04
+ORD-1742,2024-01-07,CUST-493,Monitor,2,1267.4,CENTRAL,,0.1,Pending,2281.32
+ORD-1863,2024-03-07,CUST-129,Laptop,-4,1249.66,central,Carol White,0.07,Pending,4648.74
+ORD-2598,2025-03-10,CUST-896,Keyboard,21,483.43,East, Bob Smith,0.2,Refunded,8121.62
+ORD-2714,2025-05-07,CUST-764,Headphones,18,988.85,CENTRAL,  Alice Johnson,0.14,Cancelled,15307.4
+ORD-2484,2025-01-12,CUST-765,Phone,5,1581.82,SOUTH,alice johnson,0.03,Pending,7671.83
+ORD-1891,2024-03-21,CUST-366,Mouse,34,1345.03,South,,0.12,Cancelled,40243.3
+ORD-2577,2025-02-27,CUST-493,Headphones,33,896.06, South,David Lee,0.3,Cancelled,20698.99
+ORD-2038,2024-06-03,CUST-317,Headphones,19,827.57, South,Bob Smith,0.04,Pending,15094.88
+ORD-1206,2023-04-14,CUST-208,Monitor,3,1585.02,Central,David Lee,0.05,Pending,4517.31
+ORD-1392,2023-07-16,CUST-159,Headphones,9,791.84,central,Alice Johnson,0.29,Cancelled,5059.86
+ORD-1794,2024-02-02,CUST-960,Laptop,19,1601.08,,carol white,0.23,Pending,23423.8
+ORD-1870,2024-03-11,CUST-841,Mouse,12,573.7,central,Eva Martinez,0.3,Refunded,4819.08
+ORD-1397,2023-07-18,CUST-865,Laptop,-4,586.67, South,carol white,,Cancelled,2088.55
+ORD-1766,2024-01-19,CUST-224,Mouse,27,22.2,south,Carol White,0.12,Refunded,527.47
+ORD-2889,2025-08-02,CUST-973,Mouse,38,1955.93,WEST,  Alice Johnson,0.02,Refunded,72838.83
+ORD-2241,2024-09-12,CUST-161,Laptop,34,1637.77,central,BOB SMITH,0.24,Refunded,42319.98
+ORD-2028,2024-05-29,CUST-724,Laptop,36,1023.74,CENTRAL,carol white,0.18,Cancelled,30220.8
+ORD-2792,2025-06-15,CUST-932,Monitor,35,1631.0,east,Carol White,0.09,Cancelled,51947.35
+ORD-1642,2023-11-18,CUST-546,Mouse,26,1595.01,south, Bob Smith,0.28,Pending,29858.59
+ORD-2941,2025-08-28,CUST-781,Phone,41,773.42,south, Bob Smith,0.04,Completed,30441.81
+ORD-1612,2023-11-03,CUST-509,Headphones,34,1264.99,East, Bob Smith,0.02,Pending,42149.47
+ORD-2762,2025-05-31,CUST-162,Phone,2,752.3,west,Alice Johnson,0.07,Pending,1399.28
+ORD-1960,2024-04-25,CUST-706,Laptop,30,993.65,SOUTH,  Alice Johnson,0.05,Completed,28319.02
+ORD-2570,2025-02-24,CUST-534,Tablet,11,829.27,east,Bob Smith,0.12,Completed,8027.33
+ORD-1725,2023-12-29,CUST-303,Phone,18,227.51,south,,0.06,Completed,3849.47
+ORD-1683,2023-12-08,CUST-682,Mouse,34,1204.2,WEST,David Lee,0.04,Pending,39305.09
+ORD-1098,2023-02-19,CUST-373,Monitor,17,28.17,,eva martinez,0.16,Pending,402.27
+ORD-1804,2024-02-07,CUST-550,Tablet,23,785.24,CENTRAL,alice johnson,0.1,Refunded,16254.47
+ORD-2751,2025-05-25,CUST-554,Tablet,-5,1746.16,SOUTH,alice johnson,0.15,Pending,7421.18
+ORD-2597,2025-03-09,CUST-802,Monitor,15,315.43,east,Alice Johnson,0.11,Pending,
+ORD-1406,2023-07-23,CUST-261,Keyboard,-3,1549.91,  North  , Bob Smith,0.28,Refunded,3347.81
+ORD-1502,2023-09-09,CUST-600,Mouse,24,1255.33,  North  ,  Alice Johnson,0.02,Completed,29525.36
+ORD-2071,2024-06-19,CUST-808,Mouse,44,1921.56,north, Bob Smith,0.17,Refunded,70175.37
+ORD-2056,2024-06-12,CUST-668,Headphones,7,950.18,NORTH,BOB SMITH,0.06,Pending,6252.18
+ORD-1929,2024-04-09,CUST-584,Mouse,23,1070.16,East,Bob Smith,0.19,Pending,19937.08
+ORD-1779,2024-01-25,CUST-934,Webcam,44,968.18,west,BOB SMITH,0.1,Pending,38339.93
+ORD-2863,2025-07-20,CUST-175,Monitor,15,240.29,NORTH,alice johnson,0.06,Cancelled,3388.09
+ORD-1200,2023-04-11,CUST-836,Headphones,46,1862.39,SOUTH,Carol White,0.01,Pending,84813.24
+ORD-1134,2023-03-09,CUST-835,Tablet,36,213.52,south,  Alice Johnson,0.09,Pending,
+ORD-2051,2024-06-09,CUST-187,Keyboard,23,1559.95,NORTH,David Lee,0.11,Pending,31932.18
+ORD-1040,2023-01-21,CUST-263,Monitor,8,1327.42,West,eva martinez,0.21,Completed,8389.29
+ORD-2017,2024-05-23,CUST-430,Laptop,25,978.54,West,Bob Smith,0.14,Refunded,21038.61
+ORD-1230,2023-04-26,CUST-951,Webcam,45,1113.5,  North  ,carol white,0.1,Refunded,45096.75
+ORD-2513,2025-01-26,CUST-748,Monitor,7,1421.58,,alice johnson,0.23,Completed,7662.32
+ORD-2796,2025-06-17,CUST-892,Mouse,39,460.88,north,Bob Smith,0.28,Completed,12941.51
+ORD-1378,2023-07-09,CUST-565,Phone,16,461.17,north,  Alice Johnson,0.17,Pending,6124.34
+ORD-1288,2023-05-25,CUST-160,Phone,28,614.77, South,eva martinez,0.18,Completed,14115.12
+ORD-1418,2023-07-29,CUST-513,Phone,36,653.59,north,Bob Smith,,Cancelled,18117.51
+ORD-2698,2025-04-29,CUST-791,Mouse,37,1112.2,Central,carol white,0.08,Pending,37859.29
+ORD-1391,2023-07-15,CUST-322,Mouse,9,1465.84,central,Eva Martinez,0.09,Pending,12005.23
+ORD-1592,2023-10-24,CUST-458,Mouse,36,93.23,South,eva martinez,0.03,Completed,3255.59
+ORD-2522,2025-01-31,CUST-147,Monitor,1,427.49,central,Eva Martinez,0.07,Completed,397.57
+ORD-2162,2024-08-04,CUST-930,Keyboard,4,1665.06,south,Bob Smith,0.03,Cancelled,6460.43
+ORD-2086,2024-06-27,CUST-819,Phone,47,580.76,  North  ,carol white,0.05,Refunded,25930.93
+ORD-2495,2025-01-17,CUST-835,Laptop,34,1892.73,North,eva martinez,0.23,Pending,49551.67
+ORD-1647,2023-11-20,CUST-803,Headphones,-2,732.26,Central,alice johnson,0.01,Cancelled,1449.87
+ORD-2152,2024-07-30,CUST-166,Tablet,9,1548.57,East,Eva Martinez,0.09,Pending,12682.79
+ORD-2367,2024-11-14,CUST-665,Phone,8,200.41,east,David Lee,0.03,Refunded,1555.18
+ORD-1520,2023-09-18,CUST-552,Monitor,2,1941.37,WEST,Bob Smith,0.09,Refunded,3533.29
+ORD-2862,2025-07-20,CUST-554,Webcam,34,662.95,east,,0.22,Completed,
+ORD-2880,2025-07-29,CUST-401,Mouse,46,219.29,south,Eva Martinez,0.11,Pending,8977.73
+ORD-1064,2023-02-02,CUST-487,Headphones,-4,1330.46,West,alice johnson,0.14,Cancelled,4576.78
+ORD-2836,2025-07-07,CUST-625,Mouse,11,570.9,west,eva martinez,0.09,Pending,5714.71
+ORD-1014,2023-01-08,CUST-704,Phone,14,580.18, South,Carol White,0.07,Pending,7553.94
+ORD-2180,2024-08-13,CUST-553,Laptop,20,268.52,North,Bob Smith,0.29,Cancelled,3812.98
+ORD-2064,2024-06-16,CUST-558,Phone,29,693.66,  North  ,BOB SMITH,0.19,Pending,16294.07
+ORD-1492,2023-09-04,CUST-719,Tablet,0,673.8,East,David Lee,0.01,Cancelled,0.0
+ORD-1379,2023-07-09,CUST-392,Monitor,22,1309.03,NORTH,Alice Johnson,0.04,Refunded,27646.71
+ORD-1187,2023-04-04,CUST-868,Phone,36,559.44,west,alice johnson,0.1,Pending,18125.86
+ORD-1763,2024-01-17,CUST-670,Monitor,24,622.47,Central,Eva Martinez,0.29,Refunded,10606.89
+ORD-1216,2023-04-19,CUST-482,Headphones,42,722.75,East,,0.22,Pending,23677.29
+ORD-1791,2024-01-31,CUST-365,Laptop,33,1076.41,west,BOB SMITH,0.07,Cancelled,33035.02
+ORD-2076,2024-06-22,CUST-477,Webcam,48,1501.36,CENTRAL,Eva Martinez,0.14,Completed,61976.14
+ORD-1878,2024-03-15,CUST-503,Monitor,48,1354.24,,alice johnson,0.23,Cancelled,50052.71
+ORD-1337,2023-06-18,CUST-294,Headphones,25,607.66,South,David Lee,0.24,Refunded,11545.54
+ORD-2772,2025-06-05,CUST-317,Monitor,23,1664.52, South, Bob Smith,0.06,Completed,35986.92
+ORD-1719,2023-12-26,CUST-869,Tablet,48,1392.29,South,Alice Johnson,,Refunded,54800.53
+ORD-2748,2025-05-24,CUST-806,Mouse,24,198.07,South,  Alice Johnson,0.0,Pending,4753.68
+ORD-1295,2023-05-28,CUST-626,Headphones,3,1057.12,south,Alice Johnson,,Cancelled,2283.38
+ORD-2725,2025-05-12,CUST-650,Keyboard,20,1259.71,south,  Alice Johnson,0.13,Refunded,21918.95
+ORD-2016,2024-05-23,CUST-374,Phone,28,1445.47,north,,0.13,Completed,35211.65
+ORD-2275,2024-09-29,CUST-981,Headphones,14,622.38,Central,Carol White,0.1,Refunded,7841.99
+ORD-2750,2025-05-25,CUST-322,Keyboard,31,1091.99,East,Carol White,0.15,Cancelled,28773.94
+ORD-2485,2025-01-12,CUST-182,Laptop,9,747.14,East,Bob Smith,0.09,Pending,6119.08
+ORD-1455,2023-08-16,CUST-650,Tablet,2,971.22,north,,0.13,Refunded,1689.92
+ORD-2756,2025-05-28,CUST-201,Keyboard,1,1379.81,West,  Alice Johnson,0.26,Pending,1021.06
+ORD-1815,2024-02-12,CUST-254,Phone,39,1901.95,west,BOB SMITH,0.09,Pending,67500.21
+ORD-2886,2025-08-01,CUST-912,Tablet,17,1185.21,,alice johnson,0.16,Pending,16924.8
+ORD-1269,2023-05-15,CUST-482,Keyboard,13,739.04,South,Alice Johnson,0.27,Pending,7013.49
+ORD-1995,2024-05-12,CUST-750,Phone,28,1723.88,south,  Alice Johnson,0.11,Completed,42959.09
+ORD-1201,2023-04-11,CUST-369,Mouse,33,1993.98,WEST,carol white,0.22,Cancelled,51325.05
+ORD-1161,2023-03-22,CUST-873,Mouse,20,1544.74,WEST,David Lee,0.04,Pending,29659.01
+ORD-2579,2025-02-28,CUST-594,Keyboard,21,272.59,East,  Alice Johnson,0.13,Refunded,4980.22
+ORD-1729,2023-12-31,CUST-350,Mouse,5,972.49,NORTH, Bob Smith,0.03,Refunded,4716.58
+ORD-1401,2023-07-20,CUST-698,Phone,2,1147.17,Central,Eva Martinez,0.2,Pending,1835.47
+ORD-1702,2023-12-18,CUST-318,Keyboard,44,1226.07,Central,Alice Johnson,0.14,Cancelled,46394.49
+ORD-2500,2025-01-20,CUST-136,Laptop,41,1762.89,Central,David Lee,0.19,Completed,58545.58
+ORD-2845,2025-07-11,CUST-902,Monitor,4,1182.87,SOUTH,carol white,0.17,Completed,3927.13
+ORD-2795,2025-06-16,CUST-436,Tablet,38,293.3,central, Bob Smith,0.0,Pending,
+ORD-2129,2024-07-18,CUST-399,Mouse,39,765.8,East,Carol White,0.03,Cancelled,28970.21
+ORD-1565,2023-10-10,CUST-522,Headphones,21,1379.4,west, Bob Smith,0.07,Refunded,26939.68
+ORD-2413,2024-12-07,CUST-405,Laptop,-5,298.43,central,,0.17,Pending,1238.48
+ORD-2021,2024-05-25,CUST-188,Keyboard,36,1288.06,North,alice johnson,0.12,Completed,40805.74
+ORD-2025,2024-05-27,CUST-868,Laptop,17,1212.81,NORTH,eva martinez,0.25,Cancelled,15463.33
+ORD-2411,2024-12-06,CUST-389,Mouse,25,973.97,Central,  Alice Johnson,0.21,Completed,19235.91
+ORD-2895,2025-08-05,CUST-838,Keyboard,28,254.3,North,David Lee,0.15,Completed,6052.34
+ORD-2585,2025-03-03,CUST-688,Monitor,45,1541.8,  North  ,,0.01,Refunded,68687.19
+ORD-2955,2025-09-04,CUST-258,Tablet,46,1353.3,North,Eva Martinez,0.28,Completed,44821.3
+ORD-2104,2024-07-06,CUST-856,Keyboard,31,1600.75,north,David Lee,0.3,Cancelled,34736.27
+ORD-1205,2023-04-13,CUST-619,Webcam,38,1405.64,,carol white,0.01,Pending,52880.18
+ORD-1034,2023-01-18,CUST-384,Keyboard,21,1177.97,west,BOB SMITH,0.14,Cancelled,21274.14
+ORD-2966,2025-09-10,CUST-880,Headphones,15,712.0,SOUTH,alice johnson,0.18,Cancelled,8757.6
+ORD-1775,2024-01-23,CUST-424,Phone,48,1348.22,south,eva martinez,0.06,Pending,60831.69
+ORD-1508,2023-09-12,CUST-533,Monitor,47,567.59,SOUTH,Eva Martinez,0.29,Pending,18940.48
+ORD-2451,2024-12-26,CUST-911,Mouse,-3,1187.63,East,Alice Johnson,0.16,Refunded,2992.83
+ORD-2478,2025-01-09,CUST-900,Monitor,8,1497.1,NORTH,Bob Smith,0.16,Pending,10060.51
+ORD-1093,2023-02-16,CUST-266,Tablet,6,943.7,north,  Alice Johnson,0.19,Cancelled,4586.38
+ORD-2390,2024-11-26,CUST-664,Mouse,6,1483.43, South,Eva Martinez,0.24,Completed,6764.44
+ORD-1091,2023-02-15,CUST-954,Mouse,33,1697.41, South,Eva Martinez,0.28,Cancelled,40330.46
+ORD-2363,2024-11-12,CUST-262,Headphones,18,19.09,NORTH,Carol White,0.13,Refunded,298.95
+ORD-1897,2024-03-24,CUST-445,Laptop,9,1627.57,NORTH, Bob Smith,0.15,Cancelled,
+ORD-1564,2023-10-10,CUST-281,Phone,1,724.93,East,Eva Martinez,0.15,Cancelled,616.19
+ORD-2369,2024-11-15,CUST-195,Keyboard,45,1524.65,NORTH,eva martinez,0.16,Cancelled,57631.77
+ORD-1776,2024-01-24,CUST-873,Monitor,32,1833.16,south,,0.26,Pending,43409.23
+ORD-1241,2023-05-01,CUST-597,Mouse,6,1715.09,CENTRAL,David Lee,,Refunded,7615.0
+ORD-1013,2023-01-07,CUST-189,Mouse,45,768.33,East,Alice Johnson,0.28,Completed,24893.89
+ORD-1315,2023-06-07,CUST-774,Webcam,-5,637.16,north,Carol White,0.01,Completed,3153.94
+ORD-1600,2023-10-28,CUST-775,Laptop,42,1752.81,south,Bob Smith,0.12,Completed,64783.86
+ORD-1387,2023-07-13,CUST-598,Mouse,5,307.66,NORTH,,0.01,Pending,1522.92
+ORD-2297,2024-10-10,CUST-933,Headphones,49,1836.86,west,eva martinez,0.09,Refunded,81905.59
+ORD-1166,2023-03-25,CUST-742,Headphones,37,1544.28, South, Bob Smith,0.25,Refunded,42853.77
+ORD-1840,2024-02-25,CUST-689,Phone,15,1049.47,,Bob Smith,0.02,Cancelled,15427.21
+ORD-1020,2023-01-11,CUST-338,Keyboard,39,1266.23,west,David Lee,0.28,Pending,35555.74
+ORD-1646,2023-11-20,CUST-651,Headphones,12,904.3,  North  ,Carol White,0.29,Cancelled,7704.64
+ORD-2842,2025-07-10,CUST-729,Laptop,48,1013.35,east,alice johnson,0.25,Pending,36480.6
+ORD-2508,2025-01-24,CUST-864,Tablet,19,1242.08,WEST,Carol White,0.05,Refunded,22419.54
+ORD-2154,2024-07-31,CUST-603,Webcam,42,1471.28,SOUTH,Eva Martinez,0.17,Pending,51288.82
+ORD-2528,2025-02-03,CUST-483,Keyboard,45,561.52,Central,Eva Martinez,0.01,Completed,25015.72
+ORD-1831,2024-02-20,CUST-952,Keyboard,38,295.16,WEST,Eva Martinez,0.21,Pending,8860.7
+ORD-2267,2024-09-25,CUST-430,Phone,38,1473.3,West,carol white,0.11,Pending,49827.01
+ORD-2590,2025-03-06,CUST-949,Keyboard,28,1849.02,north,BOB SMITH,0.24,Refunded,39347.15
+ORD-2899,2025-08-07,CUST-562,Headphones,-5,1429.85,west, Bob Smith,0.2,Refunded,5719.4
+ORD-1562,2023-10-09,CUST-919,Phone,49,472.04, South,Carol White,0.02,Refunded,22667.36
+ORD-1122,2023-03-03,CUST-157,Laptop,12,1708.43,  North  ,Carol White,0.06,Pending,
+ORD-1686,2023-12-10,CUST-661,Phone,27,1243.33,west,Eva Martinez,0.21,Pending,26520.23
+ORD-1957,2024-04-23,CUST-832,Webcam,-3,1629.99,, Bob Smith,0.21,Pending,3863.08
+ORD-1189,2023-04-05,CUST-887,Phone,36,1580.4,NORTH,alice johnson,0.23,Refunded,43808.69
+ORD-2806,2025-06-22,CUST-356,Phone,48,224.56,West,  Alice Johnson,0.08,Refunded,9916.57
+ORD-1975,2024-05-02,CUST-679,Webcam,33,640.03,east,Eva Martinez,,Refunded,21120.99
+ORD-1699,2023-12-16,CUST-552,Keyboard,24,839.74,north,alice johnson,0.02,Refunded,19750.68
+ORD-2499,2025-01-19,CUST-654,Monitor,5,171.11,east,Carol White,0.19,Completed,693.0
+ORD-2705,2025-05-02,CUST-724,Webcam,33,63.41,east, Bob Smith,0.06,Completed,1966.98
+ORD-1510,2023-09-13,CUST-383,Phone,50,1795.38,  North  ,Bob Smith,0.11,Completed,79894.41
+ORD-2082,2024-06-25,CUST-863,Tablet,42,112.72,CENTRAL,Carol White,0.11,Pending,4213.47
+ORD-1474,2023-08-26,CUST-641,Laptop,-3,1729.92,South,Carol White,0.05,Pending,4930.27
+ORD-2584,2025-03-03,CUST-467,Tablet,42,1941.74,east,  Alice Johnson,0.22,Refunded,63611.4
+ORD-1856,2024-03-04,CUST-717,Monitor,13,560.53,,Bob Smith,0.09,Completed,6631.07
+ORD-1747,2024-01-09,CUST-771,Tablet,47,1958.72,south,,0.26,Cancelled,68124.28
+ORD-1252,2023-05-07,CUST-269,Tablet,6,651.97,West,eva martinez,0.16,Completed,3285.93
+ORD-1021,2023-01-11,CUST-617,Webcam,38,1147.56,central,Eva Martinez,0.18,Pending,35757.97
+ORD-2337,2024-10-30,CUST-155,Tablet,46,1228.76,North,BOB SMITH,0.05,Refunded,53696.81
+ORD-1459,2023-08-18,CUST-235,Mouse,1,46.59,WEST,Bob Smith,0.11,Pending,41.47
+ORD-2184,2024-08-15,CUST-539,Phone,14,1934.66,North,Alice Johnson,0.15,Cancelled,23022.45
+ORD-1276,2023-05-19,CUST-165,Phone,35,169.11,north,BOB SMITH,0.06,Refunded,5563.72
+ORD-1955,2024-04-22,CUST-484,Tablet,2,148.52,South,Alice Johnson,0.28,Cancelled,213.87
+ORD-2215,2024-08-30,CUST-823,Mouse,30,1826.09,West,carol white,0.14,Refunded,47113.12
+ORD-1385,2023-07-12,CUST-777,Webcam,43,91.95,east,eva martinez,0.23,Cancelled,3044.46
+ORD-1805,2024-02-07,CUST-179,Tablet,46,1194.43,central,alice johnson,0.11,Pending,48899.96
+ORD-2437,2024-12-19,CUST-492,Phone,41,1711.46,WEST,  Alice Johnson,0.22,Cancelled,54732.49
+ORD-2515,2025-01-27,CUST-993,Mouse,50,1962.69,,carol white,0.21,Cancelled,77526.26
+ORD-1343,2023-06-21,CUST-385,Webcam,41,559.15,SOUTH,alice johnson,0.08,Cancelled,21091.14
+ORD-1769,2024-01-20,CUST-920,Laptop,-5,1451.55,west,Eva Martinez,0.25,Refunded,5443.31
+ORD-2332,2024-10-28,CUST-773,Monitor,27,882.94,CENTRAL,Carol White,0.23,Pending,18356.32
+ORD-2685,2025-04-22,CUST-226,Webcam,13,141.57,East,alice johnson,0.24,Completed,1398.71
+ORD-1130,2023-03-07,CUST-167,Webcam,38,48.6,CENTRAL,  Alice Johnson,0.24,Completed,1403.57
+ORD-2687,2025-04-23,CUST-477,Phone,33,1514.67,West,Carol White,0.16,Refunded,41986.65
+ORD-1871,2024-03-11,CUST-269,Headphones,43,497.2,South,  Alice Johnson,0.22,Cancelled,16676.09
+ORD-2123,2024-07-15,CUST-646,Tablet,34,343.52,Central,David Lee,0.28,Pending,8409.37
+ORD-2396,2024-11-29,CUST-864,Phone,36,1791.21,East,eva martinez,0.09,Completed,58680.04
+ORD-1087,2023-02-13,CUST-489,Tablet,-4,527.02,West,Eva Martinez,0.19,Cancelled,1707.54
+ORD-2482,2025-01-11,CUST-809,Monitor,50,1749.66,  North  ,Alice Johnson,0.12,Pending,76985.04
+ORD-1330,2023-06-15,CUST-845,Mouse,3,800.21,  North  ,carol white,0.03,Cancelled,2328.61
+ORD-2238,2024-09-11,CUST-946,Webcam,26,1084.86,East,,0.17,Cancelled,23411.28
+ORD-1466,2023-08-22,CUST-548,Keyboard,48,1239.75,SOUTH,eva martinez,0.17,Refunded,49391.64
+ORD-1121,2023-03-02,CUST-894,Laptop,8,831.68,West,alice johnson,0.21,Cancelled,5256.22
+ORD-2638,2025-03-30,CUST-192,Tablet,50,809.24,central,,0.0,Pending,40462.0
+ORD-2044,2024-06-06,CUST-710,Headphones,28,235.2,South,Eva Martinez,0.23,Refunded,5070.91
+ORD-2724,2025-05-12,CUST-340,Keyboard,37,1738.01,Central,carol white,0.22,Completed,50158.97
+ORD-2095,2024-07-01,CUST-423,Headphones,-3,231.98,West,David Lee,0.08,Refunded,640.26
+ORD-2130,2024-07-19,CUST-814,Webcam,49,1414.16, South,Carol White,0.28,Cancelled,49891.56
+ORD-2294,2024-10-09,CUST-699,Monitor,41,291.77,south,Eva Martinez,0.07,Cancelled,11125.19
+ORD-1860,2024-03-06,CUST-379,Headphones,-5,307.15,North,alice johnson,0.17,Refunded,1274.67
